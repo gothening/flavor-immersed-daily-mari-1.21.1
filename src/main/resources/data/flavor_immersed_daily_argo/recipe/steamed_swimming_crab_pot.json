@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_swimming_crabs"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:steamed_swimming_crab",
+    "count": 1
+  },
+  "cookingTime": 120
+}

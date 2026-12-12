@@ -1,0 +1,5 @@
+schema_version: 1
+work_dir: .agents/art-work
+reference_catalog: reference_catalog.yaml
+profiles:
+  coastal_item: profiles/coastal_item.yaml

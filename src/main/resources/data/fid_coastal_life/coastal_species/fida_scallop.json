@@ -1,0 +1,31 @@
+{
+  "entity": "fid_coastal_life:fida_scallop",
+  "ingredient": "flavor_immersed_daily_argo:raw_scallop",
+  "reuse_upstream": false,
+  "static": true,
+  "harvest": "hand",
+  "food_category": "fid_coastal_life:foods/raw_scallops",
+  "spawn": {
+    "order": 30,
+    "weight": 40,
+    "group_size": 1,
+    "max_depth": 8,
+    "local_cap": 4,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ],
+        "biome_filter": "minecraft:is_beach"
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fid_coastal_life:raw_northern_shrimp"
+    },
+    {
+      "item": "flavor_immersed_daily:rice"
+    },
+    {
+      "item": "flavor_immersed_daily:vinegar"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:sweet_shrimp_sushi",
+    "count": 1
+  }
+}

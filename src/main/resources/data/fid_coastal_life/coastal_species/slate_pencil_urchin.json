@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:slate_pencil_urchin",
+  "ingredient": "fid_coastal_life:specimen_slate_pencil_urchin",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1013,
+    "weight": 20,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

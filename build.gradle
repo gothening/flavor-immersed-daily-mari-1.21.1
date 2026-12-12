@@ -1,0 +1,73 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'com.fid_coastal_life'
+version = mod_version
+base.archivesName = mod_id
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def upstreamMods = providers.gradleProperty('upstreamMods').orElse('libs')
+def runtimeMods = fileTree(dir: upstreamMods.get(), include: [
+    '*flavor_immersed_daily*.jar', '*biology-dictionary*.jar',
+    '*Patchouli*.jar', 'architectury-*.jar', 'cloth-config-*.jar'
+])
+configurations.testRuntimeOnly.extendsFrom configurations.runtimeOnly
+dependencies {
+    runtimeOnly runtimeMods
+    compileOnly fileTree(dir: upstreamMods.get(), include: ['*flavor_immersed_daily_argo*.jar'])
+}
+
+def includeGameTests = gradle.startParameter.taskNames.any { it.endsWith('runGameTestServer') }
+
+neoForge {
+    version = neo_version
+    addModdingDependenciesTo sourceSets.test
+    mods {
+        fid_coastal_life {
+            sourceSet sourceSets.main
+            if (includeGameTests) sourceSet sourceSets.test
+        }
+    }
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            gameDirectory = file('runs/gametest')
+            type = 'gameTestServer'
+            if (includeGameTests) sourceSet = sourceSets.test
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+        }
+        data {
+            data()
+            gameDirectory = file('runs/data')
+            programArguments.addAll '--mod', mod_id, '--all', '--output',
+                    file('src/generated/resources').absolutePath
+        }
+    }
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('processResources', ProcessResources) {
+    exclude '.cache/**'
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand mod_version: mod_version }
+}
+
+def neoMavenMirror = providers.gradleProperty('neoMavenMirror')
+if (neoMavenMirror.isPresent()) {
+    repositories.withType(MavenArtifactRepository).configureEach { repo ->
+        if (repo.url?.host == 'maven.neoforged.net' && repo.url.path.startsWith('/releases')) {
+            repo.url = uri(neoMavenMirror.get())
+        }
+    }
+}
+tasks.named('test', Test) {
+    // src/test contains in-game tests, which are run by runGameTestServer.
+    failOnNoDiscoveredTests = false
+}

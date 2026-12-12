@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_sea_squirts"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:steamed_sea_pineapple",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 150
+}

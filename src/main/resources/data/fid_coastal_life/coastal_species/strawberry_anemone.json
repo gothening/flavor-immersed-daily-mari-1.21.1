@@ -1,0 +1,20 @@
+{
+  "entity": "fid_coastal_life:strawberry_anemone",
+  "ingredient": "fid_coastal_life:specimen_strawberry_anemone",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1003,
+    "weight": 35,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

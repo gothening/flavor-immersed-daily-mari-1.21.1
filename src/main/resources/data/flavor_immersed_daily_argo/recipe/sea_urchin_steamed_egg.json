@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_sea_urchins"
+    },
+    {
+      "item": "flavor_immersed_daily:eggliquid"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:sea_urchin_steamed_egg",
+    "count": 1
+  },
+  "cookingTime": 120
+}

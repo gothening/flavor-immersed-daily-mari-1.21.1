@@ -1,0 +1,13 @@
+schema_version: 1
+name: coastal_item
+request_defaults:
+  width: 16
+  height: 16
+  palette:
+    mode: adaptive
+    color_count: 16
+    count_rule: maximum
+  alpha:
+    mode: binary
+  references:
+    category: item

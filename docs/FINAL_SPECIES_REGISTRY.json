@@ -1,0 +1,4616 @@
+{
+  "planned": 54,
+  "implemented": 55,
+  "registered_species": [
+    {
+      "entity": "fid_coastal_life:acorn_barnacle",
+      "ingredient": "fid_coastal_life:specimen_acorn_barnacle",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1045,
+        "weight": 80,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 45,
+      "names": {
+        "zh_cn": "藤壶",
+        "en_us": "Acorn Barnacle"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/acorn_barnacle.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：锥形钙质壳、顶端开口，甲壳动物",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/acorn_barnacle.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 11,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/acorn_barnacle.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:arctic_surf_clam",
+      "ingredient": "fid_coastal_life:raw_arctic_surf_clam",
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_clams",
+      "spawn": {
+        "order": 1053,
+        "weight": 25,
+        "max_depth": 5,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": 53,
+      "names": {
+        "zh_cn": "北极贝（北极绵蛤）",
+        "en_us": "Arctic Surf Clam"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/arctic_surf_clam.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：宽厚浅褐双壳；半埋，不用熟制红白肉色",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/arctic_surf_clam.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 3,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/arctic_surf_clam.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:asiatic_hard_clam",
+      "ingredient": "fid_coastal_life:raw_asiatic_hard_clam",
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_clams",
+      "spawn": {
+        "order": 1047,
+        "weight": 65,
+        "max_depth": 5,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 47,
+      "names": {
+        "zh_cn": "文蛤",
+        "en_us": "Asiatic Hard Clam"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/asiatic_hard_clam.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：三角圆形厚壳、同心纹；半埋",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/asiatic_hard_clam.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 3,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/asiatic_hard_clam.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:bamboo_razor_clam",
+      "ingredient": "flavor_immersed_daily_argo:raw_razor_clam",
+      "reuse_upstream": false,
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_razor_clams",
+      "spawn": {
+        "order": 20,
+        "weight": 45,
+        "group_size": 1,
+        "max_depth": 5,
+        "local_cap": 4,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 48,
+      "names": {
+        "zh_cn": "竹蛏",
+        "en_us": "Bamboo Razor Clam"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/bamboo_razor_clam.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：细长直壳；半埋或孔口",
+      "art": {
+        "model": {
+          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "method": "shellShape",
+          "mesh_selector": "bamboo_razor_clam",
+          "layer": "main"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/bamboo_razor_clam.png",
+          "width": 32,
+          "height": 16
+        },
+        "animation": {
+          "method": null,
+          "parts": []
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:bay_scallop",
+      "ingredient": "fid_coastal_life:raw_bay_scallop",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_scallops",
+      "spawn": {
+        "order": 1041,
+        "weight": 55,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": 41,
+      "names": {
+        "zh_cn": "海湾扇贝",
+        "en_us": "Bay Scallop"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/bay_scallop.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：小扇形双壳、深浅条纹",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/bay_scallop.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 7,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/bay_scallop.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:beadlet_anemone",
+      "ingredient": "fid_coastal_life:specimen_beadlet_anemone",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1001,
+        "weight": 60,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 1,
+      "names": {
+        "zh_cn": "红海葵",
+        "en_us": "Beadlet Anemone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/beadlet_anemone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "A：红色短触手、圆柱体",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/beadlet_anemone.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 16,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/beadlet_anemone.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:blood_cockle",
+      "ingredient": "fid_coastal_life:raw_blood_cockle",
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_cockles",
+      "spawn": {
+        "order": 1050,
+        "weight": 40,
+        "max_depth": 5,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": 50,
+      "names": {
+        "zh_cn": "血蚶",
+        "en_us": "Blood Cockle"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/blood_cockle.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：圆鼓厚壳、明显放射肋",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blood_cockle.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 10,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blood_cockle.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:blue_mussel",
+      "ingredient": "fid_coastal_life:raw_blue_mussel",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_mussels",
+      "spawn": {
+        "order": 1043,
+        "weight": 65,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 43,
+      "names": {
+        "zh_cn": "紫贻贝",
+        "en_us": "Blue Mussel"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/blue_mussel.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：深蓝黑色细长双壳",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blue_mussel.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 4,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blue_mussel.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:blue_swimming_crab",
+      "ingredient": "fid_coastal_life:raw_blue_swimming_crab",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1032,
+        "weight": 40,
+        "max_depth": 6,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "registry_index": 32,
+      "names": {
+        "zh_cn": "远海梭子蟹（花蟹）",
+        "en_us": "Blue Swimming Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/blue_swimming_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：蓝色斑纹、宽甲、桨足",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blue_swimming_crab.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 29,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blue_swimming_crab.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": -1
+            },
+            {
+              "name": "segment_3",
+              "motion": -1
+            },
+            {
+              "name": "segment_4",
+              "motion": 1
+            },
+            {
+              "name": "segment_5",
+              "motion": 1
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_10",
+              "motion": -1
+            },
+            {
+              "name": "segment_11",
+              "motion": -1
+            },
+            {
+              "name": "segment_12",
+              "motion": -1
+            },
+            {
+              "name": "segment_13",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 1
+            },
+            {
+              "name": "segment_20",
+              "motion": 1
+            },
+            {
+              "name": "segment_21",
+              "motion": -1
+            },
+            {
+              "name": "segment_22",
+              "motion": -1
+            },
+            {
+              "name": "segment_23",
+              "motion": 1
+            },
+            {
+              "name": "segment_24",
+              "motion": 1
+            },
+            {
+              "name": "segment_25",
+              "motion": 1
+            },
+            {
+              "name": "segment_26",
+              "motion": 1
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:brown_crab",
+      "ingredient": "flavor_immersed_daily_argo:raw_brown_crab",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "spawn": {
+        "order": 80,
+        "weight": 40,
+        "group_size": 1,
+        "max_depth": 10,
+        "local_cap": 3,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 27,
+      "names": {
+        "zh_cn": "面包蟹",
+        "en_us": "Edible Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/brown_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：优先复用FIDA模型，圆宽甲、深色螯尖",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.BrownCrabModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/BrownCrabModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/brown_crab.png",
+          "width": 64,
+          "height": 64
+        },
+        "animation": {
+          "method": "BrownCrabModel.setupAnim",
+          "definitions": [
+            "brown_crab_no",
+            "brown_crab_go"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:chinese_razor_clam",
+      "ingredient": "fid_coastal_life:raw_chinese_razor_clam",
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_razor_clams",
+      "spawn": {
+        "order": 1049,
+        "weight": 60,
+        "max_depth": 5,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 49,
+      "names": {
+        "zh_cn": "缢蛏",
+        "en_us": "Chinese Razor Clam"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/chinese_razor_clam.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：长椭圆壳、浅黄；半埋",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/chinese_razor_clam.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 3,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/chinese_razor_clam.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:coconut_crab",
+      "ingredient": "fid_coastal_life:specimen_coconut_crab",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1029,
+        "weight": 8,
+        "max_depth": 0,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ],
+        "min_depth": 0
+      },
+      "registry_index": 29,
+      "names": {
+        "zh_cn": "椰子蟹",
+        "en_us": "Coconut Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/coconut_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：厚重深蓝褐甲、粗螯，不配置食材",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/coconut_crab.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 28,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/coconut_crab.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": -1
+            },
+            {
+              "name": "segment_3",
+              "motion": -1
+            },
+            {
+              "name": "segment_4",
+              "motion": 1
+            },
+            {
+              "name": "segment_5",
+              "motion": 1
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_10",
+              "motion": -1
+            },
+            {
+              "name": "segment_11",
+              "motion": -1
+            },
+            {
+              "name": "segment_12",
+              "motion": -1
+            },
+            {
+              "name": "segment_13",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 1
+            },
+            {
+              "name": "segment_20",
+              "motion": 1
+            },
+            {
+              "name": "segment_21",
+              "motion": -1
+            },
+            {
+              "name": "segment_22",
+              "motion": -1
+            },
+            {
+              "name": "segment_23",
+              "motion": 1
+            },
+            {
+              "name": "segment_24",
+              "motion": 1
+            },
+            {
+              "name": "segment_25",
+              "motion": 1
+            },
+            {
+              "name": "segment_26",
+              "motion": 1
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:common_starfish",
+      "ingredient": "fid_coastal_life:specimen_common_starfish",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1015,
+        "weight": 65,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 15,
+      "names": {
+        "zh_cn": "海星",
+        "en_us": "Common Starfish"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/common_starfish.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "E：五臂扁平轮廓、颗粒纹理",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/common_starfish.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 16,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/common_starfish.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:fida_oyster",
+      "ingredient": "flavor_immersed_daily_argo:raw_oyster",
+      "reuse_upstream": false,
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_oysters",
+      "spawn": {
+        "order": 40,
+        "weight": 70,
+        "group_size": 1,
+        "max_depth": 6,
+        "local_cap": 4,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/mud",
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": null,
+      "names": {
+        "zh_cn": "乳山生蚝",
+        "en_us": "Rushan Oyster"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/fida_oyster.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "FIDA 商品名，学名未获确认。",
+      "art": {
+        "model": {
+          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "method": "shellShape",
+          "mesh_selector": "fida_oyster",
+          "layer": "main"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fida_oyster.png",
+          "width": 32,
+          "height": 16
+        },
+        "animation": {
+          "method": null,
+          "parts": []
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:fida_scallop",
+      "ingredient": "flavor_immersed_daily_argo:raw_scallop",
+      "reuse_upstream": false,
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_scallops",
+      "spawn": {
+        "order": 30,
+        "weight": 40,
+        "group_size": 1,
+        "max_depth": 8,
+        "local_cap": 4,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ],
+            "biome_filter": "minecraft:is_beach"
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": null,
+      "names": {
+        "zh_cn": "威海扇贝",
+        "en_us": "Weihai Scallop"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/fida_scallop.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "FIDA 商品名，学名未获确认。",
+      "art": {
+        "model": {
+          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "method": "shellShape",
+          "mesh_selector": "fida_scallop",
+          "layer": "main"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fida_scallop.png",
+          "width": 32,
+          "height": 16
+        },
+        "animation": {
+          "method": null,
+          "parts": []
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:fiddler_crab",
+      "ingredient": "fid_coastal_life:specimen_fiddler_crab",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1030,
+        "weight": 80,
+        "max_depth": 1,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ],
+        "min_depth": 0
+      },
+      "registry_index": 30,
+      "names": {
+        "zh_cn": "招潮蟹",
+        "en_us": "Fiddler Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/fiddler_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：单侧大螯、小型甲壳",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/fiddler_crab.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 28,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fiddler_crab.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": -1
+            },
+            {
+              "name": "segment_3",
+              "motion": -1
+            },
+            {
+              "name": "segment_4",
+              "motion": 1
+            },
+            {
+              "name": "segment_5",
+              "motion": 1
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_10",
+              "motion": -1
+            },
+            {
+              "name": "segment_11",
+              "motion": -1
+            },
+            {
+              "name": "segment_12",
+              "motion": -1
+            },
+            {
+              "name": "segment_13",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 1
+            },
+            {
+              "name": "segment_20",
+              "motion": 1
+            },
+            {
+              "name": "segment_21",
+              "motion": -1
+            },
+            {
+              "name": "segment_22",
+              "motion": -1
+            },
+            {
+              "name": "segment_23",
+              "motion": 1
+            },
+            {
+              "name": "segment_24",
+              "motion": 1
+            },
+            {
+              "name": "segment_25",
+              "motion": 1
+            },
+            {
+              "name": "segment_26",
+              "motion": 1
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:geoduck",
+      "ingredient": "fid_coastal_life:raw_geoduck",
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_clams",
+      "spawn": {
+        "order": 1051,
+        "weight": 10,
+        "max_depth": 5,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": 51,
+      "names": {
+        "zh_cn": "象拔蚌",
+        "en_us": "Geoduck"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/geoduck.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：长水管与短壳；露出小段水管",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/geoduck.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 5,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/geoduck.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:giant_green_anemone",
+      "ingredient": "fid_coastal_life:specimen_giant_green_anemone",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1002,
+        "weight": 45,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 2,
+      "names": {
+        "zh_cn": "绿海葵",
+        "en_us": "Giant Green Anemone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/giant_green_anemone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "A：绿色宽口盘、粗触手",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/giant_green_anemone.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 18,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/giant_green_anemone.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:giant_tiger_prawn",
+      "ingredient": "fid_coastal_life:raw_giant_tiger_prawn",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1018,
+        "weight": 40,
+        "max_depth": 6,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "registry_index": 18,
+      "names": {
+        "zh_cn": "斑节对虾",
+        "en_us": "Giant Tiger Prawn"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/giant_tiger_prawn.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "P：深色横纹、粗壮腹节",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/giant_tiger_prawn.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 22,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/giant_tiger_prawn.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": 2
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": -1
+            },
+            {
+              "name": "segment_10",
+              "motion": 1
+            },
+            {
+              "name": "segment_12",
+              "motion": 2
+            },
+            {
+              "name": "segment_13",
+              "motion": 3
+            },
+            {
+              "name": "segment_14",
+              "motion": 1
+            },
+            {
+              "name": "segment_15",
+              "motion": -1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 2
+            },
+            {
+              "name": "segment_20",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:glass_sea_squirt",
+      "ingredient": "fid_coastal_life:specimen_glass_sea_squirt",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1008,
+        "weight": 20,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 8,
+      "names": {
+        "zh_cn": "玻璃海鞘",
+        "en_us": "Glass Sea Squirt"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/glass_sea_squirt.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "T：半透明囊体、避免高成本透明叠层",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/glass_sea_squirt.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 6,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/glass_sea_squirt.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:hairy_crab",
+      "ingredient": "flavor_immersed_daily_argo:raw_hairy_crab",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "spawn": {
+        "order": 120,
+        "weight": 30,
+        "group_size": 1,
+        "max_depth": 6,
+        "local_cap": 3,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "estuary",
+            "substrates": [
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 54,
+      "names": {
+        "zh_cn": "中华绒螯蟹（大闸蟹）",
+        "en_us": "Chinese Mitten Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/hairy_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：复用 FIDA 大闸蟹模型、绒螯与行走动画",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.HairyCrabModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/HairyCrabModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/hairy_crab.png",
+          "width": 32,
+          "height": 32
+        },
+        "animation": {
+          "method": "HairyCrabModel.setupAnim",
+          "definitions": [
+            "hairy_crab_no",
+            "hairy_crab_go"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:hermit_crab",
+      "ingredient": "fid_coastal_life:specimen_hermit_crab",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1031,
+        "weight": 75,
+        "max_depth": 1,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ],
+        "min_depth": 0
+      },
+      "registry_index": 31,
+      "names": {
+        "zh_cn": "寄居蟹",
+        "en_us": "Hermit Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/hermit_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：螺壳、外露螯足；归类为甲壳类",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/hermit_crab.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 32,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/hermit_crab.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_10",
+              "motion": -1
+            },
+            {
+              "name": "segment_11",
+              "motion": -1
+            },
+            {
+              "name": "segment_12",
+              "motion": 1
+            },
+            {
+              "name": "segment_13",
+              "motion": 1
+            },
+            {
+              "name": "segment_14",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": -1
+            },
+            {
+              "name": "segment_16",
+              "motion": -1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 1
+            },
+            {
+              "name": "segment_20",
+              "motion": 1
+            },
+            {
+              "name": "segment_21",
+              "motion": -1
+            },
+            {
+              "name": "segment_22",
+              "motion": -1
+            },
+            {
+              "name": "segment_23",
+              "motion": 1
+            },
+            {
+              "name": "segment_24",
+              "motion": 1
+            },
+            {
+              "name": "segment_25",
+              "motion": -1
+            },
+            {
+              "name": "segment_26",
+              "motion": -1
+            },
+            {
+              "name": "segment_27",
+              "motion": 1
+            },
+            {
+              "name": "segment_28",
+              "motion": 1
+            },
+            {
+              "name": "segment_29",
+              "motion": 1
+            },
+            {
+              "name": "segment_30",
+              "motion": 1
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:horse_dung_urchin",
+      "ingredient": "flavor_immersed_daily_argo:raw_sea_urchin",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+      "spawn": {
+        "order": 1011,
+        "weight": 45,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 11,
+      "names": {
+        "zh_cn": "马粪海胆",
+        "en_us": "Horse-dung Sea Urchin"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/horse_dung_urchin.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "U：绿褐扁球、密短棘",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/horse_dung_urchin.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 24,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/horse_dung_urchin.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:japanese_mantis_shrimp",
+      "ingredient": "flavor_immersed_daily_argo:raw_mantis_shrimp",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1022,
+        "weight": 30,
+        "max_depth": 6,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_mantis_shrimps",
+      "registry_index": 22,
+      "names": {
+        "zh_cn": "口虾蛄",
+        "en_us": "Japanese Mantis Shrimp"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/japanese_mantis_shrimp.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "V：灰褐扁长腹节、掠足",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_mantis_shrimp.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 24,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_mantis_shrimp.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": 1
+            },
+            {
+              "name": "segment_8",
+              "motion": -1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_11",
+              "motion": 2
+            },
+            {
+              "name": "segment_12",
+              "motion": -1
+            },
+            {
+              "name": "segment_13",
+              "motion": -1
+            },
+            {
+              "name": "segment_14",
+              "motion": 3
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": -1
+            },
+            {
+              "name": "segment_17",
+              "motion": 1
+            },
+            {
+              "name": "segment_18",
+              "motion": -1
+            },
+            {
+              "name": "segment_20",
+              "motion": 2
+            },
+            {
+              "name": "segment_21",
+              "motion": 1
+            },
+            {
+              "name": "segment_22",
+              "motion": 1
+            },
+            {
+              "name": "segment_23",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:japanese_sea_cucumber",
+      "ingredient": "flavor_immersed_daily_argo:raw_sea_cucumber",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_sea_cucumbers",
+      "spawn": {
+        "order": 1016,
+        "weight": 25,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 16,
+      "names": {
+        "zh_cn": "刺参",
+        "en_us": "Japanese Sea Cucumber"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/japanese_sea_cucumber.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "E：细长软体、背部疣足",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_sea_cucumber.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 15,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_sea_cucumber.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:japanese_spiny_lobster",
+      "ingredient": "fid_coastal_life:raw_japanese_spiny_lobster",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1035,
+        "weight": 25,
+        "max_depth": 6,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "registry_index": 35,
+      "names": {
+        "zh_cn": "日本龙虾",
+        "en_us": "Japanese Spiny Lobster"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/japanese_spiny_lobster.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "L：无大螯、长触角、棕红体色",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_spiny_lobster.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 25,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_spiny_lobster.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": 2
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": -1
+            },
+            {
+              "name": "segment_10",
+              "motion": 1
+            },
+            {
+              "name": "segment_12",
+              "motion": 2
+            },
+            {
+              "name": "segment_13",
+              "motion": 3
+            },
+            {
+              "name": "segment_14",
+              "motion": 3
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": 1
+            },
+            {
+              "name": "segment_19",
+              "motion": -1
+            },
+            {
+              "name": "segment_21",
+              "motion": 2
+            },
+            {
+              "name": "segment_22",
+              "motion": 3
+            },
+            {
+              "name": "segment_23",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:king_crab",
+      "ingredient": "flavor_immersed_daily_argo:raw_king_crab",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "spawn": {
+        "order": 90,
+        "weight": 15,
+        "group_size": 1,
+        "max_depth": 12,
+        "local_cap": 2,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": 26,
+      "names": {
+        "zh_cn": "帝王蟹",
+        "en_us": "King Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/king_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：优先复用FIDA模型，长足、甲面棘",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.KingCrabModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/KingCrabModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/king_crab.png",
+          "width": 128,
+          "height": 128
+        },
+        "animation": {
+          "method": "KingCrabModel.setupAnim",
+          "definitions": [
+            "kingcrab_no",
+            "kingcrab_go"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:kuruma_prawn",
+      "ingredient": "fid_coastal_life:raw_kuruma_prawn",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1019,
+        "weight": 35,
+        "max_depth": 6,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "registry_index": 19,
+      "names": {
+        "zh_cn": "日本囊对虾",
+        "en_us": "Kuruma Prawn"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/kuruma_prawn.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "P：褐红环纹、蓝黄尾扇",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/kuruma_prawn.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 22,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/kuruma_prawn.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": 2
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": -1
+            },
+            {
+              "name": "segment_10",
+              "motion": 1
+            },
+            {
+              "name": "segment_12",
+              "motion": 2
+            },
+            {
+              "name": "segment_13",
+              "motion": 3
+            },
+            {
+              "name": "segment_14",
+              "motion": 1
+            },
+            {
+              "name": "segment_15",
+              "motion": -1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 2
+            },
+            {
+              "name": "segment_20",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:lobster",
+      "ingredient": "flavor_immersed_daily_argo:raw_lobster",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "spawn": {
+        "order": 100,
+        "weight": 25,
+        "group_size": 1,
+        "max_depth": 12,
+        "local_cap": 2,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 33,
+      "names": {
+        "zh_cn": "龙虾（FIDA原种）",
+        "en_us": "Lobster (FIDA Original)"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/lobster.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "L：复用FIDA模型和动画，原种身份待核",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.LobsterModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/LobsterModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/lobster.png",
+          "width": 64,
+          "height": 64
+        },
+        "animation": {
+          "method": "LobsterModel.setupAnim",
+          "definitions": [
+            "lobster_no",
+            "lobster_swim",
+            "lobster_go"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:long_spined_urchin",
+      "ingredient": "fid_coastal_life:specimen_long_spined_urchin",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1014,
+        "weight": 12,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 14,
+      "names": {
+        "zh_cn": "长棘海胆",
+        "en_us": "Long-spined Sea Urchin"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/long_spined_urchin.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "U：黑色放射长棘，简化几何",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/long_spined_urchin.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 21,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/long_spined_urchin.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:manila_clam",
+      "ingredient": "flavor_immersed_daily_argo:raw_clam",
+      "reuse_upstream": false,
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_clams",
+      "spawn": {
+        "order": 10,
+        "weight": 100,
+        "group_size": 1,
+        "max_depth": 5,
+        "local_cap": 5,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 46,
+      "names": {
+        "zh_cn": "花蛤（菲律宾蛤仔）",
+        "en_us": "Manila Clam"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/manila_clam.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：椭圆双壳、花纹；半埋模型",
+      "art": {
+        "model": {
+          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "method": "shellShape",
+          "mesh_selector": "manila_clam",
+          "layer": "main"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/manila_clam.png",
+          "width": 32,
+          "height": 16
+        },
+        "animation": {
+          "method": null,
+          "parts": []
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:mud_crab",
+      "ingredient": "flavor_immersed_daily_argo:raw_mud_crab",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "spawn": {
+        "order": 70,
+        "weight": 45,
+        "group_size": 1,
+        "max_depth": 6,
+        "local_cap": 3,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/mud",
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 25,
+      "names": {
+        "zh_cn": "青蟹",
+        "en_us": "Mud Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/mud_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：青褐宽甲、粗大双螯",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.MudCrabModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/MudCrabModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/mud_crab.png",
+          "width": 32,
+          "height": 32
+        },
+        "animation": {
+          "method": "MudCrabModel.setupAnim",
+          "definitions": [
+            "mud_crab_go"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:northern_shrimp",
+      "ingredient": "fid_coastal_life:raw_northern_shrimp",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1021,
+        "weight": 35,
+        "max_depth": 9,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "registry_index": 21,
+      "names": {
+        "zh_cn": "北极虾",
+        "en_us": "Northern Shrimp"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/northern_shrimp.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "P：淡粉红小型身体",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/northern_shrimp.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 21,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/northern_shrimp.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": 1
+            },
+            {
+              "name": "segment_8",
+              "motion": -1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_11",
+              "motion": 2
+            },
+            {
+              "name": "segment_12",
+              "motion": 3
+            },
+            {
+              "name": "segment_13",
+              "motion": 1
+            },
+            {
+              "name": "segment_14",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": 2
+            },
+            {
+              "name": "segment_19",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:ornate_spiny_lobster",
+      "ingredient": "fid_coastal_life:raw_ornate_spiny_lobster",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1036,
+        "weight": 10,
+        "max_depth": 6,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "registry_index": 36,
+      "names": {
+        "zh_cn": "锦绣龙虾",
+        "en_us": "Ornate Spiny Lobster"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/ornate_spiny_lobster.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "L：蓝绿黄斑纹、长触角",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/ornate_spiny_lobster.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 25,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/ornate_spiny_lobster.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": 2
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": -1
+            },
+            {
+              "name": "segment_10",
+              "motion": 1
+            },
+            {
+              "name": "segment_12",
+              "motion": 2
+            },
+            {
+              "name": "segment_13",
+              "motion": 3
+            },
+            {
+              "name": "segment_14",
+              "motion": 3
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": 1
+            },
+            {
+              "name": "segment_19",
+              "motion": -1
+            },
+            {
+              "name": "segment_21",
+              "motion": 2
+            },
+            {
+              "name": "segment_22",
+              "motion": 3
+            },
+            {
+              "name": "segment_23",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:pacific_abalone",
+      "ingredient": "flavor_immersed_daily_argo:raw_abalone",
+      "reuse_upstream": false,
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_abalones",
+      "spawn": {
+        "order": 110,
+        "weight": 20,
+        "group_size": 1,
+        "max_depth": 8,
+        "local_cap": 3,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 39,
+      "names": {
+        "zh_cn": "皱纹盘鲍",
+        "en_us": "Pacific Abalone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/pacific_abalone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：大耳形壳、粗皱纹与孔列",
+      "art": {
+        "model": {
+          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "method": "shellShape",
+          "mesh_selector": "pacific_abalone",
+          "layer": "main"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/pacific_abalone.png",
+          "width": 32,
+          "height": 16
+        },
+        "animation": {
+          "method": null,
+          "parts": []
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:pacific_oyster",
+      "ingredient": "fid_coastal_life:raw_pacific_oyster",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_oysters",
+      "spawn": {
+        "order": 1042,
+        "weight": 70,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 42,
+      "names": {
+        "zh_cn": "太平洋牡蛎（生蚝）",
+        "en_us": "Pacific Oyster"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/pacific_oyster.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：不规则粗糙层状壳",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/pacific_oyster.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 6,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/pacific_oyster.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:peacock_mantis_shrimp",
+      "ingredient": "fid_coastal_life:specimen_peacock_mantis_shrimp",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1023,
+        "weight": 10,
+        "max_depth": 6,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          },
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 23,
+      "names": {
+        "zh_cn": "雀尾螳螂虾",
+        "en_us": "Peacock Mantis Shrimp"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/peacock_mantis_shrimp.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "V：绿蓝体色、红色掠足、多彩尾扇",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/peacock_mantis_shrimp.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 24,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/peacock_mantis_shrimp.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": 1
+            },
+            {
+              "name": "segment_8",
+              "motion": -1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_11",
+              "motion": 2
+            },
+            {
+              "name": "segment_12",
+              "motion": -1
+            },
+            {
+              "name": "segment_13",
+              "motion": -1
+            },
+            {
+              "name": "segment_14",
+              "motion": 3
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": -1
+            },
+            {
+              "name": "segment_17",
+              "motion": 1
+            },
+            {
+              "name": "segment_18",
+              "motion": -1
+            },
+            {
+              "name": "segment_20",
+              "motion": 2
+            },
+            {
+              "name": "segment_21",
+              "motion": 1
+            },
+            {
+              "name": "segment_22",
+              "motion": 1
+            },
+            {
+              "name": "segment_23",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:plumose_anemone",
+      "ingredient": "fid_coastal_life:specimen_plumose_anemone",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1005,
+        "weight": 12,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 5,
+      "names": {
+        "zh_cn": "羽毛海葵",
+        "en_us": "Plumose Anemone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/plumose_anemone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "A：白橙色柱体、细密冠状触手",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/plumose_anemone.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 22,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/plumose_anemone.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:prawn",
+      "ingredient": "flavor_immersed_daily_argo:raw_prawn",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "spawn": {
+        "order": 50,
+        "weight": 65,
+        "group_size": 1,
+        "max_depth": 8,
+        "local_cap": 3,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 17,
+      "names": {
+        "zh_cn": "中国对虾",
+        "en_us": "Chinese Fleshy Prawn"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/prawn.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "P：浅灰透明感、长额剑",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.PrawnModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/PrawnModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/prawn.png",
+          "width": 64,
+          "height": 64
+        },
+        "animation": {
+          "method": "PrawnModel.setupAnim",
+          "definitions": [
+            "prawn_no",
+            "prawn_go"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:purple_sea_urchin",
+      "ingredient": "fid_coastal_life:raw_purple_sea_urchin",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+      "spawn": {
+        "order": 1010,
+        "weight": 55,
+        "max_depth": 8,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 10,
+      "names": {
+        "zh_cn": "紫海胆",
+        "en_us": "Purple Sea Urchin"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/purple_sea_urchin.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "U：紫黑球体、短棘",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/purple_sea_urchin.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 18,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/purple_sea_urchin.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:red_sea_squirt",
+      "ingredient": "fid_coastal_life:specimen_red_sea_squirt",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1009,
+        "weight": 30,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 9,
+      "names": {
+        "zh_cn": "红海鞘",
+        "en_us": "Red Sea Squirt"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/red_sea_squirt.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "T：红色椭圆囊体、双管口",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/red_sea_squirt.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 12,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/red_sea_squirt.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:red_sea_urchin",
+      "ingredient": "fid_coastal_life:raw_red_sea_urchin",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+      "spawn": {
+        "order": 1012,
+        "weight": 25,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 12,
+      "names": {
+        "zh_cn": "赤海胆",
+        "en_us": "Red Sea Urchin"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/red_sea_urchin.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "U：红褐球体、长棘",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/red_sea_urchin.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 21,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/red_sea_urchin.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:sea_pineapple",
+      "ingredient": "fid_coastal_life:raw_sea_pineapple",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_sea_squirts",
+      "spawn": {
+        "order": 1006,
+        "weight": 45,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 6,
+      "names": {
+        "zh_cn": "海菠萝（真海鞘）",
+        "en_us": "Sea Pineapple"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/sea_pineapple.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "T：橙红菠萝状突起、双管口",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/sea_pineapple.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 15,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/sea_pineapple.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:sea_whelk",
+      "ingredient": "fid_coastal_life:raw_sea_whelk",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_whelks",
+      "spawn": {
+        "order": 1044,
+        "weight": 40,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 44,
+      "names": {
+        "zh_cn": "海螺",
+        "en_us": "Sea Whelk"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/sea_whelk.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：高螺旋壳、螺口；不与空壳混淆",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/sea_whelk.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 8,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/sea_whelk.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:slate_pencil_urchin",
+      "ingredient": "fid_coastal_life:specimen_slate_pencil_urchin",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1013,
+        "weight": 20,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 13,
+      "names": {
+        "zh_cn": "石笔海胆",
+        "en_us": "Slate Pencil Urchin"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/slate_pencil_urchin.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "U：粗钝石笔状棘",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/slate_pencil_urchin.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 15,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/slate_pencil_urchin.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:slipper_lobster",
+      "ingredient": "fid_coastal_life:raw_slipper_lobster",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1037,
+        "weight": 25,
+        "max_depth": 6,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "registry_index": 37,
+      "names": {
+        "zh_cn": "琵琶虾",
+        "en_us": "Slipper Lobster"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/slipper_lobster.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "L：扁宽体、片状触角，无大螯",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/slipper_lobster.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 22,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/slipper_lobster.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": 1
+            },
+            {
+              "name": "segment_8",
+              "motion": -1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_11",
+              "motion": 2
+            },
+            {
+              "name": "segment_14",
+              "motion": 1
+            },
+            {
+              "name": "segment_15",
+              "motion": -1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 2
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:snakelocks_anemone",
+      "ingredient": "fid_coastal_life:specimen_snakelocks_anemone",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1004,
+        "weight": 25,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 4,
+      "names": {
+        "zh_cn": "蛇发海葵",
+        "en_us": "Snakelocks Anemone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/snakelocks_anemone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "A：长细触手、浅紫尖端",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/snakelocks_anemone.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 14,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/snakelocks_anemone.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:snow_crab",
+      "ingredient": "fid_coastal_life:raw_snow_crab",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1028,
+        "weight": 20,
+        "max_depth": 9,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "registry_index": 28,
+      "names": {
+        "zh_cn": "雪蟹",
+        "en_us": "Snow Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/snow_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：小圆甲、细长足",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/snow_crab.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 28,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/snow_crab.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": -1
+            },
+            {
+              "name": "segment_3",
+              "motion": -1
+            },
+            {
+              "name": "segment_4",
+              "motion": 1
+            },
+            {
+              "name": "segment_5",
+              "motion": 1
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": -1
+            },
+            {
+              "name": "segment_8",
+              "motion": 1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_10",
+              "motion": -1
+            },
+            {
+              "name": "segment_11",
+              "motion": -1
+            },
+            {
+              "name": "segment_12",
+              "motion": -1
+            },
+            {
+              "name": "segment_13",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": 1
+            },
+            {
+              "name": "segment_17",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": -1
+            },
+            {
+              "name": "segment_19",
+              "motion": 1
+            },
+            {
+              "name": "segment_20",
+              "motion": 1
+            },
+            {
+              "name": "segment_21",
+              "motion": -1
+            },
+            {
+              "name": "segment_22",
+              "motion": -1
+            },
+            {
+              "name": "segment_23",
+              "motion": 1
+            },
+            {
+              "name": "segment_24",
+              "motion": 1
+            },
+            {
+              "name": "segment_25",
+              "motion": 1
+            },
+            {
+              "name": "segment_26",
+              "motion": 1
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:stalked_sea_squirt",
+      "ingredient": "fid_coastal_life:specimen_stalked_sea_squirt",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1007,
+        "weight": 25,
+        "max_depth": 8,
+        "local_cap": 2,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 7,
+      "names": {
+        "zh_cn": "柄海鞘",
+        "en_us": "Stalked Sea Squirt"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/stalked_sea_squirt.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "T：细柄、囊体双管口",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/stalked_sea_squirt.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 10,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/stalked_sea_squirt.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:strawberry_anemone",
+      "ingredient": "fid_coastal_life:specimen_strawberry_anemone",
+      "static": true,
+      "harvest": "hand",
+      "spawn": {
+        "order": 1003,
+        "weight": 35,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 3,
+      "names": {
+        "zh_cn": "草莓海葵",
+        "en_us": "Strawberry Anemone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/strawberry_anemone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "A：红底浅色斑点、短触手",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/strawberry_anemone.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 12,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/strawberry_anemone.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "flavor_immersed_daily_argo:swimming_crab",
+      "ingredient": "flavor_immersed_daily_argo:raw_swimming_crab",
+      "reuse_upstream": true,
+      "static": false,
+      "harvest": "net",
+      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "spawn": {
+        "order": 60,
+        "weight": 65,
+        "group_size": 1,
+        "max_depth": 8,
+        "local_cap": 3,
+        "renew": true,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "registry_index": 24,
+      "names": {
+        "zh_cn": "三疣梭子蟹",
+        "en_us": "Japanese Blue Crab"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/swimming_crab.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "C：宽菱形甲、末对桨足",
+      "art": {
+        "model": {
+          "upstream_class": "com.flavor_immersed_daily_argo.client.entity.model.SwimmingCrabModel",
+          "workspace_reference": "../Flavor-Immersed-Daily-Argo-1.21.1/src/main/java/com/flavor_immersed_daily_argo/client/entity/model/SwimmingCrabModel.java",
+          "method": "createBodyLayer"
+        },
+        "texture": {
+          "upstream_mod": "flavor_immersed_daily_argo",
+          "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/swimming_crab.png",
+          "width": 64,
+          "height": 64
+        },
+        "animation": {
+          "method": "SwimmingCrabModel.setupAnim",
+          "definitions": [
+            "swimming_crab"
+          ]
+        },
+        "renderer": "FIDA registered Mob renderer"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:variegated_abalone",
+      "ingredient": "fid_coastal_life:raw_variegated_abalone",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_abalones",
+      "spawn": {
+        "order": 1038,
+        "weight": 35,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "rocky_shore",
+            "substrates": [
+              "fid_coastal_life:crab_substrate"
+            ]
+          },
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:crab_substrate",
+              "fid_coastal_life:substrate/reef"
+            ]
+          }
+        ]
+      },
+      "registry_index": 38,
+      "names": {
+        "zh_cn": "杂色鲍",
+        "en_us": "Variegated Abalone"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/variegated_abalone.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：扁耳形壳、单列呼吸孔、杂色纹",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/variegated_abalone.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 7,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/variegated_abalone.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:white_hard_clam",
+      "ingredient": "fid_coastal_life:raw_white_hard_clam",
+      "static": true,
+      "harvest": "shovel",
+      "food_category": "fid_coastal_life:foods/raw_clams",
+      "spawn": {
+        "order": 1052,
+        "weight": 70,
+        "max_depth": 5,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          }
+        ]
+      },
+      "registry_index": 52,
+      "names": {
+        "zh_cn": "白蛤（白色硬壳蛤）",
+        "en_us": "White Hard Clam"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/white_hard_clam.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：浅白厚壳、同心纹；半埋",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/white_hard_clam.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 3,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/white_hard_clam.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:whiteleg_shrimp",
+      "ingredient": "fid_coastal_life:raw_whiteleg_shrimp",
+      "static": false,
+      "harvest": "net",
+      "spawn": {
+        "order": 1020,
+        "weight": 60,
+        "max_depth": 6,
+        "local_cap": 4,
+        "habitats": [
+          {
+            "region": "warm_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "mangrove_mudflat",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:substrate/mud"
+            ]
+          }
+        ]
+      },
+      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "registry_index": 20,
+      "names": {
+        "zh_cn": "南美白对虾",
+        "en_us": "Whiteleg Shrimp"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/whiteleg_shrimp.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "P：灰白半透明感、浅色步足",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/whiteleg_shrimp.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 21,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/whiteleg_shrimp.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": "CoastalClient.MovingModel.setupAnim",
+          "group_codes": {
+            "1": "stride positive",
+            "-1": "stride negative",
+            "2": "tail segment",
+            "3": "antenna"
+          },
+          "parts": [
+            {
+              "name": "segment_2",
+              "motion": 2
+            },
+            {
+              "name": "segment_3",
+              "motion": 2
+            },
+            {
+              "name": "segment_4",
+              "motion": 2
+            },
+            {
+              "name": "segment_5",
+              "motion": 2
+            },
+            {
+              "name": "segment_6",
+              "motion": -1
+            },
+            {
+              "name": "segment_7",
+              "motion": 1
+            },
+            {
+              "name": "segment_8",
+              "motion": -1
+            },
+            {
+              "name": "segment_9",
+              "motion": 1
+            },
+            {
+              "name": "segment_11",
+              "motion": 2
+            },
+            {
+              "name": "segment_12",
+              "motion": 3
+            },
+            {
+              "name": "segment_13",
+              "motion": 1
+            },
+            {
+              "name": "segment_14",
+              "motion": -1
+            },
+            {
+              "name": "segment_15",
+              "motion": 1
+            },
+            {
+              "name": "segment_16",
+              "motion": -1
+            },
+            {
+              "name": "segment_18",
+              "motion": 2
+            },
+            {
+              "name": "segment_19",
+              "motion": 3
+            }
+          ],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.MovingModel"
+      }
+    },
+    {
+      "entity": "fid_coastal_life:yesso_scallop",
+      "ingredient": "fid_coastal_life:raw_yesso_scallop",
+      "static": true,
+      "harvest": "hand",
+      "food_category": "fid_coastal_life:foods/raw_scallops",
+      "spawn": {
+        "order": 1040,
+        "weight": 40,
+        "max_depth": 8,
+        "local_cap": 3,
+        "habitats": [
+          {
+            "region": "sandy_shore",
+            "substrates": [
+              "fid_coastal_life:substrate/sand"
+            ]
+          },
+          {
+            "region": "cold_ocean",
+            "substrates": [
+              "fid_coastal_life:substrate/sand",
+              "fid_coastal_life:crab_substrate"
+            ]
+          }
+        ]
+      },
+      "registry_index": 40,
+      "names": {
+        "zh_cn": "虾夷扇贝",
+        "en_us": "Yesso Scallop"
+      },
+      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/yesso_scallop.json",
+      "testing": {
+        "natural_spawn": "passed",
+        "harvest": "passed",
+        "dictionary_server": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      },
+      "visual_profile": "B：扇形双壳、放射肋、浅褐色",
+      "art": {
+        "model": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/yesso_scallop.json",
+          "layer": "main",
+          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "part_count": 9,
+          "uv_origin": "Native CubeListBuilder.texOffs"
+        },
+        "texture": {
+          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/yesso_scallop.png",
+          "width": 64,
+          "height": 32
+        },
+        "animation": {
+          "method": null,
+          "group_codes": null,
+          "parts": [],
+          "part_index_is_stable": true
+        },
+        "renderer": "CoastalClient.ShellModel"
+      }
+    }
+  ],
+  "pending_identity": [
+    {
+      "index": 34,
+      "category": "龙虾类",
+      "zh": "欧洲龙虾",
+      "en": "European Lobster",
+      "proposed_entity_id": "fid_coastal_life:european_lobster",
+      "proposed_item_id": "fid_coastal_life:raw_european_lobster",
+      "actual_entity_id": null,
+      "actual_item_id": null,
+      "entity_type": "M",
+      "regions": [
+        "R",
+        "C"
+      ],
+      "substrate": "水下礁石",
+      "collection": "N",
+      "weight": 18,
+      "food_tag": "fid_coastal_life:foods/raw_lobsters",
+      "model": "L：深蓝体色、粗大双螯",
+      "v1_proposed_entity_id": "fid_coastal_life:european_lobster",
+      "v1_proposed_item_id": "fid_coastal_life:raw_european_lobster",
+      "v1_reuse_clue": "Q",
+      "animation": "活动模型需要按物种配置移动动画",
+      "local_cap_phase0": null,
+      "phase0": "registry_only",
+      "audit_resolution": "identity_pending",
+      "ambiguity": "FIDA 泛称龙虾可能为同一大螯类物种。冻结本条独立注册，取得原作者或学名证据后复核。",
+      "candidate_item_id": null,
+      "candidate_entity_id": "flavor_immersed_daily_argo:lobster",
+      "evidence": [
+        "src/main/java/com/flavor_immersed_daily_argo/all/ModEntities.java:314",
+        "src/main/resources/assets/flavor_immersed_daily_argo/lang/zh_cn.json:109",
+        "client/entity/model/LobsterModel.java"
+      ]
+    }
+  ]
+}

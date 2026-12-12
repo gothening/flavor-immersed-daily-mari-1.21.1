@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:red_sea_urchin",
+  "ingredient": "fid_coastal_life:raw_red_sea_urchin",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+  "spawn": {
+    "order": 1012,
+    "weight": 25,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+schema_version: 1
+references:
+  - path: src/main/resources/assets/fid_coastal_life/textures/item/specimen_common_starfish.png
+    profile: coastal_item
+    category: item
+    width: 16
+    height: 16
+    purpose: style_reference
+    weight: 1.0
+  - path: src/main/resources/assets/fid_coastal_life/textures/item/specimen_hermit_crab.png
+    profile: coastal_item
+    category: item
+    width: 16
+    height: 16
+    purpose: style_reference
+    weight: 1.0
+  - path: src/main/resources/assets/fid_coastal_life/textures/item/sea_urchin_sushi.png
+    profile: coastal_item
+    category: item
+    width: 16
+    height: 16
+    purpose: style_reference
+    weight: 1.0

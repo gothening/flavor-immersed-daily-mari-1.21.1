@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "#fid_coastal_life:foods/raw_abalones",
+    "#fid_coastal_life:foods/raw_clams",
+    "#fid_coastal_life:foods/raw_cockles",
+    "#fid_coastal_life:foods/raw_crabs",
+    "#fid_coastal_life:foods/raw_lobsters",
+    "#fid_coastal_life:foods/raw_mantis_shrimps",
+    "#fid_coastal_life:foods/raw_mussels",
+    "#fid_coastal_life:foods/raw_oysters",
+    "#fid_coastal_life:foods/raw_razor_clams",
+    "#fid_coastal_life:foods/raw_scallops",
+    "#fid_coastal_life:foods/raw_sea_cucumbers",
+    "#fid_coastal_life:foods/raw_sea_squirts",
+    "#fid_coastal_life:foods/raw_sea_urchins",
+    "#fid_coastal_life:foods/raw_shrimps",
+    "#fid_coastal_life:foods/raw_whelks"
+  ]
+}

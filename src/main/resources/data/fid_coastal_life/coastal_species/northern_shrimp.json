@@ -1,0 +1,22 @@
+{
+  "entity": "fid_coastal_life:northern_shrimp",
+  "ingredient": "fid_coastal_life:raw_northern_shrimp",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1021,
+    "weight": 35,
+    "max_depth": 9,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  },
+  "food_category": "fid_coastal_life:foods/raw_shrimps"
+}

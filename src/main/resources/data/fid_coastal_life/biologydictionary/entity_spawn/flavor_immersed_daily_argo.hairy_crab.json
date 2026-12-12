@@ -1,0 +1,8 @@
+{
+  "biomes": {
+    "add": [
+      "#minecraft:is_river",
+      "minecraft:mangrove_swamp"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:snakelocks_anemone",
+  "ingredient": "fid_coastal_life:specimen_snakelocks_anemone",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1004,
+    "weight": 25,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

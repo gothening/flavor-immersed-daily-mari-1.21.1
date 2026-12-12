@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:stone",
+    "minecraft:andesite",
+    "minecraft:gravel",
+    "minecraft:cobblestone",
+    {
+      "id": "#c:stones",
+      "required": false
+    }
+  ]
+}

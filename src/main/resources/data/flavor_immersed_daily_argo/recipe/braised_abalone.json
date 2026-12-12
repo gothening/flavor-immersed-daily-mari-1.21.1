@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_abalones"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:thickbroadbeansauce"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:braised_abalone",
+    "count": 1
+  },
+  "cookingTime": 120
+}

@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_crabs"
+    },
+    {
+      "item": "flavor_immersed_daily:drieddicedbread"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:crab_cakes",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 150
+}

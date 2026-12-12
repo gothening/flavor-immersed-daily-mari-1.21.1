@@ -1,0 +1,7 @@
+{
+  "biomes": {
+    "add": [
+      "#fid_coastal_life:cold_or_rocky_coast"
+    ]
+  }
+}

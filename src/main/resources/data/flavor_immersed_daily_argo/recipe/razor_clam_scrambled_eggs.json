@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_razor_clams"
+    },
+    {
+      "item": "flavor_immersed_daily:eggliquid"
+    },
+    {
+      "item": "flavor_immersed_daily:chinesechives"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:razor_clam_scrambled_eggs",
+    "count": 1
+  },
+  "cookingTime": 100
+}

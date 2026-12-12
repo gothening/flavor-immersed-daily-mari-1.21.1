@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "fid_coastal_life:raw_blue_swimming_crab",
+    "fid_coastal_life:raw_snow_crab",
+    "flavor_immersed_daily_argo:raw_brown_crab",
+    "flavor_immersed_daily_argo:raw_hairy_crab",
+    "flavor_immersed_daily_argo:raw_king_crab",
+    "flavor_immersed_daily_argo:raw_mud_crab",
+    "flavor_immersed_daily_argo:raw_swimming_crab"
+  ]
+}

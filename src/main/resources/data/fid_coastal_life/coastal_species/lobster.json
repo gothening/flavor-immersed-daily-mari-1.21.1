@@ -1,0 +1,37 @@
+{
+  "entity": "flavor_immersed_daily_argo:lobster",
+  "ingredient": "flavor_immersed_daily_argo:raw_lobster",
+  "reuse_upstream": true,
+  "static": false,
+  "harvest": "net",
+  "food_category": "fid_coastal_life:foods/raw_lobsters",
+  "spawn": {
+    "order": 100,
+    "weight": 25,
+    "group_size": 1,
+    "max_depth": 12,
+    "local_cap": 2,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

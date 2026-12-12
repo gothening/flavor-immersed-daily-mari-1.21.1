@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fid_coastal_life:item/specimen_acorn_barnacle"
+  }
+}

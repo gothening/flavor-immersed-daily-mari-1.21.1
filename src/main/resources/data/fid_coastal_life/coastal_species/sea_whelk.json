@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:sea_whelk",
+  "ingredient": "fid_coastal_life:raw_sea_whelk",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "fid_coastal_life:foods/raw_whelks",
+  "spawn": {
+    "order": 1044,
+    "weight": 40,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

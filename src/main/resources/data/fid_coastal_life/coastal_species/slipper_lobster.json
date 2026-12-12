@@ -1,0 +1,29 @@
+{
+  "entity": "fid_coastal_life:slipper_lobster",
+  "ingredient": "fid_coastal_life:raw_slipper_lobster",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1037,
+    "weight": 25,
+    "max_depth": 6,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      }
+    ]
+  },
+  "food_category": "fid_coastal_life:foods/raw_lobsters"
+}

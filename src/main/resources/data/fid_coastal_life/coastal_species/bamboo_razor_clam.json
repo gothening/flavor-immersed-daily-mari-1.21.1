@@ -1,0 +1,31 @@
+{
+  "entity": "fid_coastal_life:bamboo_razor_clam",
+  "ingredient": "flavor_immersed_daily_argo:raw_razor_clam",
+  "reuse_upstream": false,
+  "static": true,
+  "harvest": "shovel",
+  "food_category": "fid_coastal_life:foods/raw_razor_clams",
+  "spawn": {
+    "order": 20,
+    "weight": 45,
+    "group_size": 1,
+    "max_depth": 5,
+    "local_cap": 4,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:substrate/mud"
+        ]
+      }
+    ]
+  }
+}

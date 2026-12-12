@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_oysters"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:steamed_garlic_oyster",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 160
+}

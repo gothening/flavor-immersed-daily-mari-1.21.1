@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:red_sea_squirt",
+  "ingredient": "fid_coastal_life:specimen_red_sea_squirt",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1009,
+    "weight": 30,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

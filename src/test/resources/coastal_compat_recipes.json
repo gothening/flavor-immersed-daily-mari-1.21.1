@@ -1,0 +1,540 @@
+[
+  {
+    "recipe": "flavor_immersed_daily_argo:boiled_prawn_pot",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_large_prawns",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:boiled_prawn",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:boiled_prawn_pressurecooker",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_large_prawns",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:boiled_prawn",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:boiled_prawn_steambox",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_large_prawns",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:boiled_prawn",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:braised_abalone",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_abalones",
+        "original": "flavor_immersed_daily_argo:raw_abalone"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:braised_abalone",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:clam_chive_dough_drop_soup",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_clams",
+        "original": "flavor_immersed_daily_argo:raw_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:clam_chive_dough_drop_soup",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:oyster_sauce",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_oysters",
+        "original": "flavor_immersed_daily_argo:raw_oyster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:oyster_sauce",
+    "count": 2,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:razor_clam_scrambled_eggs",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_razor_clams",
+        "original": "flavor_immersed_daily_argo:raw_razor_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:razor_clam_scrambled_eggs",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_abalone_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_abalones",
+        "original": "flavor_immersed_daily_argo:raw_abalone"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_abalone",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_abalone_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_abalones",
+        "original": "flavor_immersed_daily_argo:raw_abalone"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_abalone",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_abalone_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_abalones",
+        "original": "flavor_immersed_daily_argo:raw_abalone"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_abalone",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_clam_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_clams",
+        "original": "flavor_immersed_daily_argo:raw_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_clam",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_clam_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_clams",
+        "original": "flavor_immersed_daily_argo:raw_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_clam",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_clam_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_clams",
+        "original": "flavor_immersed_daily_argo:raw_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_clam",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_oyster_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_oysters",
+        "original": "flavor_immersed_daily_argo:raw_oyster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_oyster",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_oyster_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_oysters",
+        "original": "flavor_immersed_daily_argo:raw_oyster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_oyster",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_oyster_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_oysters",
+        "original": "flavor_immersed_daily_argo:raw_oyster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_oyster",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_razor_clam_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_razor_clams",
+        "original": "flavor_immersed_daily_argo:raw_razor_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_razor_clam",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_razor_clam_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_razor_clams",
+        "original": "flavor_immersed_daily_argo:raw_razor_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_razor_clam",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_razor_clam_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_razor_clams",
+        "original": "flavor_immersed_daily_argo:raw_razor_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_razor_clam",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_scallop_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_scallops",
+        "original": "flavor_immersed_daily_argo:raw_scallop"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_scallop",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_scallop_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_scallops",
+        "original": "flavor_immersed_daily_argo:raw_scallop"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_scallop",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_scallop_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_scallops",
+        "original": "flavor_immersed_daily_argo:raw_scallop"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_scallop",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_sea_urchin_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_sea_urchins",
+        "original": "flavor_immersed_daily_argo:raw_sea_urchin"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_sea_urchin",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_sea_urchin_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_sea_urchins",
+        "original": "flavor_immersed_daily_argo:raw_sea_urchin"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_sea_urchin",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_sea_urchin_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_sea_urchins",
+        "original": "flavor_immersed_daily_argo:raw_sea_urchin"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_sea_urchin",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_swimming_crab_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs",
+        "original": "flavor_immersed_daily_argo:raw_swimming_crab"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_swimming_crab",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_swimming_crab_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs",
+        "original": "flavor_immersed_daily_argo:raw_swimming_crab"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_swimming_crab",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:roast_swimming_crab_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs",
+        "original": "flavor_immersed_daily_argo:raw_swimming_crab"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:roast_swimming_crab",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:sea_urchin_luffa_soup",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_sea_urchins",
+        "original": "flavor_immersed_daily_argo:raw_sea_urchin"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:sea_urchin_luffa_soup",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:sea_urchin_steamed_egg",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_sea_urchins",
+        "original": "flavor_immersed_daily_argo:raw_sea_urchin"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:sea_urchin_steamed_egg",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:shrimp_meat_from_campfire_cooking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_shrimps",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:shrimp_meat",
+    "count": 1,
+    "type": "minecraft:campfire_cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:shrimp_meat_from_smelting",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_shrimps",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:shrimp_meat",
+    "count": 1,
+    "type": "minecraft:smelting"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:shrimp_meat_from_smoking",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_shrimps",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:shrimp_meat",
+    "count": 1,
+    "type": "minecraft:smoking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:steamed_lobster_pot",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_lobsters",
+        "original": "flavor_immersed_daily_argo:raw_lobster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:steamed_lobster",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:steamed_lobster_pressurecooker",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_lobsters",
+        "original": "flavor_immersed_daily_argo:raw_lobster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:steamed_lobster",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:steamed_lobster_steambox",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_lobsters",
+        "original": "flavor_immersed_daily_argo:raw_lobster"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:steamed_lobster",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:steamed_swimming_crab_pot",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs",
+        "original": "flavor_immersed_daily_argo:raw_swimming_crab"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:steamed_swimming_crab",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:steamed_swimming_crab_pressurecooker",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs",
+        "original": "flavor_immersed_daily_argo:raw_swimming_crab"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:steamed_swimming_crab",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:steamed_swimming_crab_steambox",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs",
+        "original": "flavor_immersed_daily_argo:raw_swimming_crab"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:steamed_swimming_crab",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:stir_fried_clams",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_clams",
+        "original": "flavor_immersed_daily_argo:raw_clam"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:stir_fried_clams",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  },
+  {
+    "recipe": "flavor_immersed_daily_argo:typhoon_shelter_prawn",
+    "modified": [
+      {
+        "index": 0,
+        "tag": "fid_coastal_life:foods/raw_large_prawns",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      },
+      {
+        "index": 1,
+        "tag": "fid_coastal_life:foods/raw_large_prawns",
+        "original": "flavor_immersed_daily_argo:raw_prawn"
+      }
+    ],
+    "output": "flavor_immersed_daily_argo:typhoon_shelter_prawn",
+    "count": 1,
+    "type": "fidworkblock:cooking"
+  }
+]

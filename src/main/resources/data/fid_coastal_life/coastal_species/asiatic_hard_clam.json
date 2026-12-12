@@ -1,0 +1,28 @@
+{
+  "entity": "fid_coastal_life:asiatic_hard_clam",
+  "ingredient": "fid_coastal_life:raw_asiatic_hard_clam",
+  "static": true,
+  "harvest": "shovel",
+  "food_category": "fid_coastal_life:foods/raw_clams",
+  "spawn": {
+    "order": 1047,
+    "weight": 65,
+    "max_depth": 5,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:substrate/mud"
+        ]
+      }
+    ]
+  }
+}

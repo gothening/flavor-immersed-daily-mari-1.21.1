@@ -1,0 +1,20 @@
+{
+  "entity": "fid_coastal_life:stalked_sea_squirt",
+  "ingredient": "fid_coastal_life:specimen_stalked_sea_squirt",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1007,
+    "weight": 25,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

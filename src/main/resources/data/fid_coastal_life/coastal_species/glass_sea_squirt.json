@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:glass_sea_squirt",
+  "ingredient": "fid_coastal_life:specimen_glass_sea_squirt",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1008,
+    "weight": 20,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

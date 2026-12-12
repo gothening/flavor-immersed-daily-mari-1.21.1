@@ -1,0 +1,28 @@
+{
+  "entity": "fid_coastal_life:fiddler_crab",
+  "ingredient": "fid_coastal_life:specimen_fiddler_crab",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1030,
+    "weight": 80,
+    "max_depth": 1,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:substrate/mud"
+        ]
+      }
+    ],
+    "min_depth": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "entity": "fid_coastal_life:yesso_scallop",
+  "ingredient": "fid_coastal_life:raw_yesso_scallop",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "fid_coastal_life:foods/raw_scallops",
+  "spawn": {
+    "order": 1040,
+    "weight": 40,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

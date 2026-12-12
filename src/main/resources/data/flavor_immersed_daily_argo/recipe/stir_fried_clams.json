@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_clams"
+    },
+    {
+      "item": "flavor_immersed_daily:redrepper"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:stir_fried_clams",
+    "count": 1
+  },
+  "cookingTime": 100
+}

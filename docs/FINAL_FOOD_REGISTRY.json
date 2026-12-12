@@ -1,0 +1,2089 @@
+{
+  "dishes": [
+    {
+      "category": "清蒸",
+      "zh": "清蒸梭子蟹",
+      "en": "Steamed Swimming Crab",
+      "item": "flavor_immersed_daily_argo:steamed_swimming_crab",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:steamed_swimming_crab_steambox",
+      "note": "沿用清蒸三疣梭子蟹，配方使用梭子蟹专用标签。",
+      "station": "steambox",
+      "registered_names": {
+        "zh_cn": "清蒸梭子蟹",
+        "en_us": "Steamed Swimming Crab"
+      },
+      "recipe_override": "src/main/resources/data/flavor_immersed_daily_argo/recipe/steamed_swimming_crab_steambox.json",
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "清蒸",
+      "zh": "清蒸龙虾",
+      "en": "Steamed Lobster",
+      "item": "flavor_immersed_daily_argo:steamed_lobster",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:steamed_lobster_steambox",
+      "note": "沿用 FIDA 多份龙虾。",
+      "station": "steambox",
+      "registered_names": {
+        "zh_cn": "蒸龙虾",
+        "en_us": "Steamed Lobster"
+      },
+      "recipe_override": "src/main/resources/data/flavor_immersed_daily_argo/recipe/steamed_lobster_steambox.json",
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "清蒸",
+      "zh": "蒜蓉粉丝扇贝",
+      "en": "Garlic Vermicelli Scallop",
+      "item": "flavor_immersed_daily_argo:garlic_vermicelli_scallop",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:garlic_vermicelli_scallop",
+      "note": "沿用 FIDA 蒜蓉粉丝烤扇贝，烤制原料已适配扇贝类。",
+      "station": "minecraft:crafting_shapeless",
+      "registered_names": {
+        "zh_cn": "蒜蓉粉丝烤扇贝",
+        "en_us": "Garlic Vermicelli Scallop"
+      },
+      "recipe_override": null,
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "清蒸",
+      "zh": "蒜蓉生蚝",
+      "en": "Steamed Garlic Oysters",
+      "item": "fid_coastal_life:steamed_garlic_oyster",
+      "source": "local",
+      "recipe": "fid_coastal_life:steamed_garlic_oyster",
+      "station": "steambox",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_oysters",
+        "flavor_immersed_daily_argo:garlic_mince"
+      ],
+      "texture_style": "oyster",
+      "cookingTime": 160,
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_oysters"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:steamed_garlic_oyster",
+          "count": 1
+        },
+        "appliance": "steambox",
+        "cookingTime": 160
+      },
+      "registered_names": {
+        "zh_cn": "蒜蓉生蚝",
+        "en_us": "Steamed Garlic Oysters"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "清蒸",
+      "zh": "清蒸鲍鱼",
+      "en": "Steamed Abalone",
+      "item": "fid_coastal_life:steamed_abalone",
+      "source": "local",
+      "recipe": "fid_coastal_life:steamed_abalone",
+      "station": "steambox",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_abalones",
+        "flavor_immersed_daily:ginger"
+      ],
+      "texture_style": "abalone",
+      "cookingTime": 170,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_abalones"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:steamed_abalone",
+          "count": 1
+        },
+        "appliance": "steambox",
+        "cookingTime": 170
+      },
+      "registered_names": {
+        "zh_cn": "清蒸鲍鱼",
+        "en_us": "Steamed Abalone"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "清蒸",
+      "zh": "清蒸海菠萝",
+      "en": "Steamed Sea Pineapple",
+      "item": "fid_coastal_life:steamed_sea_pineapple",
+      "source": "local",
+      "recipe": "fid_coastal_life:steamed_sea_pineapple",
+      "station": "steambox",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_sea_squirts",
+        "flavor_immersed_daily:ginger"
+      ],
+      "texture_style": "squirt",
+      "cookingTime": 150,
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_sea_squirts"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:steamed_sea_pineapple",
+          "count": 1
+        },
+        "appliance": "steambox",
+        "cookingTime": 150
+      },
+      "registered_names": {
+        "zh_cn": "清蒸海菠萝",
+        "en_us": "Steamed Sea Pineapple"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "葱姜炒蟹",
+      "en": "Ginger Scallion Crab",
+      "item": "fid_coastal_life:ginger_scallion_crab",
+      "source": "local",
+      "recipe": "fid_coastal_life:ginger_scallion_crab",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_crabs",
+        "flavor_immersed_daily:ginger",
+        "flavor_immersed_daily:scallion_2"
+      ],
+      "texture_style": "crab",
+      "cookingTime": 110,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_crabs"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          },
+          {
+            "item": "flavor_immersed_daily:scallion_2"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:ginger_scallion_crab",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 110
+      },
+      "registered_names": {
+        "zh_cn": "葱姜炒蟹",
+        "en_us": "Ginger Scallion Crab"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "辣炒花蛤",
+      "en": "Stir Fried Clams",
+      "item": "flavor_immersed_daily_argo:stir_fried_clams",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:stir_fried_clams",
+      "note": "原菜是 FIDA 炒花蛤，保留原辣椒和炒锅。",
+      "station": "wok",
+      "registered_names": {
+        "zh_cn": "爆炒花蛤",
+        "en_us": "Stir-Fried Clams"
+      },
+      "recipe_override": "src/main/resources/data/flavor_immersed_daily_argo/recipe/stir_fried_clams.json",
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "爆炒蛏子",
+      "en": "Flash-Fried Razor Clams",
+      "item": "fid_coastal_life:flash_fried_razor_clam",
+      "source": "local",
+      "recipe": "fid_coastal_life:flash_fried_razor_clam",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_razor_clams",
+        "flavor_immersed_daily_argo:garlic_mince",
+        "flavor_immersed_daily:greenpepper"
+      ],
+      "texture_style": "razor",
+      "cookingTime": 95,
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_razor_clams"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          },
+          {
+            "item": "flavor_immersed_daily:greenpepper"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:flash_fried_razor_clam",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 95
+      },
+      "registered_names": {
+        "zh_cn": "爆炒蛏子",
+        "en_us": "Flash-Fried Razor Clams"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "椒盐皮皮虾",
+      "en": "Salt Pepper Mantis Shrimp",
+      "item": "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp",
+      "note": "口虾蛄复用原有生料，椒盐配方保持原料范围。",
+      "station": "wok",
+      "registered_names": {
+        "zh_cn": "椒盐皮皮虾",
+        "en_us": "Salt and Pepper Mantis Shrimp"
+      },
+      "recipe_override": null,
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "避风塘炒蟹",
+      "en": "Typhoon Shelter Crab",
+      "item": "fid_coastal_life:typhoon_shelter_crab",
+      "source": "local",
+      "recipe": "fid_coastal_life:typhoon_shelter_crab",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_crabs",
+        "flavor_immersed_daily_argo:garlic_mince",
+        "flavor_immersed_daily:drieddicedbread",
+        "flavor_immersed_daily:chillipowder"
+      ],
+      "texture_style": "fried_crab",
+      "cookingTime": 130,
+      "nutrition": 10,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_crabs"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          },
+          {
+            "item": "flavor_immersed_daily:drieddicedbread"
+          },
+          {
+            "item": "flavor_immersed_daily:chillipowder"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:typhoon_shelter_crab",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 130
+      },
+      "registered_names": {
+        "zh_cn": "避风塘炒蟹",
+        "en_us": "Typhoon Shelter Crab"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "油焖大虾",
+      "en": "Braised Prawns",
+      "item": "flavor_immersed_daily_argo:braised_prawns",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:braised_prawns",
+      "note": "原有多阶段菜。保留两份水煮大虾和原炒锅，前置水煮可用大型对虾。",
+      "station": "wok",
+      "registered_names": {
+        "zh_cn": "油焖大虾",
+        "en_us": "Braised Prawns"
+      },
+      "recipe_override": null,
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "黑椒虾仁",
+      "en": "Black Pepper Shrimp",
+      "item": "fid_coastal_life:black_pepper_shrimp",
+      "source": "local",
+      "recipe": "fid_coastal_life:black_pepper_shrimp",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_shrimps",
+        "fid_coastal_life:black_pepper_blend"
+      ],
+      "texture_style": "pepper_prawn",
+      "cookingTime": 110,
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_shrimps"
+          },
+          {
+            "item": "fid_coastal_life:black_pepper_blend"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:black_pepper_shrimp",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 110
+      },
+      "registered_names": {
+        "zh_cn": "黑椒虾仁",
+        "en_us": "Black Pepper Shrimp"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "炒制",
+      "zh": "香辣海参",
+      "en": "Spicy Sea Cucumber",
+      "item": "fid_coastal_life:spicy_sea_cucumber",
+      "source": "local",
+      "recipe": "fid_coastal_life:spicy_sea_cucumber",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_sea_cucumbers",
+        "flavor_immersed_daily:chillipowder",
+        "flavor_immersed_daily:scallion_2",
+        "flavor_immersed_daily:soy"
+      ],
+      "texture_style": "cucumber",
+      "cookingTime": 125,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_sea_cucumbers"
+          },
+          {
+            "item": "flavor_immersed_daily:chillipowder"
+          },
+          {
+            "item": "flavor_immersed_daily:scallion_2"
+          },
+          {
+            "item": "flavor_immersed_daily:soy"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:spicy_sea_cucumber",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 125
+      },
+      "registered_names": {
+        "zh_cn": "香辣海参",
+        "en_us": "Spicy Sea Cucumber"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "烧烤与焗制",
+      "zh": "炭烤生蚝",
+      "en": "Roast Oyster",
+      "item": "flavor_immersed_daily_argo:roast_oyster",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:roast_oyster_from_campfire_cooking",
+      "note": "保留篝火烤生蚝原产物和加工时间。",
+      "station": "minecraft:campfire_cooking",
+      "registered_names": {
+        "zh_cn": "烤生蚝",
+        "en_us": "Roast Oyster"
+      },
+      "recipe_override": "src/main/resources/data/flavor_immersed_daily_argo/recipe/roast_oyster_from_campfire_cooking.json",
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "烧烤与焗制",
+      "zh": "蒜香烤扇贝",
+      "en": "Grilled Garlic Scallops",
+      "item": "fid_coastal_life:grilled_garlic_scallop",
+      "source": "local",
+      "recipe": "fid_coastal_life:grilled_garlic_scallop",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_scallops",
+        "flavor_immersed_daily_argo:garlic_mince"
+      ],
+      "texture_style": "scallop",
+      "cookingTime": 155,
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_scallops"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:grilled_garlic_scallop",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 155
+      },
+      "registered_names": {
+        "zh_cn": "蒜香烤扇贝",
+        "en_us": "Grilled Garlic Scallops"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "烧烤与焗制",
+      "zh": "芝士焗龙虾",
+      "en": "Cheese-Baked Lobster",
+      "item": "fid_coastal_life:cheese_baked_lobster",
+      "source": "local",
+      "recipe": "fid_coastal_life:cheese_baked_lobster",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_lobsters",
+        "fid_coastal_life:coastal_cheese",
+        "flavor_immersed_daily:butter"
+      ],
+      "texture_style": "cheese_lobster",
+      "cookingTime": 185,
+      "nutrition": 10,
+      "saturation": 0.7,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_lobsters"
+          },
+          {
+            "item": "fid_coastal_life:coastal_cheese"
+          },
+          {
+            "item": "flavor_immersed_daily:butter"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:cheese_baked_lobster",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 185
+      },
+      "registered_names": {
+        "zh_cn": "芝士焗龙虾",
+        "en_us": "Cheese-Baked Lobster"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "烧烤与焗制",
+      "zh": "黄油烤虾",
+      "en": "Butter-Grilled Prawns",
+      "item": "fid_coastal_life:butter_grilled_prawn",
+      "source": "local",
+      "recipe": "fid_coastal_life:butter_grilled_prawn",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_large_prawns",
+        "flavor_immersed_daily:butter"
+      ],
+      "texture_style": "butter_prawn",
+      "cookingTime": 155,
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_large_prawns"
+          },
+          {
+            "item": "flavor_immersed_daily:butter"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:butter_grilled_prawn",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 155
+      },
+      "registered_names": {
+        "zh_cn": "黄油烤虾",
+        "en_us": "Butter-Grilled Prawns"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "烧烤与焗制",
+      "zh": "盐烤对虾",
+      "en": "Salt-Grilled Prawns",
+      "item": "fid_coastal_life:salt_grilled_prawn",
+      "source": "local",
+      "recipe": "fid_coastal_life:salt_grilled_prawn",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_large_prawns",
+        "flavor_immersed_daily:salt"
+      ],
+      "texture_style": "salt_prawn",
+      "cookingTime": 135,
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_large_prawns"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:salt_grilled_prawn",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 135
+      },
+      "registered_names": {
+        "zh_cn": "盐烤对虾",
+        "en_us": "Salt-Grilled Prawns"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "烧烤与焗制",
+      "zh": "芝士焗生蚝",
+      "en": "Cheese-Baked Oysters",
+      "item": "fid_coastal_life:cheese_baked_oyster",
+      "source": "local",
+      "recipe": "fid_coastal_life:cheese_baked_oyster",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_oysters",
+        "fid_coastal_life:coastal_cheese",
+        "flavor_immersed_daily_argo:garlic_mince"
+      ],
+      "texture_style": "cheese_oyster",
+      "cookingTime": 165,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_oysters"
+          },
+          {
+            "item": "fid_coastal_life:coastal_cheese"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:cheese_baked_oyster",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 165
+      },
+      "registered_names": {
+        "zh_cn": "芝士焗生蚝",
+        "en_us": "Cheese-Baked Oysters"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "海鲜粥",
+      "en": "Seafood Congee",
+      "item": "fid_coastal_life:seafood_congee",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_congee",
+      "station": "pot",
+      "ingredients": [
+        "flavor_immersed_daily:paddygrain",
+        "#fid_coastal_life:foods/raw_shrimps",
+        "#fid_coastal_life:foods/raw_clams",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "congee",
+      "cookingTime": 185,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily:paddygrain"
+          },
+          {
+            "tag": "fid_coastal_life:foods/raw_shrimps"
+          },
+          {
+            "tag": "fid_coastal_life:foods/raw_clams"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_congee",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 185,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海鲜粥",
+        "en_us": "Seafood Congee"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "蛤蜊豆腐汤",
+      "en": "Clam and Tofu Soup",
+      "item": "fid_coastal_life:clam_tofu_soup",
+      "source": "local",
+      "recipe": "fid_coastal_life:clam_tofu_soup",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_clams",
+        "flavor_immersed_daily:toufu",
+        "flavor_immersed_daily:tidywater",
+        "flavor_immersed_daily:ginger"
+      ],
+      "texture_style": "tofu",
+      "cookingTime": 150,
+      "nutrition": 7,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_clams"
+          },
+          {
+            "item": "flavor_immersed_daily:toufu"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:clam_tofu_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 150,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "蛤蜊豆腐汤",
+        "en_us": "Clam and Tofu Soup"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "海鲜菌菇汤",
+      "en": "Seafood Mushroom Soup",
+      "item": "fid_coastal_life:seafood_mushroom_soup",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_mushroom_soup",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_whelks",
+        "flavor_immersed_daily:fragrantmushroom",
+        "flavor_immersed_daily:tidywater",
+        "flavor_immersed_daily:scallion_2"
+      ],
+      "texture_style": "mushroom",
+      "cookingTime": 155,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_whelks"
+          },
+          {
+            "item": "flavor_immersed_daily:fragrantmushroom"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          },
+          {
+            "item": "flavor_immersed_daily:scallion_2"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_mushroom_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 155,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海鲜菌菇汤",
+        "en_us": "Seafood Mushroom Soup"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "龙虾浓汤",
+      "en": "Lobster Bisque",
+      "item": "fid_coastal_life:lobster_bisque",
+      "source": "local",
+      "recipe": "fid_coastal_life:lobster_bisque",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_lobsters",
+        "flavor_immersed_daily:cream",
+        "flavor_immersed_daily:tomato",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "bisque",
+      "cookingTime": 205,
+      "nutrition": 9,
+      "saturation": 0.7,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_lobsters"
+          },
+          {
+            "item": "flavor_immersed_daily:cream"
+          },
+          {
+            "item": "flavor_immersed_daily:tomato"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:lobster_bisque",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 205,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "龙虾浓汤",
+        "en_us": "Lobster Bisque"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "鲍鱼炖鸡",
+      "en": "Abalone Chicken Stew",
+      "item": "fid_coastal_life:abalone_chicken_stew",
+      "source": "local",
+      "recipe": "fid_coastal_life:abalone_chicken_stew",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_abalones",
+        "minecraft:chicken",
+        "flavor_immersed_daily:ginger",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "chicken",
+      "cookingTime": 215,
+      "nutrition": 10,
+      "saturation": 0.7,
+      "bowl": true,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_abalones"
+          },
+          {
+            "item": "minecraft:chicken"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:abalone_chicken_stew",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 215,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "鲍鱼炖鸡",
+        "en_us": "Abalone Chicken Stew"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "葱烧海参",
+      "en": "Scallion Sea Cucumber",
+      "item": "flavor_immersed_daily_argo:scallion_sea_cucumber",
+      "source": "upstream",
+      "recipe": "flavor_immersed_daily_argo:scallion_sea_cucumber",
+      "note": "沿用 FIDA 原葱烧海参、原炒锅与两项配料。",
+      "station": "wok",
+      "registered_names": {
+        "zh_cn": "葱烧海参",
+        "en_us": "Scallion Braised Sea Cucumber"
+      },
+      "recipe_override": null,
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "佛跳墙",
+      "en": "Buddha Jumps Over the Wall",
+      "item": "fid_coastal_life:buddha_jumps_over_wall",
+      "source": "local",
+      "recipe": "fid_coastal_life:buddha_jumps_over_wall",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_abalones",
+        "#fid_coastal_life:foods/raw_sea_cucumbers",
+        "#fid_coastal_life:foods/raw_scallops",
+        "minecraft:chicken",
+        "flavor_immersed_daily:fragrantmushroom",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "festival",
+      "cookingTime": 255,
+      "nutrition": 12,
+      "saturation": 0.7,
+      "bowl": true,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_abalones"
+          },
+          {
+            "tag": "fid_coastal_life:foods/raw_sea_cucumbers"
+          },
+          {
+            "tag": "fid_coastal_life:foods/raw_scallops"
+          },
+          {
+            "item": "minecraft:chicken"
+          },
+          {
+            "item": "flavor_immersed_daily:fragrantmushroom"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:buddha_jumps_over_wall",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 255,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "佛跳墙",
+        "en_us": "Buddha Jumps Over the Wall"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "汤羹与炖煮",
+      "zh": "海鲜味噌汤",
+      "en": "Seafood Miso Soup",
+      "item": "fid_coastal_life:seafood_miso_soup",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_miso_soup",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_cockles",
+        "fid_coastal_life:white_miso",
+        "flavor_immersed_daily:toufu",
+        "minecraft:dried_kelp",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "miso",
+      "cookingTime": 155,
+      "nutrition": 7,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_cockles"
+          },
+          {
+            "item": "fid_coastal_life:white_miso"
+          },
+          {
+            "item": "flavor_immersed_daily:toufu"
+          },
+          {
+            "item": "minecraft:dried_kelp"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_miso_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 155,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海鲜味噌汤",
+        "en_us": "Seafood Miso Soup"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "海胆寿司",
+      "en": "Sea Urchin Sushi",
+      "item": "fid_coastal_life:sea_urchin_sushi",
+      "source": "local",
+      "recipe": "fid_coastal_life:sea_urchin_sushi",
+      "station": "crafting",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_sea_urchins",
+        "flavor_immersed_daily:rice",
+        "minecraft:dried_kelp"
+      ],
+      "texture_style": "uni_sushi",
+      "cookingTime": 120,
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_sea_urchins"
+          },
+          {
+            "item": "flavor_immersed_daily:rice"
+          },
+          {
+            "item": "minecraft:dried_kelp"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:sea_urchin_sushi",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海胆寿司",
+        "en_us": "Sea Urchin Sushi"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "海胆盖饭",
+      "en": "Sea Urchin Rice Bowl",
+      "item": "fid_coastal_life:sea_urchin_rice",
+      "source": "local",
+      "recipe": "fid_coastal_life:sea_urchin_rice",
+      "station": "crafting",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_sea_urchins",
+        "flavor_immersed_daily:rice",
+        "flavor_immersed_daily:soy",
+        "minecraft:bowl"
+      ],
+      "texture_style": "uni_bowl",
+      "cookingTime": 120,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_sea_urchins"
+          },
+          {
+            "item": "flavor_immersed_daily:rice"
+          },
+          {
+            "item": "flavor_immersed_daily:soy"
+          },
+          {
+            "item": "minecraft:bowl"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:sea_urchin_rice",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海胆盖饭",
+        "en_us": "Sea Urchin Rice Bowl"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "甜虾寿司",
+      "en": "Sweet Shrimp Nigiri",
+      "item": "fid_coastal_life:sweet_shrimp_sushi",
+      "source": "local",
+      "recipe": "fid_coastal_life:sweet_shrimp_sushi",
+      "station": "crafting",
+      "ingredients": [
+        "fid_coastal_life:raw_northern_shrimp",
+        "flavor_immersed_daily:rice",
+        "flavor_immersed_daily:vinegar"
+      ],
+      "texture_style": "nigiri",
+      "cookingTime": 120,
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "fid_coastal_life:raw_northern_shrimp"
+          },
+          {
+            "item": "flavor_immersed_daily:rice"
+          },
+          {
+            "item": "flavor_immersed_daily:vinegar"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:sweet_shrimp_sushi",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "甜虾寿司",
+        "en_us": "Sweet Shrimp Nigiri"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "鲍鱼刺身",
+      "en": "Abalone Sashimi",
+      "item": "fid_coastal_life:abalone_sashimi",
+      "source": "local",
+      "recipe": "fid_coastal_life:abalone_sashimi",
+      "station": "crafting",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_abalones",
+        "flavor_immersed_daily:soy",
+        "flavor_immersed_daily:ginger"
+      ],
+      "texture_style": "sashimi",
+      "cookingTime": 120,
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_abalones"
+          },
+          {
+            "item": "flavor_immersed_daily:soy"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:abalone_sashimi",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "鲍鱼刺身",
+        "en_us": "Abalone Sashimi"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "海鞘拌饭",
+      "en": "Sea Squirt Mixed Rice",
+      "item": "fid_coastal_life:sea_squirt_rice",
+      "source": "local",
+      "recipe": "fid_coastal_life:sea_squirt_rice",
+      "station": "crafting",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_sea_squirts",
+        "flavor_immersed_daily:rice",
+        "flavor_immersed_daily:sesameoil",
+        "minecraft:bowl"
+      ],
+      "texture_style": "squirt_bowl",
+      "cookingTime": 120,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_sea_squirts"
+          },
+          {
+            "item": "flavor_immersed_daily:rice"
+          },
+          {
+            "item": "flavor_immersed_daily:sesameoil"
+          },
+          {
+            "item": "minecraft:bowl"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:sea_squirt_rice",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海鞘拌饭",
+        "en_us": "Sea Squirt Mixed Rice"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "recipe_test",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "海鲜天妇罗",
+      "en": "Seafood Tempura",
+      "item": "fid_coastal_life:seafood_tempura",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_tempura",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_seafood",
+        "flavor_immersed_daily:wheatflour"
+      ],
+      "texture_style": "tempura",
+      "cookingTime": 165,
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_seafood"
+          },
+          {
+            "item": "flavor_immersed_daily:wheatflour"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_tempura",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 165
+      },
+      "registered_names": {
+        "zh_cn": "海鲜天妇罗",
+        "en_us": "Seafood Tempura"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "海鲜煎饼",
+      "en": "Seafood Pancake",
+      "item": "fid_coastal_life:seafood_pancake",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_pancake",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_seafood",
+        "flavor_immersed_daily:flourpaste"
+      ],
+      "texture_style": "pancake",
+      "cookingTime": 175,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_seafood"
+          },
+          {
+            "item": "flavor_immersed_daily:flourpaste"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_pancake",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 175
+      },
+      "registered_names": {
+        "zh_cn": "海鲜煎饼",
+        "en_us": "Seafood Pancake"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "日韩",
+      "zh": "海鲜乌冬面",
+      "en": "Seafood Udon",
+      "item": "fid_coastal_life:seafood_udon",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_udon",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_shrimps",
+        "flavor_immersed_daily:rawcoarsenoodles",
+        "flavor_immersed_daily:soy",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "udon",
+      "cookingTime": 170,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_shrimps"
+          },
+          {
+            "item": "flavor_immersed_daily:rawcoarsenoodles"
+          },
+          {
+            "item": "flavor_immersed_daily:soy"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_udon",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 170,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "海鲜乌冬面",
+        "en_us": "Seafood Udon"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "西班牙海鲜饭",
+      "en": "Spanish Seafood Rice",
+      "item": "fid_coastal_life:spanish_seafood_rice",
+      "source": "local",
+      "recipe": "fid_coastal_life:spanish_seafood_rice",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_shrimps",
+        "#fid_coastal_life:foods/raw_mussels",
+        "flavor_immersed_daily:paddygrain",
+        "flavor_immersed_daily:tomato"
+      ],
+      "texture_style": "paella",
+      "cookingTime": 165,
+      "nutrition": 10,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_shrimps"
+          },
+          {
+            "tag": "fid_coastal_life:foods/raw_mussels"
+          },
+          {
+            "item": "flavor_immersed_daily:paddygrain"
+          },
+          {
+            "item": "flavor_immersed_daily:tomato"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:spanish_seafood_rice",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 165
+      },
+      "registered_names": {
+        "zh_cn": "西班牙海鲜饭",
+        "en_us": "Spanish Seafood Rice"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "龙虾卷",
+      "en": "Lobster Roll",
+      "item": "fid_coastal_life:lobster_roll",
+      "source": "local",
+      "recipe": "fid_coastal_life:lobster_roll",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_lobsters",
+        "minecraft:bread",
+        "flavor_immersed_daily:butter"
+      ],
+      "texture_style": "roll",
+      "cookingTime": 155,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_lobsters"
+          },
+          {
+            "item": "minecraft:bread"
+          },
+          {
+            "item": "flavor_immersed_daily:butter"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:lobster_roll",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 155
+      },
+      "registered_names": {
+        "zh_cn": "龙虾卷",
+        "en_us": "Lobster Roll"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "奶油海鲜意面",
+      "en": "Creamy Seafood Pasta",
+      "item": "fid_coastal_life:creamy_seafood_pasta",
+      "source": "local",
+      "recipe": "fid_coastal_life:creamy_seafood_pasta",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_seafood",
+        "flavor_immersed_daily:rawnoodles",
+        "flavor_immersed_daily:cream",
+        "flavor_immersed_daily_argo:garlic_mince"
+      ],
+      "texture_style": "pasta",
+      "cookingTime": 160,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_seafood"
+          },
+          {
+            "item": "flavor_immersed_daily:rawnoodles"
+          },
+          {
+            "item": "flavor_immersed_daily:cream"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:creamy_seafood_pasta",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 160
+      },
+      "registered_names": {
+        "zh_cn": "奶油海鲜意面",
+        "en_us": "Creamy Seafood Pasta"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "蛤蜊浓汤",
+      "en": "Clam Chowder",
+      "item": "fid_coastal_life:clam_chowder",
+      "source": "local",
+      "recipe": "fid_coastal_life:clam_chowder",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_clams",
+        "flavor_immersed_daily:cream",
+        "minecraft:potato",
+        "flavor_immersed_daily:celery",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "chowder",
+      "cookingTime": 185,
+      "nutrition": 9,
+      "saturation": 0.7,
+      "bowl": true,
+      "servings": 1,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_clams"
+          },
+          {
+            "item": "flavor_immersed_daily:cream"
+          },
+          {
+            "item": "minecraft:potato"
+          },
+          {
+            "item": "flavor_immersed_daily:celery"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:clam_chowder",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 185,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "registered_names": {
+        "zh_cn": "蛤蜊浓汤",
+        "en_us": "Clam Chowder"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "蟹肉饼",
+      "en": "Crab Cakes",
+      "item": "fid_coastal_life:crab_cakes",
+      "source": "local",
+      "recipe": "fid_coastal_life:crab_cakes",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_crabs",
+        "flavor_immersed_daily:drieddicedbread"
+      ],
+      "texture_style": "cakes",
+      "cookingTime": 150,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_crabs"
+          },
+          {
+            "item": "flavor_immersed_daily:drieddicedbread"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:crab_cakes",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 150
+      },
+      "registered_names": {
+        "zh_cn": "蟹肉饼",
+        "en_us": "Crab Cakes"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "黄油柠檬虾",
+      "en": "Lemon Butter Shrimp",
+      "item": "fid_coastal_life:lemon_butter_shrimp",
+      "source": "local",
+      "recipe": "fid_coastal_life:lemon_butter_shrimp",
+      "station": "wok",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_shrimps",
+        "flavor_immersed_daily:butter",
+        "flavor_immersed_daily:lemon"
+      ],
+      "texture_style": "lemon",
+      "cookingTime": 125,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_shrimps"
+          },
+          {
+            "item": "flavor_immersed_daily:butter"
+          },
+          {
+            "item": "flavor_immersed_daily:lemon"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:lemon_butter_shrimp",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 125
+      },
+      "registered_names": {
+        "zh_cn": "黄油柠檬虾",
+        "en_us": "Lemon Butter Shrimp"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "白汁贻贝",
+      "en": "Mussels in White Sauce",
+      "item": "fid_coastal_life:mussels_in_white_sauce",
+      "source": "local",
+      "recipe": "fid_coastal_life:mussels_in_white_sauce",
+      "station": "pot",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_mussels",
+        "flavor_immersed_daily:cream",
+        "flavor_immersed_daily_argo:garlic_mince",
+        "flavor_immersed_daily:tidywater"
+      ],
+      "texture_style": "mussels",
+      "cookingTime": 160,
+      "nutrition": 8,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": null,
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "fid_coastal_life:foods/raw_mussels"
+          },
+          {
+            "item": "flavor_immersed_daily:cream"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:mussels_in_white_sauce",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 160
+      },
+      "registered_names": {
+        "zh_cn": "白汁贻贝",
+        "en_us": "Mussels in White Sauce"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    },
+    {
+      "category": "西式",
+      "zh": "海鲜披萨",
+      "en": "Seafood Pizza",
+      "item": "fid_coastal_life:seafood_pizza",
+      "source": "local",
+      "recipe": "fid_coastal_life:seafood_pizza",
+      "station": "dryer",
+      "ingredients": [
+        "fid_coastal_life:unbaked_seafood_pizza"
+      ],
+      "texture_style": "pizza",
+      "cookingTime": 210,
+      "nutrition": 10,
+      "saturation": 0.65,
+      "bowl": false,
+      "servings": 2,
+      "mode": "oven",
+      "recipe_definition": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "item": "fid_coastal_life:unbaked_seafood_pizza"
+          }
+        ],
+        "result": {
+          "id": "fid_coastal_life:seafood_pizza",
+          "count": 1
+        },
+        "appliance": "dryer",
+        "cookingTime": 210,
+        "mode": "oven"
+      },
+      "registered_names": {
+        "zh_cn": "海鲜披萨",
+        "en_us": "Seafood Pizza"
+      },
+      "testing": {
+        "recipe_output": "passed",
+        "actual_upstream_device": "passed",
+        "client_rendering": "pending_art_and_user_review"
+      }
+    }
+  ],
+  "components": [
+    {
+      "item": "fid_coastal_life:coastal_cheese",
+      "zh": "海岸奶酪",
+      "en": "Coastal Cheese",
+      "recipe": "fid_coastal_life:coastal_cheese",
+      "station": "crafting",
+      "ingredients": [
+        "minecraft:milk_bucket",
+        "flavor_immersed_daily:salt"
+      ],
+      "count": 2,
+      "model": {
+        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/coastal_cheese.json"
+      }
+    },
+    {
+      "item": "fid_coastal_life:black_pepper_blend",
+      "zh": "黑椒风味调料",
+      "en": "Dark Pepper Seasoning",
+      "recipe": "fid_coastal_life:black_pepper_blend",
+      "station": "crafting",
+      "ingredients": [
+        "flavor_immersed_daily:drysichuanpepper",
+        "flavor_immersed_daily:salt"
+      ],
+      "count": 2,
+      "model": {
+        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/black_pepper_blend.json"
+      }
+    },
+    {
+      "item": "fid_coastal_life:white_miso",
+      "zh": "白味噌",
+      "en": "White Miso",
+      "recipe": "fid_coastal_life:white_miso",
+      "station": "jar",
+      "ingredients": [
+        "flavor_immersed_daily:soakedsoybeans",
+        "flavor_immersed_daily:paddygrain",
+        "flavor_immersed_daily:salt"
+      ],
+      "count": 2,
+      "model": {
+        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/white_miso.json"
+      }
+    },
+    {
+      "item": "fid_coastal_life:unbaked_seafood_pizza",
+      "zh": "未烤海鲜披萨",
+      "en": "Unbaked Seafood Pizza",
+      "recipe": "fid_coastal_life:unbaked_seafood_pizza",
+      "station": "crafting",
+      "ingredients": [
+        "#fid_coastal_life:foods/raw_shrimps",
+        "#fid_coastal_life:foods/raw_clams",
+        "fid_coastal_life:coastal_cheese",
+        "flavor_immersed_daily:tomato",
+        "flavor_immersed_daily:flourpaste"
+      ],
+      "count": 1,
+      "model": {
+        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/unbaked_seafood_pizza.json"
+      }
+    }
+  ]
+}

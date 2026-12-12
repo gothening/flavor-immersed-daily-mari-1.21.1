@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_abalones"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:steamed_abalone",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 170
+}

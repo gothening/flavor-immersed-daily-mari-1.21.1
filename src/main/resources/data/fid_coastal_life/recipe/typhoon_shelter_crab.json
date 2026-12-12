@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_crabs"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    },
+    {
+      "item": "flavor_immersed_daily:drieddicedbread"
+    },
+    {
+      "item": "flavor_immersed_daily:chillipowder"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:typhoon_shelter_crab",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 130
+}

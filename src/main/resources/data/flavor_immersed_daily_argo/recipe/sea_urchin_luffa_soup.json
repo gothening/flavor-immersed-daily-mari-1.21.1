@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_sea_urchins"
+    },
+    {
+      "item": "flavor_immersed_daily:dicedloofach"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:sea_urchin_luffa_soup",
+    "count": 1
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

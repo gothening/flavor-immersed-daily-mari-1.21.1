@@ -1,0 +1,27 @@
+{
+  "entity": "fid_coastal_life:peacock_mantis_shrimp",
+  "ingredient": "fid_coastal_life:specimen_peacock_mantis_shrimp",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1023,
+    "weight": 10,
+    "max_depth": 6,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate",
+          "fid_coastal_life:substrate/reef"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "flavor_immersed_daily_argo:steamed_swimming_crab_steambox",
+    "item": "flavor_immersed_daily_argo:steamed_swimming_crab",
+    "type": "fidworkblock:cooking",
+    "station": "steambox",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_swimming_crabs"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:steamed_lobster_steambox",
+    "item": "flavor_immersed_daily_argo:steamed_lobster",
+    "type": "fidworkblock:cooking",
+    "station": "steambox",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_lobsters"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:garlic_vermicelli_scallop",
+    "item": "flavor_immersed_daily_argo:garlic_vermicelli_scallop",
+    "type": "minecraft:crafting_shapeless",
+    "station": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily_argo:roast_scallop"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      },
+      {
+        "item": "flavor_immersed_daily:driedvermicelli"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:steamed_garlic_oyster",
+    "item": "fid_coastal_life:steamed_garlic_oyster",
+    "type": "fidworkblock:cooking",
+    "station": "steambox",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_oysters"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:steamed_abalone",
+    "item": "fid_coastal_life:steamed_abalone",
+    "type": "fidworkblock:cooking",
+    "station": "steambox",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_abalones"
+      },
+      {
+        "item": "flavor_immersed_daily:ginger"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:steamed_sea_pineapple",
+    "item": "fid_coastal_life:steamed_sea_pineapple",
+    "type": "fidworkblock:cooking",
+    "station": "steambox",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_sea_squirts"
+      },
+      {
+        "item": "flavor_immersed_daily:ginger"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 6,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:ginger_scallion_crab",
+    "item": "fid_coastal_life:ginger_scallion_crab",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_crabs"
+      },
+      {
+        "item": "flavor_immersed_daily:ginger"
+      },
+      {
+        "item": "flavor_immersed_daily:scallion_2"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:stir_fried_clams",
+    "item": "flavor_immersed_daily_argo:stir_fried_clams",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_clams"
+      },
+      {
+        "item": "flavor_immersed_daily:redrepper"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:flash_fried_razor_clam",
+    "item": "fid_coastal_life:flash_fried_razor_clam",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_razor_clams"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      },
+      {
+        "item": "flavor_immersed_daily:greenpepper"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp",
+    "item": "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily_argo:raw_mantis_shrimp"
+      },
+      {
+        "item": "flavor_immersed_daily:redrepper"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:typhoon_shelter_crab",
+    "item": "fid_coastal_life:typhoon_shelter_crab",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_crabs"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      },
+      {
+        "item": "flavor_immersed_daily:drieddicedbread"
+      },
+      {
+        "item": "flavor_immersed_daily:chillipowder"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 10,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:braised_prawns",
+    "item": "flavor_immersed_daily_argo:braised_prawns",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily_argo:boiled_prawn"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:boiled_prawn"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:black_pepper_shrimp",
+    "item": "fid_coastal_life:black_pepper_shrimp",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_shrimps"
+      },
+      {
+        "item": "fid_coastal_life:black_pepper_blend"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:spicy_sea_cucumber",
+    "item": "fid_coastal_life:spicy_sea_cucumber",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_sea_cucumbers"
+      },
+      {
+        "item": "flavor_immersed_daily:chillipowder"
+      },
+      {
+        "item": "flavor_immersed_daily:scallion_2"
+      },
+      {
+        "item": "flavor_immersed_daily:soy"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:roast_oyster_from_campfire_cooking",
+    "item": "flavor_immersed_daily_argo:roast_oyster",
+    "type": "minecraft:campfire_cooking",
+    "station": "minecraft:campfire_cooking",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_oysters"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:grilled_garlic_scallop",
+    "item": "fid_coastal_life:grilled_garlic_scallop",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_scallops"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:cheese_baked_lobster",
+    "item": "fid_coastal_life:cheese_baked_lobster",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_lobsters"
+      },
+      {
+        "item": "fid_coastal_life:coastal_cheese"
+      },
+      {
+        "item": "flavor_immersed_daily:butter"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 10,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:butter_grilled_prawn",
+    "item": "fid_coastal_life:butter_grilled_prawn",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_large_prawns"
+      },
+      {
+        "item": "flavor_immersed_daily:butter"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:salt_grilled_prawn",
+    "item": "fid_coastal_life:salt_grilled_prawn",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_large_prawns"
+      },
+      {
+        "item": "flavor_immersed_daily:salt"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 6,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:cheese_baked_oyster",
+    "item": "fid_coastal_life:cheese_baked_oyster",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_oysters"
+      },
+      {
+        "item": "fid_coastal_life:coastal_cheese"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_congee",
+    "item": "fid_coastal_life:seafood_congee",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily:paddygrain"
+      },
+      {
+        "tag": "fid_coastal_life:foods/raw_shrimps"
+      },
+      {
+        "tag": "fid_coastal_life:foods/raw_clams"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:clam_tofu_soup",
+    "item": "fid_coastal_life:clam_tofu_soup",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_clams"
+      },
+      {
+        "item": "flavor_immersed_daily:toufu"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      },
+      {
+        "item": "flavor_immersed_daily:ginger"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_mushroom_soup",
+    "item": "fid_coastal_life:seafood_mushroom_soup",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_whelks"
+      },
+      {
+        "item": "flavor_immersed_daily:fragrantmushroom"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      },
+      {
+        "item": "flavor_immersed_daily:scallion_2"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:lobster_bisque",
+    "item": "fid_coastal_life:lobster_bisque",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_lobsters"
+      },
+      {
+        "item": "flavor_immersed_daily:cream"
+      },
+      {
+        "item": "flavor_immersed_daily:tomato"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 9,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:abalone_chicken_stew",
+    "item": "fid_coastal_life:abalone_chicken_stew",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_abalones"
+      },
+      {
+        "item": "minecraft:chicken"
+      },
+      {
+        "item": "flavor_immersed_daily:ginger"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 10,
+    "servings": 2,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "flavor_immersed_daily_argo:scallion_sea_cucumber",
+    "item": "flavor_immersed_daily_argo:scallion_sea_cucumber",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily_argo:raw_sea_cucumber"
+      },
+      {
+        "item": "flavor_immersed_daily:scallion_2"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": null,
+    "servings": null,
+    "bowl": null,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:buddha_jumps_over_wall",
+    "item": "fid_coastal_life:buddha_jumps_over_wall",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_abalones"
+      },
+      {
+        "tag": "fid_coastal_life:foods/raw_sea_cucumbers"
+      },
+      {
+        "tag": "fid_coastal_life:foods/raw_scallops"
+      },
+      {
+        "item": "minecraft:chicken"
+      },
+      {
+        "item": "flavor_immersed_daily:fragrantmushroom"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 12,
+    "servings": 2,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_miso_soup",
+    "item": "fid_coastal_life:seafood_miso_soup",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_cockles"
+      },
+      {
+        "item": "fid_coastal_life:white_miso"
+      },
+      {
+        "item": "flavor_immersed_daily:toufu"
+      },
+      {
+        "item": "minecraft:dried_kelp"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:sea_urchin_sushi",
+    "item": "fid_coastal_life:sea_urchin_sushi",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_sea_urchins"
+      },
+      {
+        "item": "flavor_immersed_daily:rice"
+      },
+      {
+        "item": "minecraft:dried_kelp"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 6,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:sea_urchin_rice",
+    "item": "fid_coastal_life:sea_urchin_rice",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_sea_urchins"
+      },
+      {
+        "item": "flavor_immersed_daily:rice"
+      },
+      {
+        "item": "flavor_immersed_daily:soy"
+      },
+      {
+        "item": "minecraft:bowl"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:sweet_shrimp_sushi",
+    "item": "fid_coastal_life:sweet_shrimp_sushi",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "item": "fid_coastal_life:raw_northern_shrimp"
+      },
+      {
+        "item": "flavor_immersed_daily:rice"
+      },
+      {
+        "item": "flavor_immersed_daily:vinegar"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 6,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:abalone_sashimi",
+    "item": "fid_coastal_life:abalone_sashimi",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_abalones"
+      },
+      {
+        "item": "flavor_immersed_daily:soy"
+      },
+      {
+        "item": "flavor_immersed_daily:ginger"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 6,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:sea_squirt_rice",
+    "item": "fid_coastal_life:sea_squirt_rice",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_sea_squirts"
+      },
+      {
+        "item": "flavor_immersed_daily:rice"
+      },
+      {
+        "item": "flavor_immersed_daily:sesameoil"
+      },
+      {
+        "item": "minecraft:bowl"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_tempura",
+    "item": "fid_coastal_life:seafood_tempura",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_seafood"
+      },
+      {
+        "item": "flavor_immersed_daily:wheatflour"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 7,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_pancake",
+    "item": "fid_coastal_life:seafood_pancake",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_seafood"
+      },
+      {
+        "item": "flavor_immersed_daily:flourpaste"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_udon",
+    "item": "fid_coastal_life:seafood_udon",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_shrimps"
+      },
+      {
+        "item": "flavor_immersed_daily:rawcoarsenoodles"
+      },
+      {
+        "item": "flavor_immersed_daily:soy"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:spanish_seafood_rice",
+    "item": "fid_coastal_life:spanish_seafood_rice",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_shrimps"
+      },
+      {
+        "tag": "fid_coastal_life:foods/raw_mussels"
+      },
+      {
+        "item": "flavor_immersed_daily:paddygrain"
+      },
+      {
+        "item": "flavor_immersed_daily:tomato"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 10,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:lobster_roll",
+    "item": "fid_coastal_life:lobster_roll",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_lobsters"
+      },
+      {
+        "item": "minecraft:bread"
+      },
+      {
+        "item": "flavor_immersed_daily:butter"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:creamy_seafood_pasta",
+    "item": "fid_coastal_life:creamy_seafood_pasta",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_seafood"
+      },
+      {
+        "item": "flavor_immersed_daily:rawnoodles"
+      },
+      {
+        "item": "flavor_immersed_daily:cream"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 1,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:clam_chowder",
+    "item": "fid_coastal_life:clam_chowder",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_clams"
+      },
+      {
+        "item": "flavor_immersed_daily:cream"
+      },
+      {
+        "item": "minecraft:potato"
+      },
+      {
+        "item": "flavor_immersed_daily:celery"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": {
+      "id": "minecraft:bowl",
+      "count": 1
+    },
+    "nutrition": 9,
+    "servings": 1,
+    "bowl": true,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:crab_cakes",
+    "item": "fid_coastal_life:crab_cakes",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_crabs"
+      },
+      {
+        "item": "flavor_immersed_daily:drieddicedbread"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:lemon_butter_shrimp",
+    "item": "fid_coastal_life:lemon_butter_shrimp",
+    "type": "fidworkblock:cooking",
+    "station": "wok",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_shrimps"
+      },
+      {
+        "item": "flavor_immersed_daily:butter"
+      },
+      {
+        "item": "flavor_immersed_daily:lemon"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:mussels_in_white_sauce",
+    "item": "fid_coastal_life:mussels_in_white_sauce",
+    "type": "fidworkblock:cooking",
+    "station": "pot",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_mussels"
+      },
+      {
+        "item": "flavor_immersed_daily:cream"
+      },
+      {
+        "item": "flavor_immersed_daily_argo:garlic_mince"
+      },
+      {
+        "item": "flavor_immersed_daily:tidywater"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 8,
+    "servings": 2,
+    "bowl": false,
+    "mode": null
+  },
+  {
+    "id": "fid_coastal_life:seafood_pizza",
+    "item": "fid_coastal_life:seafood_pizza",
+    "type": "fidworkblock:cooking",
+    "station": "dryer",
+    "ingredients": [
+      {
+        "item": "fid_coastal_life:unbaked_seafood_pizza"
+      }
+    ],
+    "count": 1,
+    "container": null,
+    "nutrition": 10,
+    "servings": 2,
+    "bowl": false,
+    "mode": "oven"
+  },
+  {
+    "id": "fid_coastal_life:coastal_cheese",
+    "item": "fid_coastal_life:coastal_cheese",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "item": "minecraft:milk_bucket"
+      },
+      {
+        "item": "flavor_immersed_daily:salt"
+      }
+    ],
+    "count": 2
+  },
+  {
+    "id": "fid_coastal_life:black_pepper_blend",
+    "item": "fid_coastal_life:black_pepper_blend",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily:drysichuanpepper"
+      },
+      {
+        "item": "flavor_immersed_daily:salt"
+      }
+    ],
+    "count": 2
+  },
+  {
+    "id": "fid_coastal_life:white_miso",
+    "item": "fid_coastal_life:white_miso",
+    "type": "fidworkblock:cooking",
+    "station": "jar",
+    "ingredients": [
+      {
+        "item": "flavor_immersed_daily:soakedsoybeans"
+      },
+      {
+        "item": "flavor_immersed_daily:paddygrain"
+      },
+      {
+        "item": "flavor_immersed_daily:salt"
+      }
+    ],
+    "count": 2
+  },
+  {
+    "id": "fid_coastal_life:unbaked_seafood_pizza",
+    "item": "fid_coastal_life:unbaked_seafood_pizza",
+    "type": "minecraft:crafting_shapeless",
+    "station": "crafting",
+    "ingredients": [
+      {
+        "tag": "fid_coastal_life:foods/raw_shrimps"
+      },
+      {
+        "tag": "fid_coastal_life:foods/raw_clams"
+      },
+      {
+        "item": "fid_coastal_life:coastal_cheese"
+      },
+      {
+        "item": "flavor_immersed_daily:tomato"
+      },
+      {
+        "item": "flavor_immersed_daily:flourpaste"
+      }
+    ],
+    "count": 1
+  }
+]

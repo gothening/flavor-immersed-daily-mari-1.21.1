@@ -1,0 +1,28 @@
+{
+  "entity": "fid_coastal_life:japanese_mantis_shrimp",
+  "ingredient": "flavor_immersed_daily_argo:raw_mantis_shrimp",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1022,
+    "weight": 30,
+    "max_depth": 6,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:substrate/mud"
+        ]
+      }
+    ]
+  },
+  "food_category": "fid_coastal_life:foods/raw_mantis_shrimps"
+}

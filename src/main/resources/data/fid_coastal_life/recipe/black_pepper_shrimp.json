@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_shrimps"
+    },
+    {
+      "item": "fid_coastal_life:black_pepper_blend"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:black_pepper_shrimp",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 110
+}

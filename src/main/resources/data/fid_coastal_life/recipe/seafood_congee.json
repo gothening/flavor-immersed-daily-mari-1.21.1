@@ -1,0 +1,27 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:paddygrain"
+    },
+    {
+      "tag": "fid_coastal_life:foods/raw_shrimps"
+    },
+    {
+      "tag": "fid_coastal_life:foods/raw_clams"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:seafood_congee",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 185,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

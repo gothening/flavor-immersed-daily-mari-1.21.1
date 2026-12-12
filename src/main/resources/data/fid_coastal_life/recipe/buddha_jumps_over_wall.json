@@ -1,0 +1,33 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_abalones"
+    },
+    {
+      "tag": "fid_coastal_life:foods/raw_sea_cucumbers"
+    },
+    {
+      "tag": "fid_coastal_life:foods/raw_scallops"
+    },
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "flavor_immersed_daily:fragrantmushroom"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:buddha_jumps_over_wall",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 255,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

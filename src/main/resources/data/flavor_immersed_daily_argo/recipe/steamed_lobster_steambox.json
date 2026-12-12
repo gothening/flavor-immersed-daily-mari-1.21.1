@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "steambox",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_lobsters"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_argo:steamed_lobster",
+    "count": 1
+  },
+  "cookingTime": 200
+}

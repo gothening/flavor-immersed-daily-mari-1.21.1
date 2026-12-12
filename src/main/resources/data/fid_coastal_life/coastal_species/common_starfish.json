@@ -1,0 +1,33 @@
+{
+  "entity": "fid_coastal_life:common_starfish",
+  "ingredient": "fid_coastal_life:specimen_common_starfish",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1015,
+    "weight": 65,
+    "max_depth": 8,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "fid_coastal_life:substrate/sand"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:substrate/sand",
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

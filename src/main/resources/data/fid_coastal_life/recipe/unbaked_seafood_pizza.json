@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "fid_coastal_life:foods/raw_shrimps"
+    },
+    {
+      "tag": "fid_coastal_life:foods/raw_clams"
+    },
+    {
+      "item": "fid_coastal_life:coastal_cheese"
+    },
+    {
+      "item": "flavor_immersed_daily:tomato"
+    },
+    {
+      "item": "flavor_immersed_daily:flourpaste"
+    }
+  ],
+  "result": {
+    "id": "fid_coastal_life:unbaked_seafood_pizza",
+    "count": 1
+  }
+}

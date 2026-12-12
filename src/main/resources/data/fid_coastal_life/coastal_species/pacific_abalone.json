@@ -1,0 +1,30 @@
+{
+  "entity": "fid_coastal_life:pacific_abalone",
+  "ingredient": "flavor_immersed_daily_argo:raw_abalone",
+  "reuse_upstream": false,
+  "static": true,
+  "harvest": "hand",
+  "food_category": "fid_coastal_life:foods/raw_abalones",
+  "spawn": {
+    "order": 110,
+    "weight": 20,
+    "group_size": 1,
+    "max_depth": 8,
+    "local_cap": 3,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "fid_coastal_life:crab_substrate"
+        ]
+      }
+    ]
+  }
+}
