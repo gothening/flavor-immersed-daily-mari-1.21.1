@@ -1,0 +1,2880 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "item": "flavor_immersed_daily_mari:coastal_net",
+      "category": 1,
+      "kind": "other",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:coastal_net"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.net",
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\coastal_net.json"
+      ],
+      "order": 0
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
+      "category": 2,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:beadlet_anemone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\beadlet_anemone.json"
+      ],
+      "order": 1
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
+      "category": 2,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:giant_green_anemone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\giant_green_anemone.json"
+      ],
+      "order": 2
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
+      "category": 2,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:strawberry_anemone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\strawberry_anemone.json"
+      ],
+      "order": 3
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
+      "category": 2,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:snakelocks_anemone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\snakelocks_anemone.json"
+      ],
+      "order": 4
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_plumose_anemone",
+      "category": 2,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:plumose_anemone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\plumose_anemone.json"
+      ],
+      "order": 5
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_sea_pineapple",
+      "category": 3,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:sea_pineapple"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\sea_pineapple.json"
+      ],
+      "order": 6
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+      "category": 3,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:stalked_sea_squirt"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\stalked_sea_squirt.json"
+      ],
+      "order": 7
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
+      "category": 3,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:glass_sea_squirt"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\glass_sea_squirt.json"
+      ],
+      "order": 8
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
+      "category": 3,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:red_sea_squirt"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\red_sea_squirt.json"
+      ],
+      "order": 9
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
+      "category": 4,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:purple_sea_urchin"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\purple_sea_urchin.json"
+      ],
+      "order": 10
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_sea_urchin",
+      "category": 4,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:horse_dung_urchin"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\horse_dung_urchin.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/sea_urchin.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:sea_urchin",
+      "order": 11
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_red_sea_urchin",
+      "category": 4,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:red_sea_urchin"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\red_sea_urchin.json"
+      ],
+      "order": 12
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
+      "category": 4,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:slate_pencil_urchin"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\slate_pencil_urchin.json"
+      ],
+      "order": 13
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+      "category": 4,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:long_spined_urchin"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\long_spined_urchin.json"
+      ],
+      "order": 14
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_common_starfish",
+      "category": 4,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:common_starfish"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\common_starfish.json"
+      ],
+      "order": 15
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_prawn",
+      "category": 5,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:prawn"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\prawn.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/prawn.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:prawn",
+      "order": 16
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
+      "category": 5,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:giant_tiger_prawn"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\giant_tiger_prawn.json"
+      ],
+      "order": 17
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_kuruma_prawn",
+      "category": 5,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:kuruma_prawn"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\kuruma_prawn.json"
+      ],
+      "order": 18
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
+      "category": 5,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:whiteleg_shrimp"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\whiteleg_shrimp.json"
+      ],
+      "order": 19
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_northern_shrimp",
+      "category": 5,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:northern_shrimp"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\northern_shrimp.json"
+      ],
+      "order": 20
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_mantis_shrimp",
+      "category": 5,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:japanese_mantis_shrimp"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\japanese_mantis_shrimp.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/mantis_shrimp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:mantis_shrimp",
+      "order": 21
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+      "category": 5,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:peacock_mantis_shrimp"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\peacock_mantis_shrimp.json"
+      ],
+      "order": 22
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_akiami_shrimp",
+      "category": 5,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/akiami_shrimp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:akiami_shrimp",
+      "order": 23
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_mud_shrimp",
+      "category": 5,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/mud_shrimp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:mud_shrimp",
+      "order": 24
+    },
+    {
+      "item": "flavor_immersed_daily_argo:prawn_bucket",
+      "category": 5,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:prawn",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 25
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_swimming_crab",
+      "category": 6,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:swimming_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\swimming_crab.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/swimming_crab.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:swimming_crab",
+      "order": 26
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_mud_crab",
+      "category": 6,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:mud_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\mud_crab.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/mud_crab.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:mud_crab",
+      "order": 27
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_brown_crab",
+      "category": 6,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:brown_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\brown_crab.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/brown_crab.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:brown_crab",
+      "order": 28
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_king_crab",
+      "category": 6,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:king_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\king_crab.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/king_crab.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:king_crab",
+      "order": 29
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_hairy_crab",
+      "category": 6,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:hairy_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\hairy_crab.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/hairy_crab.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:hairy_crab",
+      "order": 30
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_snow_crab",
+      "category": 6,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:snow_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\snow_crab.json"
+      ],
+      "order": 31
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_coconut_crab",
+      "category": 6,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:coconut_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\coconut_crab.json"
+      ],
+      "order": 32
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_fiddler_crab",
+      "category": 6,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:fiddler_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\fiddler_crab.json"
+      ],
+      "order": 33
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_hermit_crab",
+      "category": 6,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:hermit_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\hermit_crab.json"
+      ],
+      "order": 34
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
+      "category": 6,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:blue_swimming_crab"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\blue_swimming_crab.json"
+      ],
+      "order": 35
+    },
+    {
+      "item": "flavor_immersed_daily_argo:hairy_crab_bucket",
+      "category": 6,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:hairy_crab",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 36
+    },
+    {
+      "item": "flavor_immersed_daily_argo:mud_crab_bucket",
+      "category": 6,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:mud_crab",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 37
+    },
+    {
+      "item": "flavor_immersed_daily_argo:swimming_crab_bucket",
+      "category": 6,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:swimming_crab",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 38
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_lobster",
+      "category": 7,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:lobster"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\lobster.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/lobster.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:lobster",
+      "order": 39
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+      "category": 7,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:japanese_spiny_lobster"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\japanese_spiny_lobster.json"
+      ],
+      "order": 40
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+      "category": 7,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:ornate_spiny_lobster"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\ornate_spiny_lobster.json"
+      ],
+      "order": 41
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_slipper_lobster",
+      "category": 7,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:slipper_lobster"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\slipper_lobster.json"
+      ],
+      "order": 42
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_abalone",
+      "category": 8,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:pacific_abalone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\pacific_abalone.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/abalone.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:abalone",
+      "order": 43
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_variegated_abalone",
+      "category": 8,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:variegated_abalone"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\variegated_abalone.json"
+      ],
+      "order": 44
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_scallop",
+      "category": 9,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:fida_scallop"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\fida_scallop.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/scallop.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:scallop",
+      "order": 45
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_yesso_scallop",
+      "category": 9,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:yesso_scallop"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\yesso_scallop.json"
+      ],
+      "order": 46
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_bay_scallop",
+      "category": 9,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:bay_scallop"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\bay_scallop.json"
+      ],
+      "order": 47
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_oyster",
+      "category": 10,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:fida_oyster"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\fida_oyster.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/oyster.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:oyster",
+      "order": 48
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_pacific_oyster",
+      "category": 10,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:pacific_oyster"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\pacific_oyster.json"
+      ],
+      "order": 49
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_blue_mussel",
+      "category": 10,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:blue_mussel"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\blue_mussel.json"
+      ],
+      "order": 50
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_clam",
+      "category": 11,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:manila_clam"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\manila_clam.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/clam.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:clam",
+      "order": 51
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_razor_clam",
+      "category": 11,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:bamboo_razor_clam"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\bamboo_razor_clam.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/razor_clam.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:razor_clam",
+      "order": 52
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+      "category": 11,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:asiatic_hard_clam"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\asiatic_hard_clam.json"
+      ],
+      "order": 53
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+      "category": 11,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:chinese_razor_clam"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\chinese_razor_clam.json"
+      ],
+      "order": 54
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_blood_cockle",
+      "category": 11,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:blood_cockle"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\blood_cockle.json"
+      ],
+      "order": 55
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_geoduck",
+      "category": 11,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:geoduck"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\geoduck.json"
+      ],
+      "order": 56
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_white_hard_clam",
+      "category": 11,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:white_hard_clam"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\white_hard_clam.json"
+      ],
+      "order": 57
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "category": 11,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:arctic_surf_clam"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\arctic_surf_clam.json"
+      ],
+      "order": 58
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_sea_cucumber",
+      "category": 12,
+      "kind": "reused_upstream_ingredient",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:japanese_sea_cucumber"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\japanese_sea_cucumber.json",
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/sea_cucumber.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:sea_cucumber",
+      "order": 59
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_sea_whelk",
+      "category": 12,
+      "kind": "raw_whole_seafood",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:sea_whelk"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\sea_whelk.json"
+      ],
+      "order": 60
+    },
+    {
+      "item": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
+      "category": 12,
+      "kind": "whole_specimen",
+      "tab": true,
+      "species": [
+        "flavor_immersed_daily_mari:acorn_barnacle"
+      ],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
+      "habitat_source": "coastal_species",
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\acorn_barnacle.json"
+      ],
+      "order": 61
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_anglerfish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/anglerfish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:anglerfish",
+      "order": 62
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_bass",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/bass.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:bass",
+      "order": 63
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_bighead_carp",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/bighead_carp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:bighead_carp",
+      "order": 64
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_black_carp",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/black_carp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:black_carp",
+      "order": 65
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_black_fish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/black_fish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:black_fish",
+      "order": 66
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_catfish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/catfish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:catfish",
+      "order": 67
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_chinese_carp",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/chinese_carp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:chinese_carp",
+      "order": 68
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_chinese_mackerel",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/chinese_mackerel.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:chinese_mackerel",
+      "order": 69
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_crayfish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/crayfish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:crayfish",
+      "order": 70
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_crucian_carp",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/crucian_carp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:crucian_carp",
+      "order": 71
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_eel",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/eel.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:eel",
+      "order": 72
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_goby",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/goby.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:goby",
+      "order": 73
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_grass_carp",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/grass_carp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:grass_carp",
+      "order": 74
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_grouper",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/grouper.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:grouper",
+      "order": 75
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_hairtail",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/hairtail.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:hairtail",
+      "order": 76
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_japanese_halfbeak",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/japanese_halfbeak.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:japanese_halfbeak",
+      "order": 77
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_jellyfish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/jellyfish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:jellyfish",
+      "order": 78
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_loach",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/loach.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:loach",
+      "order": 79
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_mandarin_fish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/mandarin_fish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:mandarin_fish",
+      "order": 80
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_pacific_saury",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/pacific_saury.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:pacific_saury",
+      "order": 81
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_pleco",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/pleco.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:pleco",
+      "order": 82
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_rectum",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/rectum.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:rectum",
+      "order": 83
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_redfin",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/redfin.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:redfin",
+      "order": 84
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_river_snail",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/river_snail.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:river_snail",
+      "order": 85
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_sardine",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/sardine.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:sardine",
+      "order": 86
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_sea_snail",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/sea_snail.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:sea_snail",
+      "order": 87
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_silvery_pomfret",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/silvery_pomfret.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:silvery_pomfret",
+      "order": 88
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_silver_carp",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/silver_carp.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:silver_carp",
+      "order": 89
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_spoon_worm",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/spoon_worm.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:spoon_worm",
+      "order": 90
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_squid",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/squid.json",
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/butchering/DeadAnimalEvents.java:40-103"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:squid",
+      "obtaining_override_key": "guide.flavor_immersed_daily_mari.obtain.squid_knife",
+      "order": 91
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_swordfish",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/swordfish.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:swordfish",
+      "order": 92
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_tench",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/tench.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:tench",
+      "order": 93
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_tilapia",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/tilapia.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:tilapia",
+      "order": 94
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_tuna",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/tuna.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:tuna",
+      "order": 95
+    },
+    {
+      "item": "flavor_immersed_daily_argo:raw_turtle",
+      "category": 12,
+      "kind": "upstream_aquatic",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.fishing",
+      "habitat_source": "fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/resources/data/flavor_immersed_daily_argo/fishing_handbook/turtle.json"
+      ],
+      "fishing_entry": "flavor_immersed_daily_argo:turtle",
+      "order": 96
+    },
+    {
+      "item": "flavor_immersed_daily_argo:grass_carp_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:grass_carp",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 97
+    },
+    {
+      "item": "flavor_immersed_daily_argo:tench_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:tench",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 98
+    },
+    {
+      "item": "flavor_immersed_daily_argo:mandarin_fish_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:mandarin_fish",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 99
+    },
+    {
+      "item": "flavor_immersed_daily_argo:black_fish_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:black_fish",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 100
+    },
+    {
+      "item": "flavor_immersed_daily_argo:rectum_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:rectum",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 101
+    },
+    {
+      "item": "flavor_immersed_daily_argo:crucian_carp_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:crucian_carp",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 102
+    },
+    {
+      "item": "flavor_immersed_daily_argo:chinese_carp_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:chinese_carp",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 103
+    },
+    {
+      "item": "flavor_immersed_daily_argo:silver_carp_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:silver_carp",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 104
+    },
+    {
+      "item": "flavor_immersed_daily_argo:bass_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:bass",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 105
+    },
+    {
+      "item": "flavor_immersed_daily_argo:tilapia_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:tilapia",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 106
+    },
+    {
+      "item": "flavor_immersed_daily_argo:loach_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:loach",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 107
+    },
+    {
+      "item": "flavor_immersed_daily_argo:catfish_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:catfish",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 108
+    },
+    {
+      "item": "flavor_immersed_daily_argo:goby_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:goby",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 109
+    },
+    {
+      "item": "flavor_immersed_daily_argo:redfin_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:redfin",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 110
+    },
+    {
+      "item": "flavor_immersed_daily_argo:black_carp_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:black_carp",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 111
+    },
+    {
+      "item": "flavor_immersed_daily_argo:pleco_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:pleco",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 112
+    },
+    {
+      "item": "flavor_immersed_daily_argo:bighead_carp_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:bighead_carp",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 113
+    },
+    {
+      "item": "flavor_immersed_daily_argo:turtle_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:turtle",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 114
+    },
+    {
+      "item": "flavor_immersed_daily_argo:silvery_pomfret_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:silvery_pomfret",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 115
+    },
+    {
+      "item": "flavor_immersed_daily_argo:pacific_saury_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:pacific_saury",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 116
+    },
+    {
+      "item": "flavor_immersed_daily_argo:sardine_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:sardine",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 117
+    },
+    {
+      "item": "flavor_immersed_daily_argo:grouper_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:grouper",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 118
+    },
+    {
+      "item": "flavor_immersed_daily_argo:japanese_halfbeak_bucket",
+      "category": 12,
+      "kind": "upstream_aquatic_bucket",
+      "tab": false,
+      "species": [],
+      "recipes": [],
+      "bucket_entity": "flavor_immersed_daily_argo:japanese_halfbeak",
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.bucket",
+      "habitat_source": "entity_fishing_handbook",
+      "usage_key": null,
+      "upstream_compat": true,
+      "sources": [
+        "upstream/FIDA/src/main/java/com/flavor_immersed_daily_argo/all/ModItems.java",
+        "upstream/FIDA: bucket entity getBucketItemStack implementation"
+      ],
+      "order": 119
+    },
+    {
+      "item": "flavor_immersed_daily_mari:black_pepper_blend",
+      "category": 13,
+      "kind": "processed_ingredient",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:black_pepper_blend"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\black_pepper_blend.json"
+      ],
+      "order": 120
+    },
+    {
+      "item": "flavor_immersed_daily_mari:coastal_cheese",
+      "category": 13,
+      "kind": "processed_ingredient",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:coastal_cheese"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\coastal_cheese.json"
+      ],
+      "order": 121
+    },
+    {
+      "item": "flavor_immersed_daily_mari:unbaked_seafood_pizza",
+      "category": 13,
+      "kind": "processed_ingredient",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:unbaked_seafood_pizza"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\unbaked_seafood_pizza.json"
+      ],
+      "order": 122
+    },
+    {
+      "item": "flavor_immersed_daily_mari:white_miso",
+      "category": 13,
+      "kind": "processed_ingredient",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:white_miso"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\white_miso.json"
+      ],
+      "order": 123
+    },
+    {
+      "item": "flavor_immersed_daily_mari:butter_grilled_prawn",
+      "category": 14,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:butter_grilled_prawn"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\butter_grilled_prawn.json"
+      ],
+      "order": 124
+    },
+    {
+      "item": "flavor_immersed_daily_mari:salt_grilled_prawn",
+      "category": 14,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:salt_grilled_prawn"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\salt_grilled_prawn.json"
+      ],
+      "order": 125
+    },
+    {
+      "item": "flavor_immersed_daily_mari:grilled_garlic_scallop",
+      "category": 14,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:grilled_garlic_scallop"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\grilled_garlic_scallop.json"
+      ],
+      "order": 126
+    },
+    {
+      "item": "flavor_immersed_daily_mari:steamed_abalone",
+      "category": 14,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:steamed_abalone"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\steamed_abalone.json"
+      ],
+      "order": 127
+    },
+    {
+      "item": "flavor_immersed_daily_mari:steamed_sea_pineapple",
+      "category": 14,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:steamed_sea_pineapple"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\steamed_sea_pineapple.json"
+      ],
+      "order": 128
+    },
+    {
+      "item": "flavor_immersed_daily_mari:abalone_chicken_stew",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:abalone_chicken_stew"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\abalone_chicken_stew.json"
+      ],
+      "order": 129
+    },
+    {
+      "item": "flavor_immersed_daily_mari:buddha_jumps_over_wall",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:buddha_jumps_over_wall"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\buddha_jumps_over_wall.json"
+      ],
+      "order": 130
+    },
+    {
+      "item": "flavor_immersed_daily_mari:clam_chowder",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:clam_chowder"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\clam_chowder.json"
+      ],
+      "order": 131
+    },
+    {
+      "item": "flavor_immersed_daily_mari:clam_tofu_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:clam_tofu_soup"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\clam_tofu_soup.json"
+      ],
+      "order": 132
+    },
+    {
+      "item": "flavor_immersed_daily_mari:lobster_bisque",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:lobster_bisque"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\lobster_bisque.json"
+      ],
+      "order": 133
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_miso_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_miso_soup"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_miso_soup.json"
+      ],
+      "order": 134
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_mushroom_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_mushroom_soup"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_mushroom_soup.json"
+      ],
+      "order": 135
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_squirt_rice",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_squirt_rice"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\sea_squirt_rice.json"
+      ],
+      "order": 136
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_urchin_rice",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_urchin_rice"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\sea_urchin_rice.json"
+      ],
+      "order": 137
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_congee",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_congee"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_congee.json"
+      ],
+      "order": 138
+    },
+    {
+      "item": "flavor_immersed_daily_mari:spanish_seafood_rice",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:spanish_seafood_rice"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\spanish_seafood_rice.json"
+      ],
+      "order": 139
+    },
+    {
+      "item": "flavor_immersed_daily_mari:abalone_sashimi",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:abalone_sashimi"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\abalone_sashimi.json"
+      ],
+      "order": 140
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_urchin_sushi",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_urchin_sushi"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\sea_urchin_sushi.json"
+      ],
+      "order": 141
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sweet_shrimp_sushi",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sweet_shrimp_sushi"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\sweet_shrimp_sushi.json"
+      ],
+      "order": 142
+    },
+    {
+      "item": "flavor_immersed_daily_mari:black_pepper_shrimp",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:black_pepper_shrimp"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\black_pepper_shrimp.json"
+      ],
+      "order": 143
+    },
+    {
+      "item": "flavor_immersed_daily_mari:crab_cakes",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:crab_cakes"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\crab_cakes.json"
+      ],
+      "order": 144
+    },
+    {
+      "item": "flavor_immersed_daily_mari:flash_fried_razor_clam",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:flash_fried_razor_clam"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\flash_fried_razor_clam.json"
+      ],
+      "order": 145
+    },
+    {
+      "item": "flavor_immersed_daily_mari:ginger_scallion_crab",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:ginger_scallion_crab"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\ginger_scallion_crab.json"
+      ],
+      "order": 146
+    },
+    {
+      "item": "flavor_immersed_daily_mari:lemon_butter_shrimp",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:lemon_butter_shrimp"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\lemon_butter_shrimp.json"
+      ],
+      "order": 147
+    },
+    {
+      "item": "flavor_immersed_daily_mari:typhoon_shelter_crab",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:typhoon_shelter_crab"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\typhoon_shelter_crab.json"
+      ],
+      "order": 148
+    },
+    {
+      "item": "flavor_immersed_daily_mari:creamy_seafood_pasta",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:creamy_seafood_pasta"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\creamy_seafood_pasta.json"
+      ],
+      "order": 149
+    },
+    {
+      "item": "flavor_immersed_daily_mari:lobster_roll",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:lobster_roll"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\lobster_roll.json"
+      ],
+      "order": 150
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_pancake",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_pancake"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_pancake.json"
+      ],
+      "order": 151
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_pizza",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_pizza"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_pizza.json"
+      ],
+      "order": 152
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_udon",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_udon"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_udon.json"
+      ],
+      "order": 153
+    },
+    {
+      "item": "flavor_immersed_daily_mari:cheese_baked_lobster",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:cheese_baked_lobster"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\cheese_baked_lobster.json"
+      ],
+      "order": 154
+    },
+    {
+      "item": "flavor_immersed_daily_mari:cheese_baked_oyster",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:cheese_baked_oyster"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\cheese_baked_oyster.json"
+      ],
+      "order": 155
+    },
+    {
+      "item": "flavor_immersed_daily_mari:mussels_in_white_sauce",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:mussels_in_white_sauce"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\mussels_in_white_sauce.json"
+      ],
+      "order": 156
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seafood_tempura",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seafood_tempura"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\seafood_tempura.json"
+      ],
+      "order": 157
+    },
+    {
+      "item": "flavor_immersed_daily_mari:spicy_sea_cucumber",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:spicy_sea_cucumber"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\spicy_sea_cucumber.json"
+      ],
+      "order": 158
+    },
+    {
+      "item": "flavor_immersed_daily_mari:steamed_garlic_oyster",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:steamed_garlic_oyster"
+      ],
+      "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
+      "habitat_source": null,
+      "usage_key": null,
+      "upstream_compat": false,
+      "sources": [
+        "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\steamed_garlic_oyster.json"
+      ],
+      "order": 159
+    }
+  ]
+}

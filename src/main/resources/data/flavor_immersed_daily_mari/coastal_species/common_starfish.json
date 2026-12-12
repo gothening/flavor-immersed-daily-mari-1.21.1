@@ -1,0 +1,33 @@
+{
+  "entity": "flavor_immersed_daily_mari:common_starfish",
+  "ingredient": "flavor_immersed_daily_mari:specimen_common_starfish",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1015,
+    "weight": 65,
+    "max_depth": 8,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_shrimps"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_mussels"
+    },
+    {
+      "item": "flavor_immersed_daily:paddygrain"
+    },
+    {
+      "item": "flavor_immersed_daily:tomato"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:spanish_seafood_rice",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 165
+}

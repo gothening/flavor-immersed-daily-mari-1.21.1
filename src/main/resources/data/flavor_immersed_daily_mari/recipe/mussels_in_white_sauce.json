@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_mussels"
+    },
+    {
+      "item": "flavor_immersed_daily:cream"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:mussels_in_white_sauce",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 160
+}

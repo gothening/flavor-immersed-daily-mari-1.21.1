@@ -1,0 +1,30 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_clams"
+    },
+    {
+      "item": "flavor_immersed_daily:cream"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "flavor_immersed_daily:celery"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:clam_chowder",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 185,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "entity": "flavor_immersed_daily_argo:brown_crab",
+  "ingredient": "flavor_immersed_daily_argo:raw_brown_crab",
+  "reuse_upstream": true,
+  "static": false,
+  "harvest": "net",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+  "spawn": {
+    "order": 80,
+    "weight": 40,
+    "group_size": 1,
+    "max_depth": 10,
+    "local_cap": 3,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

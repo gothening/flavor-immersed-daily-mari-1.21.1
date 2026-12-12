@@ -1,0 +1,31 @@
+{
+  "entity": "flavor_immersed_daily_argo:prawn",
+  "ingredient": "flavor_immersed_daily_argo:raw_prawn",
+  "reuse_upstream": true,
+  "static": false,
+  "harvest": "net",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
+  "spawn": {
+    "order": 50,
+    "weight": 65,
+    "group_size": 1,
+    "max_depth": 8,
+    "local_cap": 3,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:substrate/mud"
+        ]
+      }
+    ]
+  }
+}

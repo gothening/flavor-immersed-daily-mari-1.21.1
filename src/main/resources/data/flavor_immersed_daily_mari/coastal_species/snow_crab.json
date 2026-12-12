@@ -1,0 +1,22 @@
+{
+  "entity": "flavor_immersed_daily_mari:snow_crab",
+  "ingredient": "flavor_immersed_daily_mari:raw_snow_crab",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1028,
+    "weight": 20,
+    "max_depth": 9,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  },
+  "food_category": "flavor_immersed_daily_mari:foods/raw_crabs"
+}

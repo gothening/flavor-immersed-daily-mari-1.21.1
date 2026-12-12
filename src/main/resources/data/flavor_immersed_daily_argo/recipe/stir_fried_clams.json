@@ -3,7 +3,7 @@
   "appliance": "wok",
   "ingredients": [
     {
-      "tag": "fid_coastal_life:foods/raw_clams"
+      "tag": "flavor_immersed_daily_mari:foods/raw_clams"
     },
     {
       "item": "flavor_immersed_daily:redrepper"

@@ -1,0 +1,31 @@
+{
+  "entity": "flavor_immersed_daily_mari:fida_oyster",
+  "ingredient": "flavor_immersed_daily_argo:raw_oyster",
+  "reuse_upstream": false,
+  "static": true,
+  "harvest": "hand",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_oysters",
+  "spawn": {
+    "order": 40,
+    "weight": 70,
+    "group_size": 1,
+    "max_depth": 6,
+    "local_cap": 4,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/mud",
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

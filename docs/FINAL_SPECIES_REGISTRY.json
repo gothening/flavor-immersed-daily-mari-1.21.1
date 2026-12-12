@@ -3,8 +3,8 @@
   "implemented": 55,
   "registered_species": [
     {
-      "entity": "fid_coastal_life:acorn_barnacle",
-      "ingredient": "fid_coastal_life:specimen_acorn_barnacle",
+      "entity": "flavor_immersed_daily_mari:acorn_barnacle",
+      "ingredient": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -16,20 +16,20 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -39,7 +39,7 @@
         "zh_cn": "藤壶",
         "en_us": "Acorn Barnacle"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/acorn_barnacle.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/acorn_barnacle.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -49,14 +49,14 @@
       "visual_profile": "B：锥形钙质壳、顶端开口，甲壳动物",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/acorn_barnacle.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/acorn_barnacle.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 11,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/acorn_barnacle.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/acorn_barnacle.png",
           "width": 64,
           "height": 32
         },
@@ -70,11 +70,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:arctic_surf_clam",
-      "ingredient": "fid_coastal_life:raw_arctic_surf_clam",
+      "entity": "flavor_immersed_daily_mari:arctic_surf_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
       "spawn": {
         "order": 1053,
         "weight": 25,
@@ -84,13 +84,13 @@
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -100,7 +100,7 @@
         "zh_cn": "北极贝（北极绵蛤）",
         "en_us": "Arctic Surf Clam"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/arctic_surf_clam.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/arctic_surf_clam.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -110,14 +110,14 @@
       "visual_profile": "B：宽厚浅褐双壳；半埋，不用熟制红白肉色",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/arctic_surf_clam.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/arctic_surf_clam.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 3,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/arctic_surf_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/arctic_surf_clam.png",
           "width": 64,
           "height": 32
         },
@@ -131,11 +131,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:asiatic_hard_clam",
-      "ingredient": "fid_coastal_life:raw_asiatic_hard_clam",
+      "entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
       "spawn": {
         "order": 1047,
         "weight": 65,
@@ -145,14 +145,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -162,7 +162,7 @@
         "zh_cn": "文蛤",
         "en_us": "Asiatic Hard Clam"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/asiatic_hard_clam.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/asiatic_hard_clam.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -172,14 +172,14 @@
       "visual_profile": "B：三角圆形厚壳、同心纹；半埋",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/asiatic_hard_clam.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/asiatic_hard_clam.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 3,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/asiatic_hard_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/asiatic_hard_clam.png",
           "width": 64,
           "height": 32
         },
@@ -193,12 +193,12 @@
       }
     },
     {
-      "entity": "fid_coastal_life:bamboo_razor_clam",
+      "entity": "flavor_immersed_daily_mari:bamboo_razor_clam",
       "ingredient": "flavor_immersed_daily_argo:raw_razor_clam",
       "reuse_upstream": false,
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_razor_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_razor_clams",
       "spawn": {
         "order": 20,
         "weight": 45,
@@ -210,14 +210,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -227,7 +227,7 @@
         "zh_cn": "竹蛏",
         "en_us": "Bamboo Razor Clam"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/bamboo_razor_clam.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/bamboo_razor_clam.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -237,13 +237,13 @@
       "visual_profile": "B：细长直壳；半埋或孔口",
       "art": {
         "model": {
-          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
           "method": "shellShape",
           "mesh_selector": "bamboo_razor_clam",
           "layer": "main"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/bamboo_razor_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/bamboo_razor_clam.png",
           "width": 32,
           "height": 16
         },
@@ -255,11 +255,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:bay_scallop",
-      "ingredient": "fid_coastal_life:raw_bay_scallop",
+      "entity": "flavor_immersed_daily_mari:bay_scallop",
+      "ingredient": "flavor_immersed_daily_mari:raw_bay_scallop",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_scallops",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_scallops",
       "spawn": {
         "order": 1041,
         "weight": 55,
@@ -269,13 +269,13 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -285,7 +285,7 @@
         "zh_cn": "海湾扇贝",
         "en_us": "Bay Scallop"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/bay_scallop.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/bay_scallop.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -295,14 +295,14 @@
       "visual_profile": "B：小扇形双壳、深浅条纹",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/bay_scallop.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/bay_scallop.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 7,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/bay_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/bay_scallop.png",
           "width": 64,
           "height": 32
         },
@@ -316,8 +316,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:beadlet_anemone",
-      "ingredient": "fid_coastal_life:specimen_beadlet_anemone",
+      "entity": "flavor_immersed_daily_mari:beadlet_anemone",
+      "ingredient": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -329,13 +329,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -345,7 +345,7 @@
         "zh_cn": "红海葵",
         "en_us": "Beadlet Anemone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/beadlet_anemone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/beadlet_anemone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -355,14 +355,14 @@
       "visual_profile": "A：红色短触手、圆柱体",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/beadlet_anemone.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/beadlet_anemone.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 16,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/beadlet_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/beadlet_anemone.png",
           "width": 64,
           "height": 32
         },
@@ -376,11 +376,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:blood_cockle",
-      "ingredient": "fid_coastal_life:raw_blood_cockle",
+      "entity": "flavor_immersed_daily_mari:blood_cockle",
+      "ingredient": "flavor_immersed_daily_mari:raw_blood_cockle",
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_cockles",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_cockles",
       "spawn": {
         "order": 1050,
         "weight": 40,
@@ -390,14 +390,14 @@
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -407,7 +407,7 @@
         "zh_cn": "血蚶",
         "en_us": "Blood Cockle"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/blood_cockle.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/blood_cockle.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -417,14 +417,14 @@
       "visual_profile": "B：圆鼓厚壳、明显放射肋",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blood_cockle.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/blood_cockle.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 10,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blood_cockle.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/blood_cockle.png",
           "width": 64,
           "height": 32
         },
@@ -438,11 +438,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:blue_mussel",
-      "ingredient": "fid_coastal_life:raw_blue_mussel",
+      "entity": "flavor_immersed_daily_mari:blue_mussel",
+      "ingredient": "flavor_immersed_daily_mari:raw_blue_mussel",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_mussels",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_mussels",
       "spawn": {
         "order": 1043,
         "weight": 65,
@@ -452,13 +452,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -468,7 +468,7 @@
         "zh_cn": "紫贻贝",
         "en_us": "Blue Mussel"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/blue_mussel.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/blue_mussel.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -478,14 +478,14 @@
       "visual_profile": "B：深蓝黑色细长双壳",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blue_mussel.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/blue_mussel.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 4,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blue_mussel.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/blue_mussel.png",
           "width": 64,
           "height": 32
         },
@@ -499,8 +499,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:blue_swimming_crab",
-      "ingredient": "fid_coastal_life:raw_blue_swimming_crab",
+      "entity": "flavor_immersed_daily_mari:blue_swimming_crab",
+      "ingredient": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -512,24 +512,24 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "registry_index": 32,
       "names": {
         "zh_cn": "远海梭子蟹（花蟹）",
         "en_us": "Blue Swimming Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/blue_swimming_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/blue_swimming_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -539,14 +539,14 @@
       "visual_profile": "C：蓝色斑纹、宽甲、桨足",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blue_swimming_crab.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/blue_swimming_crab.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 29,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blue_swimming_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/blue_swimming_crab.png",
           "width": 64,
           "height": 32
         },
@@ -667,7 +667,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "spawn": {
         "order": 80,
         "weight": 40,
@@ -679,13 +679,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -695,7 +695,7 @@
         "zh_cn": "面包蟹",
         "en_us": "Edible Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/brown_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/brown_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -726,11 +726,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:chinese_razor_clam",
-      "ingredient": "fid_coastal_life:raw_chinese_razor_clam",
+      "entity": "flavor_immersed_daily_mari:chinese_razor_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_razor_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_razor_clams",
       "spawn": {
         "order": 1049,
         "weight": 60,
@@ -740,14 +740,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -757,7 +757,7 @@
         "zh_cn": "缢蛏",
         "en_us": "Chinese Razor Clam"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/chinese_razor_clam.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/chinese_razor_clam.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -767,14 +767,14 @@
       "visual_profile": "B：长椭圆壳、浅黄；半埋",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/chinese_razor_clam.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/chinese_razor_clam.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 3,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/chinese_razor_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/chinese_razor_clam.png",
           "width": 64,
           "height": 32
         },
@@ -788,8 +788,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:coconut_crab",
-      "ingredient": "fid_coastal_life:specimen_coconut_crab",
+      "entity": "flavor_immersed_daily_mari:coconut_crab",
+      "ingredient": "flavor_immersed_daily_mari:specimen_coconut_crab",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -801,13 +801,13 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ],
@@ -818,7 +818,7 @@
         "zh_cn": "椰子蟹",
         "en_us": "Coconut Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/coconut_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/coconut_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -828,14 +828,14 @@
       "visual_profile": "C：厚重深蓝褐甲、粗螯，不配置食材",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/coconut_crab.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/coconut_crab.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 28,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/coconut_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/coconut_crab.png",
           "width": 64,
           "height": 32
         },
@@ -951,8 +951,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:common_starfish",
-      "ingredient": "fid_coastal_life:specimen_common_starfish",
+      "entity": "flavor_immersed_daily_mari:common_starfish",
+      "ingredient": "flavor_immersed_daily_mari:specimen_common_starfish",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -964,20 +964,20 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -987,7 +987,7 @@
         "zh_cn": "海星",
         "en_us": "Common Starfish"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/common_starfish.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/common_starfish.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -997,14 +997,14 @@
       "visual_profile": "E：五臂扁平轮廓、颗粒纹理",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/common_starfish.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/common_starfish.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 16,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/common_starfish.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/common_starfish.png",
           "width": 64,
           "height": 32
         },
@@ -1018,12 +1018,12 @@
       }
     },
     {
-      "entity": "fid_coastal_life:fida_oyster",
+      "entity": "flavor_immersed_daily_mari:fida_oyster",
       "ingredient": "flavor_immersed_daily_argo:raw_oyster",
       "reuse_upstream": false,
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_oysters",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_oysters",
       "spawn": {
         "order": 40,
         "weight": 70,
@@ -1035,14 +1035,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/mud",
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:substrate/mud",
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -1052,7 +1052,7 @@
         "zh_cn": "乳山生蚝",
         "en_us": "Rushan Oyster"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/fida_oyster.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/fida_oyster.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1062,13 +1062,13 @@
       "visual_profile": "FIDA 商品名，学名未获确认。",
       "art": {
         "model": {
-          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
           "method": "shellShape",
           "mesh_selector": "fida_oyster",
           "layer": "main"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fida_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/fida_oyster.png",
           "width": 32,
           "height": 16
         },
@@ -1080,12 +1080,12 @@
       }
     },
     {
-      "entity": "fid_coastal_life:fida_scallop",
+      "entity": "flavor_immersed_daily_mari:fida_scallop",
       "ingredient": "flavor_immersed_daily_argo:raw_scallop",
       "reuse_upstream": false,
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_scallops",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_scallops",
       "spawn": {
         "order": 30,
         "weight": 40,
@@ -1097,14 +1097,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ],
             "biome_filter": "minecraft:is_beach"
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -1114,7 +1114,7 @@
         "zh_cn": "威海扇贝",
         "en_us": "Weihai Scallop"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/fida_scallop.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/fida_scallop.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1124,13 +1124,13 @@
       "visual_profile": "FIDA 商品名，学名未获确认。",
       "art": {
         "model": {
-          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
           "method": "shellShape",
           "mesh_selector": "fida_scallop",
           "layer": "main"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fida_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/fida_scallop.png",
           "width": 32,
           "height": 16
         },
@@ -1142,8 +1142,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:fiddler_crab",
-      "ingredient": "fid_coastal_life:specimen_fiddler_crab",
+      "entity": "flavor_immersed_daily_mari:fiddler_crab",
+      "ingredient": "flavor_immersed_daily_mari:specimen_fiddler_crab",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -1155,14 +1155,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ],
@@ -1173,7 +1173,7 @@
         "zh_cn": "招潮蟹",
         "en_us": "Fiddler Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/fiddler_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/fiddler_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1183,14 +1183,14 @@
       "visual_profile": "C：单侧大螯、小型甲壳",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/fiddler_crab.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/fiddler_crab.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 28,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fiddler_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/fiddler_crab.png",
           "width": 64,
           "height": 32
         },
@@ -1306,11 +1306,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:geoduck",
-      "ingredient": "fid_coastal_life:raw_geoduck",
+      "entity": "flavor_immersed_daily_mari:geoduck",
+      "ingredient": "flavor_immersed_daily_mari:raw_geoduck",
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
       "spawn": {
         "order": 1051,
         "weight": 10,
@@ -1320,13 +1320,13 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -1336,7 +1336,7 @@
         "zh_cn": "象拔蚌",
         "en_us": "Geoduck"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/geoduck.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/geoduck.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1346,14 +1346,14 @@
       "visual_profile": "B：长水管与短壳；露出小段水管",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/geoduck.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/geoduck.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 5,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/geoduck.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/geoduck.png",
           "width": 64,
           "height": 32
         },
@@ -1367,8 +1367,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:giant_green_anemone",
-      "ingredient": "fid_coastal_life:specimen_giant_green_anemone",
+      "entity": "flavor_immersed_daily_mari:giant_green_anemone",
+      "ingredient": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -1380,13 +1380,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -1396,7 +1396,7 @@
         "zh_cn": "绿海葵",
         "en_us": "Giant Green Anemone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/giant_green_anemone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/giant_green_anemone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1406,14 +1406,14 @@
       "visual_profile": "A：绿色宽口盘、粗触手",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/giant_green_anemone.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/giant_green_anemone.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 18,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/giant_green_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/giant_green_anemone.png",
           "width": 64,
           "height": 32
         },
@@ -1427,8 +1427,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:giant_tiger_prawn",
-      "ingredient": "fid_coastal_life:raw_giant_tiger_prawn",
+      "entity": "flavor_immersed_daily_mari:giant_tiger_prawn",
+      "ingredient": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -1440,25 +1440,25 @@
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
       "registry_index": 18,
       "names": {
         "zh_cn": "斑节对虾",
         "en_us": "Giant Tiger Prawn"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/giant_tiger_prawn.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/giant_tiger_prawn.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1468,14 +1468,14 @@
       "visual_profile": "P：深色横纹、粗壮腹节",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/giant_tiger_prawn.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/giant_tiger_prawn.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 22,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/giant_tiger_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/giant_tiger_prawn.png",
           "width": 64,
           "height": 32
         },
@@ -1563,8 +1563,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:glass_sea_squirt",
-      "ingredient": "fid_coastal_life:specimen_glass_sea_squirt",
+      "entity": "flavor_immersed_daily_mari:glass_sea_squirt",
+      "ingredient": "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -1576,14 +1576,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -1593,7 +1593,7 @@
         "zh_cn": "玻璃海鞘",
         "en_us": "Glass Sea Squirt"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/glass_sea_squirt.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/glass_sea_squirt.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1603,14 +1603,14 @@
       "visual_profile": "T：半透明囊体、避免高成本透明叠层",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/glass_sea_squirt.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/glass_sea_squirt.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 6,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/glass_sea_squirt.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/glass_sea_squirt.png",
           "width": 64,
           "height": 32
         },
@@ -1629,7 +1629,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "spawn": {
         "order": 120,
         "weight": 30,
@@ -1641,7 +1641,7 @@
           {
             "region": "estuary",
             "substrates": [
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -1651,7 +1651,7 @@
         "zh_cn": "中华绒螯蟹（大闸蟹）",
         "en_us": "Chinese Mitten Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/hairy_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/hairy_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1682,8 +1682,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:hermit_crab",
-      "ingredient": "fid_coastal_life:specimen_hermit_crab",
+      "entity": "flavor_immersed_daily_mari:hermit_crab",
+      "ingredient": "flavor_immersed_daily_mari:specimen_hermit_crab",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -1695,19 +1695,19 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ],
@@ -1718,7 +1718,7 @@
         "zh_cn": "寄居蟹",
         "en_us": "Hermit Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/hermit_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/hermit_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1728,14 +1728,14 @@
       "visual_profile": "C：螺壳、外露螯足；归类为甲壳类",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/hermit_crab.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/hermit_crab.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 32,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/hermit_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/hermit_crab.png",
           "width": 64,
           "height": 32
         },
@@ -1851,11 +1851,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:horse_dung_urchin",
+      "entity": "flavor_immersed_daily_mari:horse_dung_urchin",
       "ingredient": "flavor_immersed_daily_argo:raw_sea_urchin",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
       "spawn": {
         "order": 1011,
         "weight": 45,
@@ -1865,13 +1865,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -1881,7 +1881,7 @@
         "zh_cn": "马粪海胆",
         "en_us": "Horse-dung Sea Urchin"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/horse_dung_urchin.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/horse_dung_urchin.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1891,14 +1891,14 @@
       "visual_profile": "U：绿褐扁球、密短棘",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/horse_dung_urchin.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/horse_dung_urchin.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 24,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/horse_dung_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/horse_dung_urchin.png",
           "width": 64,
           "height": 32
         },
@@ -1912,7 +1912,7 @@
       }
     },
     {
-      "entity": "fid_coastal_life:japanese_mantis_shrimp",
+      "entity": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
       "ingredient": "flavor_immersed_daily_argo:raw_mantis_shrimp",
       "static": false,
       "harvest": "net",
@@ -1925,25 +1925,25 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_mantis_shrimps",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_mantis_shrimps",
       "registry_index": 22,
       "names": {
         "zh_cn": "口虾蛄",
         "en_us": "Japanese Mantis Shrimp"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/japanese_mantis_shrimp.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/japanese_mantis_shrimp.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -1953,14 +1953,14 @@
       "visual_profile": "V：灰褐扁长腹节、掠足",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_mantis_shrimp.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/japanese_mantis_shrimp.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 24,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_mantis_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/japanese_mantis_shrimp.png",
           "width": 64,
           "height": 32
         },
@@ -2060,11 +2060,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:japanese_sea_cucumber",
+      "entity": "flavor_immersed_daily_mari:japanese_sea_cucumber",
       "ingredient": "flavor_immersed_daily_argo:raw_sea_cucumber",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_sea_cucumbers",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_sea_cucumbers",
       "spawn": {
         "order": 1016,
         "weight": 25,
@@ -2074,13 +2074,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -2090,7 +2090,7 @@
         "zh_cn": "刺参",
         "en_us": "Japanese Sea Cucumber"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/japanese_sea_cucumber.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/japanese_sea_cucumber.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2100,14 +2100,14 @@
       "visual_profile": "E：细长软体、背部疣足",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_sea_cucumber.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/japanese_sea_cucumber.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 15,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_sea_cucumber.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/japanese_sea_cucumber.png",
           "width": 64,
           "height": 32
         },
@@ -2121,8 +2121,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:japanese_spiny_lobster",
-      "ingredient": "fid_coastal_life:raw_japanese_spiny_lobster",
+      "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "ingredient": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -2134,25 +2134,25 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "registry_index": 35,
       "names": {
         "zh_cn": "日本龙虾",
         "en_us": "Japanese Spiny Lobster"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/japanese_spiny_lobster.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/japanese_spiny_lobster.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2162,14 +2162,14 @@
       "visual_profile": "L：无大螯、长触角、棕红体色",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_spiny_lobster.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/japanese_spiny_lobster.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 25,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_spiny_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/japanese_spiny_lobster.png",
           "width": 64,
           "height": 32
         },
@@ -2270,7 +2270,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "spawn": {
         "order": 90,
         "weight": 15,
@@ -2282,8 +2282,8 @@
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -2293,7 +2293,7 @@
         "zh_cn": "帝王蟹",
         "en_us": "King Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/king_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/king_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2324,8 +2324,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:kuruma_prawn",
-      "ingredient": "fid_coastal_life:raw_kuruma_prawn",
+      "entity": "flavor_immersed_daily_mari:kuruma_prawn",
+      "ingredient": "flavor_immersed_daily_mari:raw_kuruma_prawn",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -2337,24 +2337,24 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
       "registry_index": 19,
       "names": {
         "zh_cn": "日本囊对虾",
         "en_us": "Kuruma Prawn"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/kuruma_prawn.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/kuruma_prawn.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2364,14 +2364,14 @@
       "visual_profile": "P：褐红环纹、蓝黄尾扇",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/kuruma_prawn.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/kuruma_prawn.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 22,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/kuruma_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/kuruma_prawn.png",
           "width": 64,
           "height": 32
         },
@@ -2464,7 +2464,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "spawn": {
         "order": 100,
         "weight": 25,
@@ -2476,20 +2476,20 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -2499,7 +2499,7 @@
         "zh_cn": "龙虾（FIDA原种）",
         "en_us": "Lobster (FIDA Original)"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/lobster.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/lobster.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2531,8 +2531,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:long_spined_urchin",
-      "ingredient": "fid_coastal_life:specimen_long_spined_urchin",
+      "entity": "flavor_immersed_daily_mari:long_spined_urchin",
+      "ingredient": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -2544,14 +2544,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -2561,7 +2561,7 @@
         "zh_cn": "长棘海胆",
         "en_us": "Long-spined Sea Urchin"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/long_spined_urchin.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/long_spined_urchin.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2571,14 +2571,14 @@
       "visual_profile": "U：黑色放射长棘，简化几何",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/long_spined_urchin.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/long_spined_urchin.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 21,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/long_spined_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/long_spined_urchin.png",
           "width": 64,
           "height": 32
         },
@@ -2592,12 +2592,12 @@
       }
     },
     {
-      "entity": "fid_coastal_life:manila_clam",
+      "entity": "flavor_immersed_daily_mari:manila_clam",
       "ingredient": "flavor_immersed_daily_argo:raw_clam",
       "reuse_upstream": false,
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
       "spawn": {
         "order": 10,
         "weight": 100,
@@ -2609,14 +2609,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -2626,7 +2626,7 @@
         "zh_cn": "花蛤（菲律宾蛤仔）",
         "en_us": "Manila Clam"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/manila_clam.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/manila_clam.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2636,13 +2636,13 @@
       "visual_profile": "B：椭圆双壳、花纹；半埋模型",
       "art": {
         "model": {
-          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
           "method": "shellShape",
           "mesh_selector": "manila_clam",
           "layer": "main"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/manila_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/manila_clam.png",
           "width": 32,
           "height": 16
         },
@@ -2659,7 +2659,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "spawn": {
         "order": 70,
         "weight": 45,
@@ -2671,14 +2671,14 @@
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/mud",
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:substrate/mud",
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -2688,7 +2688,7 @@
         "zh_cn": "青蟹",
         "en_us": "Mud Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/mud_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/mud_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2718,8 +2718,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:northern_shrimp",
-      "ingredient": "fid_coastal_life:raw_northern_shrimp",
+      "entity": "flavor_immersed_daily_mari:northern_shrimp",
+      "ingredient": "flavor_immersed_daily_mari:raw_northern_shrimp",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -2731,19 +2731,19 @@
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
       "registry_index": 21,
       "names": {
         "zh_cn": "北极虾",
         "en_us": "Northern Shrimp"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/northern_shrimp.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/northern_shrimp.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2753,14 +2753,14 @@
       "visual_profile": "P：淡粉红小型身体",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/northern_shrimp.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/northern_shrimp.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 21,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/northern_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/northern_shrimp.png",
           "width": 64,
           "height": 32
         },
@@ -2844,8 +2844,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:ornate_spiny_lobster",
-      "ingredient": "fid_coastal_life:raw_ornate_spiny_lobster",
+      "entity": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+      "ingredient": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -2857,25 +2857,25 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "registry_index": 36,
       "names": {
         "zh_cn": "锦绣龙虾",
         "en_us": "Ornate Spiny Lobster"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/ornate_spiny_lobster.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/ornate_spiny_lobster.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -2885,14 +2885,14 @@
       "visual_profile": "L：蓝绿黄斑纹、长触角",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/ornate_spiny_lobster.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/ornate_spiny_lobster.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 25,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/ornate_spiny_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/ornate_spiny_lobster.png",
           "width": 64,
           "height": 32
         },
@@ -2988,12 +2988,12 @@
       }
     },
     {
-      "entity": "fid_coastal_life:pacific_abalone",
+      "entity": "flavor_immersed_daily_mari:pacific_abalone",
       "ingredient": "flavor_immersed_daily_argo:raw_abalone",
       "reuse_upstream": false,
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_abalones",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_abalones",
       "spawn": {
         "order": 110,
         "weight": 20,
@@ -3005,13 +3005,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3021,7 +3021,7 @@
         "zh_cn": "皱纹盘鲍",
         "en_us": "Pacific Abalone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/pacific_abalone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/pacific_abalone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3031,13 +3031,13 @@
       "visual_profile": "B：大耳形壳、粗皱纹与孔列",
       "art": {
         "model": {
-          "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+          "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
           "method": "shellShape",
           "mesh_selector": "pacific_abalone",
           "layer": "main"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/pacific_abalone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/pacific_abalone.png",
           "width": 32,
           "height": 16
         },
@@ -3049,11 +3049,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:pacific_oyster",
-      "ingredient": "fid_coastal_life:raw_pacific_oyster",
+      "entity": "flavor_immersed_daily_mari:pacific_oyster",
+      "ingredient": "flavor_immersed_daily_mari:raw_pacific_oyster",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_oysters",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_oysters",
       "spawn": {
         "order": 1042,
         "weight": 70,
@@ -3063,14 +3063,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -3080,7 +3080,7 @@
         "zh_cn": "太平洋牡蛎（生蚝）",
         "en_us": "Pacific Oyster"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/pacific_oyster.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/pacific_oyster.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3090,14 +3090,14 @@
       "visual_profile": "B：不规则粗糙层状壳",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/pacific_oyster.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/pacific_oyster.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 6,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/pacific_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/pacific_oyster.png",
           "width": 64,
           "height": 32
         },
@@ -3111,8 +3111,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:peacock_mantis_shrimp",
-      "ingredient": "fid_coastal_life:specimen_peacock_mantis_shrimp",
+      "entity": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+      "ingredient": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -3124,14 +3124,14 @@
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           },
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3141,7 +3141,7 @@
         "zh_cn": "雀尾螳螂虾",
         "en_us": "Peacock Mantis Shrimp"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/peacock_mantis_shrimp.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/peacock_mantis_shrimp.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3151,14 +3151,14 @@
       "visual_profile": "V：绿蓝体色、红色掠足、多彩尾扇",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/peacock_mantis_shrimp.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/peacock_mantis_shrimp.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 24,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/peacock_mantis_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/peacock_mantis_shrimp.png",
           "width": 64,
           "height": 32
         },
@@ -3258,8 +3258,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:plumose_anemone",
-      "ingredient": "fid_coastal_life:specimen_plumose_anemone",
+      "entity": "flavor_immersed_daily_mari:plumose_anemone",
+      "ingredient": "flavor_immersed_daily_mari:specimen_plumose_anemone",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -3271,13 +3271,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3287,7 +3287,7 @@
         "zh_cn": "羽毛海葵",
         "en_us": "Plumose Anemone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/plumose_anemone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/plumose_anemone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3297,14 +3297,14 @@
       "visual_profile": "A：白橙色柱体、细密冠状触手",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/plumose_anemone.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/plumose_anemone.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 22,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/plumose_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/plumose_anemone.png",
           "width": 64,
           "height": 32
         },
@@ -3323,7 +3323,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
       "spawn": {
         "order": 50,
         "weight": 65,
@@ -3335,14 +3335,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -3352,7 +3352,7 @@
         "zh_cn": "中国对虾",
         "en_us": "Chinese Fleshy Prawn"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/prawn.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/prawn.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3383,11 +3383,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:purple_sea_urchin",
-      "ingredient": "fid_coastal_life:raw_purple_sea_urchin",
+      "entity": "flavor_immersed_daily_mari:purple_sea_urchin",
+      "ingredient": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
       "spawn": {
         "order": 1010,
         "weight": 55,
@@ -3397,13 +3397,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3413,7 +3413,7 @@
         "zh_cn": "紫海胆",
         "en_us": "Purple Sea Urchin"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/purple_sea_urchin.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/purple_sea_urchin.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3423,14 +3423,14 @@
       "visual_profile": "U：紫黑球体、短棘",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/purple_sea_urchin.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/purple_sea_urchin.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 18,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/purple_sea_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/purple_sea_urchin.png",
           "width": 64,
           "height": 32
         },
@@ -3444,8 +3444,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:red_sea_squirt",
-      "ingredient": "fid_coastal_life:specimen_red_sea_squirt",
+      "entity": "flavor_immersed_daily_mari:red_sea_squirt",
+      "ingredient": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -3457,14 +3457,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -3474,7 +3474,7 @@
         "zh_cn": "红海鞘",
         "en_us": "Red Sea Squirt"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/red_sea_squirt.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/red_sea_squirt.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3484,14 +3484,14 @@
       "visual_profile": "T：红色椭圆囊体、双管口",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/red_sea_squirt.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/red_sea_squirt.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 12,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/red_sea_squirt.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/red_sea_squirt.png",
           "width": 64,
           "height": 32
         },
@@ -3505,11 +3505,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:red_sea_urchin",
-      "ingredient": "fid_coastal_life:raw_red_sea_urchin",
+      "entity": "flavor_immersed_daily_mari:red_sea_urchin",
+      "ingredient": "flavor_immersed_daily_mari:raw_red_sea_urchin",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_sea_urchins",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
       "spawn": {
         "order": 1012,
         "weight": 25,
@@ -3519,13 +3519,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3535,7 +3535,7 @@
         "zh_cn": "赤海胆",
         "en_us": "Red Sea Urchin"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/red_sea_urchin.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/red_sea_urchin.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3545,14 +3545,14 @@
       "visual_profile": "U：红褐球体、长棘",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/red_sea_urchin.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/red_sea_urchin.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 21,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/red_sea_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/red_sea_urchin.png",
           "width": 64,
           "height": 32
         },
@@ -3566,11 +3566,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:sea_pineapple",
-      "ingredient": "fid_coastal_life:raw_sea_pineapple",
+      "entity": "flavor_immersed_daily_mari:sea_pineapple",
+      "ingredient": "flavor_immersed_daily_mari:raw_sea_pineapple",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_sea_squirts",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_sea_squirts",
       "spawn": {
         "order": 1006,
         "weight": 45,
@@ -3580,13 +3580,13 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3596,7 +3596,7 @@
         "zh_cn": "海菠萝（真海鞘）",
         "en_us": "Sea Pineapple"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/sea_pineapple.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/sea_pineapple.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3606,14 +3606,14 @@
       "visual_profile": "T：橙红菠萝状突起、双管口",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/sea_pineapple.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/sea_pineapple.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 15,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/sea_pineapple.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/sea_pineapple.png",
           "width": 64,
           "height": 32
         },
@@ -3627,11 +3627,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:sea_whelk",
-      "ingredient": "fid_coastal_life:raw_sea_whelk",
+      "entity": "flavor_immersed_daily_mari:sea_whelk",
+      "ingredient": "flavor_immersed_daily_mari:raw_sea_whelk",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_whelks",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_whelks",
       "spawn": {
         "order": 1044,
         "weight": 40,
@@ -3641,13 +3641,13 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -3657,7 +3657,7 @@
         "zh_cn": "海螺",
         "en_us": "Sea Whelk"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/sea_whelk.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/sea_whelk.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3667,14 +3667,14 @@
       "visual_profile": "B：高螺旋壳、螺口；不与空壳混淆",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/sea_whelk.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/sea_whelk.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 8,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/sea_whelk.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/sea_whelk.png",
           "width": 64,
           "height": 32
         },
@@ -3688,8 +3688,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:slate_pencil_urchin",
-      "ingredient": "fid_coastal_life:specimen_slate_pencil_urchin",
+      "entity": "flavor_immersed_daily_mari:slate_pencil_urchin",
+      "ingredient": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -3701,14 +3701,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -3718,7 +3718,7 @@
         "zh_cn": "石笔海胆",
         "en_us": "Slate Pencil Urchin"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/slate_pencil_urchin.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/slate_pencil_urchin.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3728,14 +3728,14 @@
       "visual_profile": "U：粗钝石笔状棘",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/slate_pencil_urchin.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/slate_pencil_urchin.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 15,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/slate_pencil_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/slate_pencil_urchin.png",
           "width": 64,
           "height": 32
         },
@@ -3749,8 +3749,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:slipper_lobster",
-      "ingredient": "fid_coastal_life:raw_slipper_lobster",
+      "entity": "flavor_immersed_daily_mari:slipper_lobster",
+      "ingredient": "flavor_immersed_daily_mari:raw_slipper_lobster",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -3762,26 +3762,26 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_lobsters",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "registry_index": 37,
       "names": {
         "zh_cn": "琵琶虾",
         "en_us": "Slipper Lobster"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/slipper_lobster.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/slipper_lobster.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3791,14 +3791,14 @@
       "visual_profile": "L：扁宽体、片状触角，无大螯",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/slipper_lobster.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/slipper_lobster.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 22,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/slipper_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/slipper_lobster.png",
           "width": 64,
           "height": 32
         },
@@ -3874,8 +3874,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:snakelocks_anemone",
-      "ingredient": "fid_coastal_life:specimen_snakelocks_anemone",
+      "entity": "flavor_immersed_daily_mari:snakelocks_anemone",
+      "ingredient": "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -3887,14 +3887,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -3904,7 +3904,7 @@
         "zh_cn": "蛇发海葵",
         "en_us": "Snakelocks Anemone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/snakelocks_anemone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/snakelocks_anemone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3914,14 +3914,14 @@
       "visual_profile": "A：长细触手、浅紫尖端",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/snakelocks_anemone.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/snakelocks_anemone.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 14,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/snakelocks_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/snakelocks_anemone.png",
           "width": 64,
           "height": 32
         },
@@ -3935,8 +3935,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:snow_crab",
-      "ingredient": "fid_coastal_life:raw_snow_crab",
+      "entity": "flavor_immersed_daily_mari:snow_crab",
+      "ingredient": "flavor_immersed_daily_mari:raw_snow_crab",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -3948,19 +3948,19 @@
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "registry_index": 28,
       "names": {
         "zh_cn": "雪蟹",
         "en_us": "Snow Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/snow_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/snow_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -3970,14 +3970,14 @@
       "visual_profile": "C：小圆甲、细长足",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/snow_crab.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/snow_crab.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 28,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/snow_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/snow_crab.png",
           "width": 64,
           "height": 32
         },
@@ -4093,8 +4093,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:stalked_sea_squirt",
-      "ingredient": "fid_coastal_life:specimen_stalked_sea_squirt",
+      "entity": "flavor_immersed_daily_mari:stalked_sea_squirt",
+      "ingredient": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -4106,7 +4106,7 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -4116,7 +4116,7 @@
         "zh_cn": "柄海鞘",
         "en_us": "Stalked Sea Squirt"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/stalked_sea_squirt.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/stalked_sea_squirt.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4126,14 +4126,14 @@
       "visual_profile": "T：细柄、囊体双管口",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/stalked_sea_squirt.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/stalked_sea_squirt.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 10,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/stalked_sea_squirt.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/stalked_sea_squirt.png",
           "width": 64,
           "height": 32
         },
@@ -4147,8 +4147,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:strawberry_anemone",
-      "ingredient": "fid_coastal_life:specimen_strawberry_anemone",
+      "entity": "flavor_immersed_daily_mari:strawberry_anemone",
+      "ingredient": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
       "static": true,
       "harvest": "hand",
       "spawn": {
@@ -4160,7 +4160,7 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -4170,7 +4170,7 @@
         "zh_cn": "草莓海葵",
         "en_us": "Strawberry Anemone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/strawberry_anemone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/strawberry_anemone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4180,14 +4180,14 @@
       "visual_profile": "A：红底浅色斑点、短触手",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/strawberry_anemone.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/strawberry_anemone.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 12,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/strawberry_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/strawberry_anemone.png",
           "width": 64,
           "height": 32
         },
@@ -4206,7 +4206,7 @@
       "reuse_upstream": true,
       "static": false,
       "harvest": "net",
-      "food_category": "fid_coastal_life:foods/raw_crabs",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
       "spawn": {
         "order": 60,
         "weight": 65,
@@ -4218,14 +4218,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
@@ -4235,7 +4235,7 @@
         "zh_cn": "三疣梭子蟹",
         "en_us": "Japanese Blue Crab"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/swimming_crab.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/swimming_crab.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4265,11 +4265,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:variegated_abalone",
-      "ingredient": "fid_coastal_life:raw_variegated_abalone",
+      "entity": "flavor_immersed_daily_mari:variegated_abalone",
+      "ingredient": "flavor_immersed_daily_mari:raw_variegated_abalone",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_abalones",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_abalones",
       "spawn": {
         "order": 1038,
         "weight": 35,
@@ -4279,14 +4279,14 @@
           {
             "region": "rocky_shore",
             "substrates": [
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           },
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:crab_substrate",
-              "fid_coastal_life:substrate/reef"
+              "flavor_immersed_daily_mari:crab_substrate",
+              "flavor_immersed_daily_mari:substrate/reef"
             ]
           }
         ]
@@ -4296,7 +4296,7 @@
         "zh_cn": "杂色鲍",
         "en_us": "Variegated Abalone"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/variegated_abalone.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/variegated_abalone.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4306,14 +4306,14 @@
       "visual_profile": "B：扁耳形壳、单列呼吸孔、杂色纹",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/variegated_abalone.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/variegated_abalone.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 7,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/variegated_abalone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/variegated_abalone.png",
           "width": 64,
           "height": 32
         },
@@ -4327,11 +4327,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:white_hard_clam",
-      "ingredient": "fid_coastal_life:raw_white_hard_clam",
+      "entity": "flavor_immersed_daily_mari:white_hard_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_white_hard_clam",
       "static": true,
       "harvest": "shovel",
-      "food_category": "fid_coastal_life:foods/raw_clams",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
       "spawn": {
         "order": 1052,
         "weight": 70,
@@ -4341,7 +4341,7 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           }
         ]
@@ -4351,7 +4351,7 @@
         "zh_cn": "白蛤（白色硬壳蛤）",
         "en_us": "White Hard Clam"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/white_hard_clam.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/white_hard_clam.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4361,14 +4361,14 @@
       "visual_profile": "B：浅白厚壳、同心纹；半埋",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/white_hard_clam.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/white_hard_clam.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 3,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/white_hard_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/white_hard_clam.png",
           "width": 64,
           "height": 32
         },
@@ -4382,8 +4382,8 @@
       }
     },
     {
-      "entity": "fid_coastal_life:whiteleg_shrimp",
-      "ingredient": "fid_coastal_life:raw_whiteleg_shrimp",
+      "entity": "flavor_immersed_daily_mari:whiteleg_shrimp",
+      "ingredient": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
       "static": false,
       "harvest": "net",
       "spawn": {
@@ -4395,25 +4395,25 @@
           {
             "region": "warm_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "mangrove_mudflat",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:substrate/mud"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:substrate/mud"
             ]
           }
         ]
       },
-      "food_category": "fid_coastal_life:foods/raw_shrimps",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
       "registry_index": 20,
       "names": {
         "zh_cn": "南美白对虾",
         "en_us": "Whiteleg Shrimp"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/whiteleg_shrimp.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/whiteleg_shrimp.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4423,14 +4423,14 @@
       "visual_profile": "P：灰白半透明感、浅色步足",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/whiteleg_shrimp.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/whiteleg_shrimp.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 21,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/whiteleg_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/whiteleg_shrimp.png",
           "width": 64,
           "height": 32
         },
@@ -4514,11 +4514,11 @@
       }
     },
     {
-      "entity": "fid_coastal_life:yesso_scallop",
-      "ingredient": "fid_coastal_life:raw_yesso_scallop",
+      "entity": "flavor_immersed_daily_mari:yesso_scallop",
+      "ingredient": "flavor_immersed_daily_mari:raw_yesso_scallop",
       "static": true,
       "harvest": "hand",
-      "food_category": "fid_coastal_life:foods/raw_scallops",
+      "food_category": "flavor_immersed_daily_mari:foods/raw_scallops",
       "spawn": {
         "order": 1040,
         "weight": 40,
@@ -4528,14 +4528,14 @@
           {
             "region": "sandy_shore",
             "substrates": [
-              "fid_coastal_life:substrate/sand"
+              "flavor_immersed_daily_mari:substrate/sand"
             ]
           },
           {
             "region": "cold_ocean",
             "substrates": [
-              "fid_coastal_life:substrate/sand",
-              "fid_coastal_life:crab_substrate"
+              "flavor_immersed_daily_mari:substrate/sand",
+              "flavor_immersed_daily_mari:crab_substrate"
             ]
           }
         ]
@@ -4545,7 +4545,7 @@
         "zh_cn": "虾夷扇贝",
         "en_us": "Yesso Scallop"
       },
-      "runtime_definition": "src/main/resources/data/fid_coastal_life/coastal_species/yesso_scallop.json",
+      "runtime_definition": "src/main/resources/data/flavor_immersed_daily_mari/coastal_species/yesso_scallop.json",
       "testing": {
         "natural_spawn": "passed",
         "harvest": "passed",
@@ -4555,14 +4555,14 @@
       "visual_profile": "B：扇形双壳、放射肋、浅褐色",
       "art": {
         "model": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/yesso_scallop.json",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/yesso_scallop.json",
           "layer": "main",
-          "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+          "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
           "part_count": 9,
           "uv_origin": "Native CubeListBuilder.texOffs"
         },
         "texture": {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/yesso_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/yesso_scallop.png",
           "width": 64,
           "height": 32
         },
@@ -4582,8 +4582,8 @@
       "category": "龙虾类",
       "zh": "欧洲龙虾",
       "en": "European Lobster",
-      "proposed_entity_id": "fid_coastal_life:european_lobster",
-      "proposed_item_id": "fid_coastal_life:raw_european_lobster",
+      "proposed_entity_id": "flavor_immersed_daily_mari:european_lobster",
+      "proposed_item_id": "flavor_immersed_daily_mari:raw_european_lobster",
       "actual_entity_id": null,
       "actual_item_id": null,
       "entity_type": "M",
@@ -4594,10 +4594,10 @@
       "substrate": "水下礁石",
       "collection": "N",
       "weight": 18,
-      "food_tag": "fid_coastal_life:foods/raw_lobsters",
+      "food_tag": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "model": "L：深蓝体色、粗大双螯",
-      "v1_proposed_entity_id": "fid_coastal_life:european_lobster",
-      "v1_proposed_item_id": "fid_coastal_life:raw_european_lobster",
+      "v1_proposed_entity_id": "flavor_immersed_daily_mari:european_lobster",
+      "v1_proposed_item_id": "flavor_immersed_daily_mari:raw_european_lobster",
       "v1_reuse_clue": "Q",
       "animation": "活动模型需要按物种配置移动动画",
       "local_cap_phase0": null,

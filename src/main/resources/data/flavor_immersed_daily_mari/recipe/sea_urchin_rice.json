@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_urchins"
+    },
+    {
+      "item": "flavor_immersed_daily:rice"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:sea_urchin_rice",
+    "count": 1
+  }
+}

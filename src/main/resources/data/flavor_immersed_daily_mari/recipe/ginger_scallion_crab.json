@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_crabs"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    },
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:ginger_scallion_crab",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 110
+}

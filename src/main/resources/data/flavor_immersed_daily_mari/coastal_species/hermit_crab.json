@@ -1,0 +1,33 @@
+{
+  "entity": "flavor_immersed_daily_mari:hermit_crab",
+  "ingredient": "flavor_immersed_daily_mari:specimen_hermit_crab",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1031,
+    "weight": 75,
+    "max_depth": 1,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      }
+    ],
+    "min_depth": 0
+  }
+}

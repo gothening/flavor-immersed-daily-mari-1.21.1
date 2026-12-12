@@ -3,9 +3,9 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.148'
 }
 
-group = 'com.fid_coastal_life'
+group = 'com.flavor_immersed_daily_mari'
 version = mod_version
-base.archivesName = mod_id
+base.archivesName = mod_id + '-1.21.1'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 def upstreamMods = providers.gradleProperty('upstreamMods').orElse('libs')
@@ -25,7 +25,7 @@ neoForge {
     version = neo_version
     addModdingDependenciesTo sourceSets.test
     mods {
-        fid_coastal_life {
+        flavor_immersed_daily_mari {
             sourceSet sourceSets.main
             if (includeGameTests) sourceSet sourceSets.test
         }

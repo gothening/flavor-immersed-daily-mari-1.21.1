@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:kuruma_prawn",
+  "ingredient": "flavor_immersed_daily_mari:raw_kuruma_prawn",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1019,
+    "weight": 35,
+    "max_depth": 6,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      }
+    ]
+  },
+  "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps"
+}

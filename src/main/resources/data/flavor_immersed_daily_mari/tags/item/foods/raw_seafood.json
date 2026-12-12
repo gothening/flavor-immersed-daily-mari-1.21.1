@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "#flavor_immersed_daily_mari:foods/raw_abalones",
+    "#flavor_immersed_daily_mari:foods/raw_clams",
+    "#flavor_immersed_daily_mari:foods/raw_cockles",
+    "#flavor_immersed_daily_mari:foods/raw_crabs",
+    "#flavor_immersed_daily_mari:foods/raw_lobsters",
+    "#flavor_immersed_daily_mari:foods/raw_mantis_shrimps",
+    "#flavor_immersed_daily_mari:foods/raw_mussels",
+    "#flavor_immersed_daily_mari:foods/raw_oysters",
+    "#flavor_immersed_daily_mari:foods/raw_razor_clams",
+    "#flavor_immersed_daily_mari:foods/raw_scallops",
+    "#flavor_immersed_daily_mari:foods/raw_sea_cucumbers",
+    "#flavor_immersed_daily_mari:foods/raw_sea_squirts",
+    "#flavor_immersed_daily_mari:foods/raw_sea_urchins",
+    "#flavor_immersed_daily_mari:foods/raw_shrimps",
+    "#flavor_immersed_daily_mari:foods/raw_whelks"
+  ]
+}

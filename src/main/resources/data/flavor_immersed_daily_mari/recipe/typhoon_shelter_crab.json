@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_crabs"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    },
+    {
+      "item": "flavor_immersed_daily:drieddicedbread"
+    },
+    {
+      "item": "flavor_immersed_daily:chillipowder"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:typhoon_shelter_crab",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 130
+}

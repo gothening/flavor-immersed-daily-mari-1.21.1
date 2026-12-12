@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+    "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+    "flavor_immersed_daily_mari:raw_slipper_lobster",
+    "flavor_immersed_daily_argo:raw_lobster"
+  ]
+}

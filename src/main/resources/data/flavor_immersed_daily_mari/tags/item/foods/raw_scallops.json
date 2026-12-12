@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "flavor_immersed_daily_mari:raw_bay_scallop",
+    "flavor_immersed_daily_mari:raw_yesso_scallop",
+    "flavor_immersed_daily_argo:raw_scallop"
+  ]
+}

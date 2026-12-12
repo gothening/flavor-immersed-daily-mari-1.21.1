@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:blue_mussel",
+  "ingredient": "flavor_immersed_daily_mari:raw_blue_mussel",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_mussels",
+  "spawn": {
+    "order": 1043,
+    "weight": 65,
+    "max_depth": 8,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

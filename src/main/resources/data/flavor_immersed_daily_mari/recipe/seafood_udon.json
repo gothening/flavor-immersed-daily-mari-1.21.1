@@ -1,0 +1,27 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_shrimps"
+    },
+    {
+      "item": "flavor_immersed_daily:rawcoarsenoodles"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:seafood_udon",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 170,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

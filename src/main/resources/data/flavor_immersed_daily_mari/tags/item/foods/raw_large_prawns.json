@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
+    "flavor_immersed_daily_mari:raw_kuruma_prawn",
+    "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
+    "flavor_immersed_daily_argo:raw_prawn"
+  ]
+}

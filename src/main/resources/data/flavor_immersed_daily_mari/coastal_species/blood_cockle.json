@@ -1,0 +1,28 @@
+{
+  "entity": "flavor_immersed_daily_mari:blood_cockle",
+  "ingredient": "flavor_immersed_daily_mari:raw_blood_cockle",
+  "static": true,
+  "harvest": "shovel",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_cockles",
+  "spawn": {
+    "order": 1050,
+    "weight": 40,
+    "max_depth": 5,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:substrate/mud"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      }
+    ]
+  }
+}

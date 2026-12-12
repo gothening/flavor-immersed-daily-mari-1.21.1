@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "flavor_immersed_daily_mari:raw_purple_sea_urchin",
+    "flavor_immersed_daily_mari:raw_red_sea_urchin",
+    "flavor_immersed_daily_argo:raw_sea_urchin"
+  ]
+}

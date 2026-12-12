@@ -1,0 +1,10 @@
+{
+  "biomes": {
+    "add": [
+      "minecraft:mangrove_swamp",
+      "minecraft:warm_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:deep_lukewarm_ocean"
+    ]
+  }
+}

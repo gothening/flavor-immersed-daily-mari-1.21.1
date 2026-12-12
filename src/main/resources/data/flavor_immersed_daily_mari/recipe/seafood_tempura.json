@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_seafood"
+    },
+    {
+      "item": "flavor_immersed_daily:wheatflour"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:seafood_tempura",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 165
+}

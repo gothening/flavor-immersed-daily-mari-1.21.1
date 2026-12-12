@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:coconut_crab",
+  "ingredient": "flavor_immersed_daily_mari:specimen_coconut_crab",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1029,
+    "weight": 8,
+    "max_depth": 0,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      }
+    ],
+    "min_depth": 0
+  }
+}

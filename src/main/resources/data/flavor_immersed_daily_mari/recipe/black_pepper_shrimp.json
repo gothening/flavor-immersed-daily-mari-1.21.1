@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_shrimps"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:black_pepper_blend"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:black_pepper_shrimp",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 110
+}

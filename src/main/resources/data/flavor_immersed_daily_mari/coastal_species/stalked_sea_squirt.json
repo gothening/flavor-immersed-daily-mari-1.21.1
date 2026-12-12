@@ -1,0 +1,20 @@
+{
+  "entity": "flavor_immersed_daily_mari:stalked_sea_squirt",
+  "ingredient": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1007,
+    "weight": 25,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

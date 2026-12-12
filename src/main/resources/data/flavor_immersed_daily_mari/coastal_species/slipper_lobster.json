@@ -1,0 +1,29 @@
+{
+  "entity": "flavor_immersed_daily_mari:slipper_lobster",
+  "ingredient": "flavor_immersed_daily_mari:raw_slipper_lobster",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1037,
+    "weight": 25,
+    "max_depth": 6,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:crab_substrate",
+          "flavor_immersed_daily_mari:substrate/reef"
+        ]
+      }
+    ]
+  },
+  "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters"
+}

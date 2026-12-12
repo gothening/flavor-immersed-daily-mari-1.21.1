@@ -1,0 +1,27 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_abalones"
+    },
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:abalone_chicken_stew",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 215,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "entity": "flavor_immersed_daily_mari:chinese_razor_clam",
+  "ingredient": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+  "static": true,
+  "harvest": "shovel",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_razor_clams",
+  "spawn": {
+    "order": 1049,
+    "weight": 60,
+    "max_depth": 5,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:substrate/mud"
+        ]
+      }
+    ]
+  }
+}

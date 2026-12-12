@@ -3,7 +3,7 @@
   "appliance": "pressurecooker",
   "ingredients": [
     {
-      "tag": "fid_coastal_life:foods/raw_swimming_crabs"
+      "tag": "flavor_immersed_daily_mari:foods/raw_swimming_crabs"
     },
     {
       "item": "flavor_immersed_daily:tidywater"

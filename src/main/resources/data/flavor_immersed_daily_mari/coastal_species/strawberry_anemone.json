@@ -1,0 +1,20 @@
+{
+  "entity": "flavor_immersed_daily_mari:strawberry_anemone",
+  "ingredient": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1003,
+    "weight": 35,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

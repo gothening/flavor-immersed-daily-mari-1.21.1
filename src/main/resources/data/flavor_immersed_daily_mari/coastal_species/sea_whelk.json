@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:sea_whelk",
+  "ingredient": "flavor_immersed_daily_mari:raw_sea_whelk",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_whelks",
+  "spawn": {
+    "order": 1044,
+    "weight": 40,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "sandy_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

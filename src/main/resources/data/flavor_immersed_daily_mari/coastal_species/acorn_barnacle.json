@@ -1,0 +1,33 @@
+{
+  "entity": "flavor_immersed_daily_mari:acorn_barnacle",
+  "ingredient": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1045,
+    "weight": 80,
+    "max_depth": 8,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate",
+          "flavor_immersed_daily_mari:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

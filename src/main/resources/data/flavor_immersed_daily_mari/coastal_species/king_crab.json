@@ -1,0 +1,25 @@
+{
+  "entity": "flavor_immersed_daily_argo:king_crab",
+  "ingredient": "flavor_immersed_daily_argo:raw_king_crab",
+  "reuse_upstream": true,
+  "static": false,
+  "harvest": "net",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+  "spawn": {
+    "order": 90,
+    "weight": 15,
+    "group_size": 1,
+    "max_depth": 12,
+    "local_cap": 2,
+    "renew": true,
+    "habitats": [
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate",
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      }
+    ]
+  }
+}

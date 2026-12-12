@@ -1,0 +1,33 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_abalones"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_cucumbers"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_scallops"
+    },
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "flavor_immersed_daily:fragrantmushroom"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:buddha_jumps_over_wall",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 255,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

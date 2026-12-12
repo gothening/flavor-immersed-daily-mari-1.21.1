@@ -1,3 +1,7 @@
+# mari 当前迁移记录
+
+2026-12-12：正式身份为 `flavor_immersed_daily_mari` / Flavor Immersed Daily: mari / 烟火南山：碧海听潮生。下列旧版本记录按历史原文保留，最新验收见 Phase L9 报告。
+
 # 连续开发记录
 
 | 版本 | 状态 | 实际记录 |

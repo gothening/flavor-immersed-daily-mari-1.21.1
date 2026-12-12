@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:red_sea_squirt",
+  "ingredient": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1009,
+    "weight": 30,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate",
+          "flavor_immersed_daily_mari:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "fid_coastal_life:item/flash_fried_razor_clam"
-  }
-}

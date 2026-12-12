@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+    "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+    "flavor_immersed_daily_mari:raw_geoduck",
+    "flavor_immersed_daily_mari:raw_white_hard_clam",
+    "flavor_immersed_daily_argo:raw_clam"
+  ]
+}

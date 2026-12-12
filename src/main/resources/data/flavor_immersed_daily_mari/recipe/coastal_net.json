@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " ss",
+    " ss",
+    "/  "
+  ],
+  "key": {
+    "s": {
+      "item": "minecraft:string"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "flavor_immersed_daily_mari:coastal_net"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_oysters"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:steamed_garlic_oyster",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 160
+}

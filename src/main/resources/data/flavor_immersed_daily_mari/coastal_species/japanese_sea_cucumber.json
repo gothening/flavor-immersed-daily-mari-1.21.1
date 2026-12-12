@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:japanese_sea_cucumber",
+  "ingredient": "flavor_immersed_daily_argo:raw_sea_cucumber",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_sea_cucumbers",
+  "spawn": {
+    "order": 1016,
+    "weight": 25,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

@@ -3,10 +3,10 @@
   "appliance": "wok",
   "ingredients": [
     {
-      "tag": "fid_coastal_life:foods/raw_large_prawns"
+      "tag": "flavor_immersed_daily_mari:foods/raw_large_prawns"
     },
     {
-      "tag": "fid_coastal_life:foods/raw_large_prawns"
+      "tag": "flavor_immersed_daily_mari:foods/raw_large_prawns"
     },
     {
       "item": "flavor_immersed_daily:wheatflour"

@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_cucumbers"
+    },
+    {
+      "item": "flavor_immersed_daily:chillipowder"
+    },
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:spicy_sea_cucumber",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 125
+}

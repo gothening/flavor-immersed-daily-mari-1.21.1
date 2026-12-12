@@ -1,0 +1,26 @@
+{
+  "entity": "flavor_immersed_daily_mari:giant_green_anemone",
+  "ingredient": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1002,
+    "weight": 45,
+    "max_depth": 8,
+    "local_cap": 3,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

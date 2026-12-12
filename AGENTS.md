@@ -1,6 +1,6 @@
-# 海岸拾趣工作区规则
+# 碧海听潮生工作区规则
 
-- 使用 Java 21、Minecraft 1.21.1、NeoForge 21.1.259，Mod ID 为 `fid_coastal_life`。
+- 使用 Java 21、Minecraft 1.21.1、NeoForge 21.1.259，Mod ID 为 `flavor_immersed_daily_mari`。
 - 两个上游源码目录、原始 jar 和 Registry v1.0 是只读基线。代码和资源只写入附属工程。
 - 从 `docs/Coastal_Life_species_registry_v1.1.json` 核对每条的实际 ID、候选 ID、权重及证据。改动同时装订到同名 Markdown，保持顺序和口径。
 - 使用 `data/<namespace>/coastal_species/` 定义已实现物种。开发清单用于核对，发布数据只能引用已注册实体和物品。

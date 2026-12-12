@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_shrimps"
+    },
+    {
+      "item": "flavor_immersed_daily:butter"
+    },
+    {
+      "item": "flavor_immersed_daily:lemon"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:lemon_butter_shrimp",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 125
+}

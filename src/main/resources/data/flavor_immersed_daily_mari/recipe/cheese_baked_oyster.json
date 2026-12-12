@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_oysters"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:coastal_cheese"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:cheese_baked_oyster",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 165
+}

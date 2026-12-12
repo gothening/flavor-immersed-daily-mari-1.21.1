@@ -1,10 +1,10 @@
-# 海岸拾趣代码架构
+# 碧海听潮生代码架构
 
 0.2.0 已有共享静态 Mob、渲染注册和一次性发放。生成参数集中于 Java 的逐种规则，网具映射和贝类原料分别来自配置与注册类。0.3.0 保留已注册类型和服务端移除后发放流程，将物种级参数收敛到资源重载索引。FIDA 发布版的移动、桶、击杀掉落和 NATURAL 入场条件仍由其原实现管理。
 
 | 入口 | 实际职责 |
 |---|---|
-| `CoastalLife` | 注册捕捞网、原料和标本、附属海产 EntityType、属性、创造栏、服务端配置 |
+| `Mari` | 注册捕捞网、原料和标本、附属海产 EntityType、属性、创造栏、服务端配置 |
 | `CoastalSpecies` | NeoForge 资源重载时用 Codec 校验并发布 EntityType 索引及生成定义 |
 | `CoastalEcology`、`CoastalSpawning` | 群系及方块标签、连续水深、有界周期抽样、入场和冷却 |
 | `CoastalSettings`、`CollectionEvents` | 服务端倍率及区域配置、旧配置迁移、统一分级采集 |

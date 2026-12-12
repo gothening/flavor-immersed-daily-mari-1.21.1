@@ -1,0 +1,27 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_lobsters"
+    },
+    {
+      "item": "flavor_immersed_daily:cream"
+    },
+    {
+      "item": "flavor_immersed_daily:tomato"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:lobster_bisque",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 205,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

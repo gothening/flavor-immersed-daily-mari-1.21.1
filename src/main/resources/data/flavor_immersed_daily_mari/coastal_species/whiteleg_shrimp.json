@@ -1,0 +1,28 @@
+{
+  "entity": "flavor_immersed_daily_mari:whiteleg_shrimp",
+  "ingredient": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1020,
+    "weight": 60,
+    "max_depth": 6,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand"
+        ]
+      },
+      {
+        "region": "mangrove_mudflat",
+        "substrates": [
+          "flavor_immersed_daily_mari:substrate/sand",
+          "flavor_immersed_daily_mari:substrate/mud"
+        ]
+      }
+    ]
+  },
+  "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps"
+}

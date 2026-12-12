@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:red_sea_urchin",
+  "ingredient": "flavor_immersed_daily_mari:raw_red_sea_urchin",
+  "static": true,
+  "harvest": "hand",
+  "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
+  "spawn": {
+    "order": 1012,
+    "weight": 25,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

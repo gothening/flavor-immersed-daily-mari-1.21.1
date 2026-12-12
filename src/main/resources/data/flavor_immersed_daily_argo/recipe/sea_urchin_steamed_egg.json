@@ -3,7 +3,7 @@
   "appliance": "pot",
   "ingredients": [
     {
-      "tag": "fid_coastal_life:foods/raw_sea_urchins"
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_urchins"
     },
     {
       "item": "flavor_immersed_daily:eggliquid"

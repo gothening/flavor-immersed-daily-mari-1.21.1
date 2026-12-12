@@ -1,0 +1,26 @@
+{
+  "entity": "flavor_immersed_daily_mari:beadlet_anemone",
+  "ingredient": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
+  "static": true,
+  "harvest": "hand",
+  "spawn": {
+    "order": 1001,
+    "weight": 60,
+    "max_depth": 8,
+    "local_cap": 4,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "cold_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

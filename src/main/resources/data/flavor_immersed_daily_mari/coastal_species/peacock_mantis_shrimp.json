@@ -1,0 +1,27 @@
+{
+  "entity": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+  "ingredient": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+  "static": false,
+  "harvest": "net",
+  "spawn": {
+    "order": 1023,
+    "weight": 10,
+    "max_depth": 6,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate",
+          "flavor_immersed_daily_mari:substrate/reef"
+        ]
+      },
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      }
+    ]
+  }
+}

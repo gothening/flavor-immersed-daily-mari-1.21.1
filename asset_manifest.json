@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mod_id": "fid_coastal_life",
+  "mod_id": "flavor_immersed_daily_mari",
   "version": "0.9.0",
   "status": "mixed_approved_item_icons_and_validation_assets",
   "handoff": {
@@ -14,25 +14,25 @@
     "upstream_3d_assets_reference_only": true,
     "upstream_2d_derivation_authorized": true,
     "renderer_files": [
-      "src/main/java/com/fid_coastal_life/CoastalClient.java",
-      "src/main/java/com/fid_coastal_life/CoastalCuisine.java"
+      "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
+      "src/main/java/com/flavor_immersed_daily_mari/CoastalCuisine.java"
     ]
   },
   "entities": [
     {
-      "id": "fid_coastal_life:acorn_barnacle",
-      "material_item": "fid_coastal_life:specimen_acorn_barnacle",
+      "id": "flavor_immersed_daily_mari:acorn_barnacle",
+      "material_item": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.acorn_barnacle.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.acorn_barnacle.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/acorn_barnacle.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/acorn_barnacle.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/acorn_barnacle.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/acorn_barnacle.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 11,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -49,19 +49,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:arctic_surf_clam",
-      "material_item": "fid_coastal_life:raw_arctic_surf_clam",
+      "id": "flavor_immersed_daily_mari:arctic_surf_clam",
+      "material_item": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.arctic_surf_clam.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.arctic_surf_clam.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/arctic_surf_clam.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/arctic_surf_clam.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/arctic_surf_clam.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/arctic_surf_clam.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 3,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -78,19 +78,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:asiatic_hard_clam",
-      "material_item": "fid_coastal_life:raw_asiatic_hard_clam",
+      "id": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "material_item": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.asiatic_hard_clam.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.asiatic_hard_clam.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/asiatic_hard_clam.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/asiatic_hard_clam.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/asiatic_hard_clam.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/asiatic_hard_clam.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 3,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -107,17 +107,17 @@
       ]
     },
     {
-      "id": "fid_coastal_life:bamboo_razor_clam",
+      "id": "flavor_immersed_daily_mari:bamboo_razor_clam",
       "material_item": "flavor_immersed_daily_argo:raw_razor_clam",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.bamboo_razor_clam.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.bamboo_razor_clam.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/bamboo_razor_clam.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/bamboo_razor_clam.png",
         "width": 32,
         "height": 16
       },
       "model": {
-        "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+        "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
         "method": "shellShape",
         "mesh_selector": "bamboo_razor_clam",
         "layer": "main"
@@ -133,19 +133,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:bay_scallop",
-      "material_item": "fid_coastal_life:raw_bay_scallop",
+      "id": "flavor_immersed_daily_mari:bay_scallop",
+      "material_item": "flavor_immersed_daily_mari:raw_bay_scallop",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.bay_scallop.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.bay_scallop.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/bay_scallop.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/bay_scallop.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/bay_scallop.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/bay_scallop.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 7,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -162,19 +162,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:beadlet_anemone",
-      "material_item": "fid_coastal_life:specimen_beadlet_anemone",
+      "id": "flavor_immersed_daily_mari:beadlet_anemone",
+      "material_item": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.beadlet_anemone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.beadlet_anemone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/beadlet_anemone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/beadlet_anemone.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/beadlet_anemone.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/beadlet_anemone.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 16,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -191,19 +191,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:blood_cockle",
-      "material_item": "fid_coastal_life:raw_blood_cockle",
+      "id": "flavor_immersed_daily_mari:blood_cockle",
+      "material_item": "flavor_immersed_daily_mari:raw_blood_cockle",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.blood_cockle.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.blood_cockle.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blood_cockle.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/blood_cockle.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blood_cockle.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/blood_cockle.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 10,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -220,19 +220,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:blue_mussel",
-      "material_item": "fid_coastal_life:raw_blue_mussel",
+      "id": "flavor_immersed_daily_mari:blue_mussel",
+      "material_item": "flavor_immersed_daily_mari:raw_blue_mussel",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.blue_mussel.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.blue_mussel.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blue_mussel.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/blue_mussel.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blue_mussel.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/blue_mussel.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 4,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -249,19 +249,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:blue_swimming_crab",
-      "material_item": "fid_coastal_life:raw_blue_swimming_crab",
+      "id": "flavor_immersed_daily_mari:blue_swimming_crab",
+      "material_item": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.blue_swimming_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.blue_swimming_crab.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/blue_swimming_crab.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/blue_swimming_crab.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/blue_swimming_crab.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/blue_swimming_crab.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 29,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -383,7 +383,7 @@
       "id": "flavor_immersed_daily_argo:brown_crab",
       "material_item": "flavor_immersed_daily_argo:raw_brown_crab",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.brown_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.brown_crab.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/brown_crab.png",
@@ -410,19 +410,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:chinese_razor_clam",
-      "material_item": "fid_coastal_life:raw_chinese_razor_clam",
+      "id": "flavor_immersed_daily_mari:chinese_razor_clam",
+      "material_item": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.chinese_razor_clam.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.chinese_razor_clam.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/chinese_razor_clam.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/chinese_razor_clam.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/chinese_razor_clam.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/chinese_razor_clam.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 3,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -439,19 +439,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:coconut_crab",
-      "material_item": "fid_coastal_life:specimen_coconut_crab",
+      "id": "flavor_immersed_daily_mari:coconut_crab",
+      "material_item": "flavor_immersed_daily_mari:specimen_coconut_crab",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.coconut_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.coconut_crab.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/coconut_crab.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/coconut_crab.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/coconut_crab.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/coconut_crab.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 28,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -570,19 +570,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:common_starfish",
-      "material_item": "fid_coastal_life:specimen_common_starfish",
+      "id": "flavor_immersed_daily_mari:common_starfish",
+      "material_item": "flavor_immersed_daily_mari:specimen_common_starfish",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.common_starfish.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.common_starfish.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/common_starfish.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/common_starfish.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/common_starfish.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/common_starfish.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 16,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -599,17 +599,17 @@
       ]
     },
     {
-      "id": "fid_coastal_life:fida_oyster",
+      "id": "flavor_immersed_daily_mari:fida_oyster",
       "material_item": "flavor_immersed_daily_argo:raw_oyster",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.fida_oyster.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.fida_oyster.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fida_oyster.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/fida_oyster.png",
         "width": 32,
         "height": 16
       },
       "model": {
-        "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+        "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
         "method": "shellShape",
         "mesh_selector": "fida_oyster",
         "layer": "main"
@@ -625,17 +625,17 @@
       ]
     },
     {
-      "id": "fid_coastal_life:fida_scallop",
+      "id": "flavor_immersed_daily_mari:fida_scallop",
       "material_item": "flavor_immersed_daily_argo:raw_scallop",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.fida_scallop.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.fida_scallop.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fida_scallop.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/fida_scallop.png",
         "width": 32,
         "height": 16
       },
       "model": {
-        "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+        "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
         "method": "shellShape",
         "mesh_selector": "fida_scallop",
         "layer": "main"
@@ -651,19 +651,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:fiddler_crab",
-      "material_item": "fid_coastal_life:specimen_fiddler_crab",
+      "id": "flavor_immersed_daily_mari:fiddler_crab",
+      "material_item": "flavor_immersed_daily_mari:specimen_fiddler_crab",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.fiddler_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.fiddler_crab.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/fiddler_crab.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/fiddler_crab.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/fiddler_crab.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/fiddler_crab.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 28,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -782,19 +782,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:geoduck",
-      "material_item": "fid_coastal_life:raw_geoduck",
+      "id": "flavor_immersed_daily_mari:geoduck",
+      "material_item": "flavor_immersed_daily_mari:raw_geoduck",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.geoduck.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.geoduck.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/geoduck.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/geoduck.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/geoduck.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/geoduck.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 5,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -811,19 +811,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:giant_green_anemone",
-      "material_item": "fid_coastal_life:specimen_giant_green_anemone",
+      "id": "flavor_immersed_daily_mari:giant_green_anemone",
+      "material_item": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.giant_green_anemone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.giant_green_anemone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/giant_green_anemone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/giant_green_anemone.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/giant_green_anemone.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/giant_green_anemone.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 18,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -840,19 +840,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:giant_tiger_prawn",
-      "material_item": "fid_coastal_life:raw_giant_tiger_prawn",
+      "id": "flavor_immersed_daily_mari:giant_tiger_prawn",
+      "material_item": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.giant_tiger_prawn.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.giant_tiger_prawn.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/giant_tiger_prawn.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/giant_tiger_prawn.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/giant_tiger_prawn.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/giant_tiger_prawn.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 22,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -943,19 +943,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:glass_sea_squirt",
-      "material_item": "fid_coastal_life:specimen_glass_sea_squirt",
+      "id": "flavor_immersed_daily_mari:glass_sea_squirt",
+      "material_item": "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.glass_sea_squirt.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.glass_sea_squirt.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/glass_sea_squirt.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/glass_sea_squirt.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/glass_sea_squirt.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/glass_sea_squirt.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 6,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -975,7 +975,7 @@
       "id": "flavor_immersed_daily_argo:hairy_crab",
       "material_item": "flavor_immersed_daily_argo:raw_hairy_crab",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.hairy_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.hairy_crab.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/hairy_crab.png",
@@ -1002,19 +1002,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:hermit_crab",
-      "material_item": "fid_coastal_life:specimen_hermit_crab",
+      "id": "flavor_immersed_daily_mari:hermit_crab",
+      "material_item": "flavor_immersed_daily_mari:specimen_hermit_crab",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.hermit_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.hermit_crab.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/hermit_crab.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/hermit_crab.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/hermit_crab.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/hermit_crab.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 32,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1133,19 +1133,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:horse_dung_urchin",
+      "id": "flavor_immersed_daily_mari:horse_dung_urchin",
       "material_item": "flavor_immersed_daily_argo:raw_sea_urchin",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.horse_dung_urchin.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.horse_dung_urchin.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/horse_dung_urchin.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/horse_dung_urchin.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/horse_dung_urchin.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/horse_dung_urchin.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 24,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1162,19 +1162,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:japanese_mantis_shrimp",
+      "id": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
       "material_item": "flavor_immersed_daily_argo:raw_mantis_shrimp",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.japanese_mantis_shrimp.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.japanese_mantis_shrimp.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_mantis_shrimp.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/japanese_mantis_shrimp.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_mantis_shrimp.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/japanese_mantis_shrimp.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 24,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1277,19 +1277,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:japanese_sea_cucumber",
+      "id": "flavor_immersed_daily_mari:japanese_sea_cucumber",
       "material_item": "flavor_immersed_daily_argo:raw_sea_cucumber",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.japanese_sea_cucumber.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.japanese_sea_cucumber.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_sea_cucumber.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/japanese_sea_cucumber.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_sea_cucumber.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/japanese_sea_cucumber.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 15,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1306,19 +1306,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:japanese_spiny_lobster",
-      "material_item": "fid_coastal_life:raw_japanese_spiny_lobster",
+      "id": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "material_item": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.japanese_spiny_lobster.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.japanese_spiny_lobster.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/japanese_spiny_lobster.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/japanese_spiny_lobster.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/japanese_spiny_lobster.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/japanese_spiny_lobster.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 25,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1420,7 +1420,7 @@
       "id": "flavor_immersed_daily_argo:king_crab",
       "material_item": "flavor_immersed_daily_argo:raw_king_crab",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.king_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.king_crab.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/king_crab.png",
@@ -1447,19 +1447,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:kuruma_prawn",
-      "material_item": "fid_coastal_life:raw_kuruma_prawn",
+      "id": "flavor_immersed_daily_mari:kuruma_prawn",
+      "material_item": "flavor_immersed_daily_mari:raw_kuruma_prawn",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.kuruma_prawn.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.kuruma_prawn.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/kuruma_prawn.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/kuruma_prawn.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/kuruma_prawn.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/kuruma_prawn.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 22,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1553,7 +1553,7 @@
       "id": "flavor_immersed_daily_argo:lobster",
       "material_item": "flavor_immersed_daily_argo:raw_lobster",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.lobster.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.lobster.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/lobster.png",
@@ -1581,19 +1581,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:long_spined_urchin",
-      "material_item": "fid_coastal_life:specimen_long_spined_urchin",
+      "id": "flavor_immersed_daily_mari:long_spined_urchin",
+      "material_item": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.long_spined_urchin.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.long_spined_urchin.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/long_spined_urchin.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/long_spined_urchin.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/long_spined_urchin.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/long_spined_urchin.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 21,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1610,17 +1610,17 @@
       ]
     },
     {
-      "id": "fid_coastal_life:manila_clam",
+      "id": "flavor_immersed_daily_mari:manila_clam",
       "material_item": "flavor_immersed_daily_argo:raw_clam",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.manila_clam.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.manila_clam.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/manila_clam.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/manila_clam.png",
         "width": 32,
         "height": 16
       },
       "model": {
-        "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+        "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
         "method": "shellShape",
         "mesh_selector": "manila_clam",
         "layer": "main"
@@ -1639,7 +1639,7 @@
       "id": "flavor_immersed_daily_argo:mud_crab",
       "material_item": "flavor_immersed_daily_argo:raw_mud_crab",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.mud_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.mud_crab.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/mud_crab.png",
@@ -1665,19 +1665,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:northern_shrimp",
-      "material_item": "fid_coastal_life:raw_northern_shrimp",
+      "id": "flavor_immersed_daily_mari:northern_shrimp",
+      "material_item": "flavor_immersed_daily_mari:raw_northern_shrimp",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.northern_shrimp.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.northern_shrimp.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/northern_shrimp.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/northern_shrimp.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/northern_shrimp.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/northern_shrimp.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 21,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1764,19 +1764,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:ornate_spiny_lobster",
-      "material_item": "fid_coastal_life:raw_ornate_spiny_lobster",
+      "id": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+      "material_item": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.ornate_spiny_lobster.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.ornate_spiny_lobster.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/ornate_spiny_lobster.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/ornate_spiny_lobster.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/ornate_spiny_lobster.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/ornate_spiny_lobster.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 25,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1875,17 +1875,17 @@
       ]
     },
     {
-      "id": "fid_coastal_life:pacific_abalone",
+      "id": "flavor_immersed_daily_mari:pacific_abalone",
       "material_item": "flavor_immersed_daily_argo:raw_abalone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.pacific_abalone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.pacific_abalone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/pacific_abalone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/pacific_abalone.png",
         "width": 32,
         "height": 16
       },
       "model": {
-        "project_file": "src/main/java/com/fid_coastal_life/CoastalClient.java",
+        "project_file": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java",
         "method": "shellShape",
         "mesh_selector": "pacific_abalone",
         "layer": "main"
@@ -1901,19 +1901,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:pacific_oyster",
-      "material_item": "fid_coastal_life:raw_pacific_oyster",
+      "id": "flavor_immersed_daily_mari:pacific_oyster",
+      "material_item": "flavor_immersed_daily_mari:raw_pacific_oyster",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.pacific_oyster.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.pacific_oyster.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/pacific_oyster.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/pacific_oyster.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/pacific_oyster.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/pacific_oyster.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 6,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -1930,19 +1930,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:peacock_mantis_shrimp",
-      "material_item": "fid_coastal_life:specimen_peacock_mantis_shrimp",
+      "id": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+      "material_item": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.peacock_mantis_shrimp.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.peacock_mantis_shrimp.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/peacock_mantis_shrimp.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/peacock_mantis_shrimp.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/peacock_mantis_shrimp.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/peacock_mantis_shrimp.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 24,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2045,19 +2045,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:plumose_anemone",
-      "material_item": "fid_coastal_life:specimen_plumose_anemone",
+      "id": "flavor_immersed_daily_mari:plumose_anemone",
+      "material_item": "flavor_immersed_daily_mari:specimen_plumose_anemone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.plumose_anemone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.plumose_anemone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/plumose_anemone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/plumose_anemone.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/plumose_anemone.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/plumose_anemone.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 22,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2077,7 +2077,7 @@
       "id": "flavor_immersed_daily_argo:prawn",
       "material_item": "flavor_immersed_daily_argo:raw_prawn",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.prawn.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.prawn.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/prawn.png",
@@ -2104,19 +2104,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:purple_sea_urchin",
-      "material_item": "fid_coastal_life:raw_purple_sea_urchin",
+      "id": "flavor_immersed_daily_mari:purple_sea_urchin",
+      "material_item": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.purple_sea_urchin.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.purple_sea_urchin.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/purple_sea_urchin.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/purple_sea_urchin.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/purple_sea_urchin.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/purple_sea_urchin.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 18,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2133,19 +2133,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:red_sea_squirt",
-      "material_item": "fid_coastal_life:specimen_red_sea_squirt",
+      "id": "flavor_immersed_daily_mari:red_sea_squirt",
+      "material_item": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.red_sea_squirt.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.red_sea_squirt.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/red_sea_squirt.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/red_sea_squirt.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/red_sea_squirt.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/red_sea_squirt.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 12,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2162,19 +2162,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:red_sea_urchin",
-      "material_item": "fid_coastal_life:raw_red_sea_urchin",
+      "id": "flavor_immersed_daily_mari:red_sea_urchin",
+      "material_item": "flavor_immersed_daily_mari:raw_red_sea_urchin",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.red_sea_urchin.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.red_sea_urchin.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/red_sea_urchin.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/red_sea_urchin.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/red_sea_urchin.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/red_sea_urchin.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 21,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2191,19 +2191,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:sea_pineapple",
-      "material_item": "fid_coastal_life:raw_sea_pineapple",
+      "id": "flavor_immersed_daily_mari:sea_pineapple",
+      "material_item": "flavor_immersed_daily_mari:raw_sea_pineapple",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.sea_pineapple.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.sea_pineapple.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/sea_pineapple.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/sea_pineapple.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/sea_pineapple.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/sea_pineapple.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 15,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2220,19 +2220,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:sea_whelk",
-      "material_item": "fid_coastal_life:raw_sea_whelk",
+      "id": "flavor_immersed_daily_mari:sea_whelk",
+      "material_item": "flavor_immersed_daily_mari:raw_sea_whelk",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.sea_whelk.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.sea_whelk.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/sea_whelk.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/sea_whelk.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/sea_whelk.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/sea_whelk.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 8,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2249,19 +2249,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:slate_pencil_urchin",
-      "material_item": "fid_coastal_life:specimen_slate_pencil_urchin",
+      "id": "flavor_immersed_daily_mari:slate_pencil_urchin",
+      "material_item": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.slate_pencil_urchin.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.slate_pencil_urchin.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/slate_pencil_urchin.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/slate_pencil_urchin.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/slate_pencil_urchin.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/slate_pencil_urchin.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 15,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2278,19 +2278,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:slipper_lobster",
-      "material_item": "fid_coastal_life:raw_slipper_lobster",
+      "id": "flavor_immersed_daily_mari:slipper_lobster",
+      "material_item": "flavor_immersed_daily_mari:raw_slipper_lobster",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.slipper_lobster.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.slipper_lobster.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/slipper_lobster.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/slipper_lobster.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/slipper_lobster.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/slipper_lobster.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 22,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2369,19 +2369,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:snakelocks_anemone",
-      "material_item": "fid_coastal_life:specimen_snakelocks_anemone",
+      "id": "flavor_immersed_daily_mari:snakelocks_anemone",
+      "material_item": "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.snakelocks_anemone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.snakelocks_anemone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/snakelocks_anemone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/snakelocks_anemone.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/snakelocks_anemone.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/snakelocks_anemone.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 14,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2398,19 +2398,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:snow_crab",
-      "material_item": "fid_coastal_life:raw_snow_crab",
+      "id": "flavor_immersed_daily_mari:snow_crab",
+      "material_item": "flavor_immersed_daily_mari:raw_snow_crab",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.snow_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.snow_crab.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/snow_crab.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/snow_crab.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/snow_crab.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/snow_crab.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 28,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2529,19 +2529,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:stalked_sea_squirt",
-      "material_item": "fid_coastal_life:specimen_stalked_sea_squirt",
+      "id": "flavor_immersed_daily_mari:stalked_sea_squirt",
+      "material_item": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.stalked_sea_squirt.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.stalked_sea_squirt.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/stalked_sea_squirt.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/stalked_sea_squirt.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/stalked_sea_squirt.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/stalked_sea_squirt.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 10,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2558,19 +2558,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:strawberry_anemone",
-      "material_item": "fid_coastal_life:specimen_strawberry_anemone",
+      "id": "flavor_immersed_daily_mari:strawberry_anemone",
+      "material_item": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.strawberry_anemone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.strawberry_anemone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/strawberry_anemone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/strawberry_anemone.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/strawberry_anemone.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/strawberry_anemone.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 12,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2590,7 +2590,7 @@
       "id": "flavor_immersed_daily_argo:swimming_crab",
       "material_item": "flavor_immersed_daily_argo:raw_swimming_crab",
       "ownership": "upstream",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/flavor_immersed_daily_argo.swimming_crab.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_argo.swimming_crab.json",
       "texture": {
         "upstream_mod": "flavor_immersed_daily_argo",
         "jar_entry": "assets/flavor_immersed_daily_argo/textures/entity/swimming_crab.png",
@@ -2616,19 +2616,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:variegated_abalone",
-      "material_item": "fid_coastal_life:raw_variegated_abalone",
+      "id": "flavor_immersed_daily_mari:variegated_abalone",
+      "material_item": "flavor_immersed_daily_mari:raw_variegated_abalone",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.variegated_abalone.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.variegated_abalone.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/variegated_abalone.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/variegated_abalone.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/variegated_abalone.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/variegated_abalone.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 7,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2645,19 +2645,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:white_hard_clam",
-      "material_item": "fid_coastal_life:raw_white_hard_clam",
+      "id": "flavor_immersed_daily_mari:white_hard_clam",
+      "material_item": "flavor_immersed_daily_mari:raw_white_hard_clam",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.white_hard_clam.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.white_hard_clam.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/white_hard_clam.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/white_hard_clam.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/white_hard_clam.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/white_hard_clam.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 3,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2674,19 +2674,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:whiteleg_shrimp",
-      "material_item": "fid_coastal_life:raw_whiteleg_shrimp",
+      "id": "flavor_immersed_daily_mari:whiteleg_shrimp",
+      "material_item": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.whiteleg_shrimp.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.whiteleg_shrimp.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/whiteleg_shrimp.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/whiteleg_shrimp.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/whiteleg_shrimp.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/whiteleg_shrimp.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 21,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2773,19 +2773,19 @@
       ]
     },
     {
-      "id": "fid_coastal_life:yesso_scallop",
-      "material_item": "fid_coastal_life:raw_yesso_scallop",
+      "id": "flavor_immersed_daily_mari:yesso_scallop",
+      "material_item": "flavor_immersed_daily_mari:raw_yesso_scallop",
       "ownership": "coastal_life",
-      "dictionary_resource": "src/main/resources/data/fid_coastal_life/biologydictionary/entity_spawn/fid_coastal_life.yesso_scallop.json",
+      "dictionary_resource": "src/main/resources/data/flavor_immersed_daily_mari/biologydictionary/entity_spawn/flavor_immersed_daily_mari.yesso_scallop.json",
       "texture": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/textures/entity/yesso_scallop.png",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/entity/yesso_scallop.png",
         "width": 64,
         "height": 32
       },
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/entity/yesso_scallop.json",
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/entity/yesso_scallop.json",
         "layer": "main",
-        "loader": "src/main/java/com/fid_coastal_life/CoastalClient.java#readDesign",
+        "loader": "src/main/java/com/flavor_immersed_daily_mari/CoastalClient.java#readDesign",
         "part_count": 9,
         "uv_origin": "Native CubeListBuilder.texOffs"
       },
@@ -2804,14 +2804,14 @@
   ],
   "items": [
     {
-      "id": "fid_coastal_life:abalone_chicken_stew",
+      "id": "flavor_immersed_daily_mari:abalone_chicken_stew",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/abalone_chicken_stew.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/abalone_chicken_stew.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/abalone_chicken_stew.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/abalone_chicken_stew.png",
           "width": 16,
           "height": 16
         }
@@ -2823,14 +2823,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:abalone_sashimi",
+      "id": "flavor_immersed_daily_mari:abalone_sashimi",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/abalone_sashimi.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/abalone_sashimi.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/abalone_sashimi.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/abalone_sashimi.png",
           "width": 16,
           "height": 16
         }
@@ -2842,14 +2842,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:black_pepper_blend",
+      "id": "flavor_immersed_daily_mari:black_pepper_blend",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/black_pepper_blend.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/black_pepper_blend.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/black_pepper_blend.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/black_pepper_blend.png",
           "width": 16,
           "height": 16
         }
@@ -2861,14 +2861,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:black_pepper_shrimp",
+      "id": "flavor_immersed_daily_mari:black_pepper_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/black_pepper_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/black_pepper_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/black_pepper_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/black_pepper_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -2880,14 +2880,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:buddha_jumps_over_wall",
+      "id": "flavor_immersed_daily_mari:buddha_jumps_over_wall",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/buddha_jumps_over_wall.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/buddha_jumps_over_wall.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/buddha_jumps_over_wall.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/buddha_jumps_over_wall.png",
           "width": 16,
           "height": 16
         }
@@ -2899,14 +2899,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:butter_grilled_prawn",
+      "id": "flavor_immersed_daily_mari:butter_grilled_prawn",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/butter_grilled_prawn.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/butter_grilled_prawn.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/butter_grilled_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/butter_grilled_prawn.png",
           "width": 16,
           "height": 16
         }
@@ -2918,14 +2918,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:cheese_baked_lobster",
+      "id": "flavor_immersed_daily_mari:cheese_baked_lobster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/cheese_baked_lobster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/cheese_baked_lobster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/cheese_baked_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/cheese_baked_lobster.png",
           "width": 16,
           "height": 16
         }
@@ -2937,14 +2937,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:cheese_baked_oyster",
+      "id": "flavor_immersed_daily_mari:cheese_baked_oyster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/cheese_baked_oyster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/cheese_baked_oyster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/cheese_baked_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/cheese_baked_oyster.png",
           "width": 16,
           "height": 16
         }
@@ -2956,14 +2956,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:clam_chowder",
+      "id": "flavor_immersed_daily_mari:clam_chowder",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/clam_chowder.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/clam_chowder.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/clam_chowder.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/clam_chowder.png",
           "width": 16,
           "height": 16
         }
@@ -2975,14 +2975,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:clam_tofu_soup",
+      "id": "flavor_immersed_daily_mari:clam_tofu_soup",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/clam_tofu_soup.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/clam_tofu_soup.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/clam_tofu_soup.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/clam_tofu_soup.png",
           "width": 16,
           "height": 16
         }
@@ -2994,14 +2994,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:coastal_cheese",
+      "id": "flavor_immersed_daily_mari:coastal_cheese",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/coastal_cheese.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/coastal_cheese.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/coastal_cheese.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/coastal_cheese.png",
           "width": 16,
           "height": 16
         }
@@ -3013,14 +3013,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:coastal_net",
+      "id": "flavor_immersed_daily_mari:coastal_net",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/coastal_net.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/coastal_net.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/coastal_net.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/coastal_net.png",
           "width": 16,
           "height": 16
         }
@@ -3032,14 +3032,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:crab_cakes",
+      "id": "flavor_immersed_daily_mari:crab_cakes",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/crab_cakes.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/crab_cakes.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/crab_cakes.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/crab_cakes.png",
           "width": 16,
           "height": 16
         }
@@ -3051,14 +3051,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:creamy_seafood_pasta",
+      "id": "flavor_immersed_daily_mari:creamy_seafood_pasta",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/creamy_seafood_pasta.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/creamy_seafood_pasta.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/creamy_seafood_pasta.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/creamy_seafood_pasta.png",
           "width": 16,
           "height": 16
         }
@@ -3070,14 +3070,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:flash_fried_razor_clam",
+      "id": "flavor_immersed_daily_mari:flash_fried_razor_clam",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/flash_fried_razor_clam.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/flash_fried_razor_clam.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/flash_fried_razor_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/flash_fried_razor_clam.png",
           "width": 16,
           "height": 16
         }
@@ -3089,14 +3089,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:ginger_scallion_crab",
+      "id": "flavor_immersed_daily_mari:ginger_scallion_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/ginger_scallion_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/ginger_scallion_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/ginger_scallion_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/ginger_scallion_crab.png",
           "width": 16,
           "height": 16
         }
@@ -3108,14 +3108,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:grilled_garlic_scallop",
+      "id": "flavor_immersed_daily_mari:grilled_garlic_scallop",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/grilled_garlic_scallop.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/grilled_garlic_scallop.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/grilled_garlic_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/grilled_garlic_scallop.png",
           "width": 16,
           "height": 16
         }
@@ -3127,14 +3127,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:lemon_butter_shrimp",
+      "id": "flavor_immersed_daily_mari:lemon_butter_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/lemon_butter_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/lemon_butter_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/lemon_butter_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/lemon_butter_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -3146,14 +3146,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:lobster_bisque",
+      "id": "flavor_immersed_daily_mari:lobster_bisque",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/lobster_bisque.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/lobster_bisque.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/lobster_bisque.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/lobster_bisque.png",
           "width": 16,
           "height": 16
         }
@@ -3165,14 +3165,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:lobster_roll",
+      "id": "flavor_immersed_daily_mari:lobster_roll",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/lobster_roll.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/lobster_roll.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/lobster_roll.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/lobster_roll.png",
           "width": 16,
           "height": 16
         }
@@ -3184,14 +3184,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:mussels_in_white_sauce",
+      "id": "flavor_immersed_daily_mari:mussels_in_white_sauce",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/mussels_in_white_sauce.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/mussels_in_white_sauce.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/mussels_in_white_sauce.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/mussels_in_white_sauce.png",
           "width": 16,
           "height": 16
         }
@@ -3203,14 +3203,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_arctic_surf_clam",
+      "id": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_arctic_surf_clam.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_arctic_surf_clam.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_arctic_surf_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_arctic_surf_clam.png",
           "width": 16,
           "height": 16
         }
@@ -3222,14 +3222,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_asiatic_hard_clam",
+      "id": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_asiatic_hard_clam.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_asiatic_hard_clam.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_asiatic_hard_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_asiatic_hard_clam.png",
           "width": 16,
           "height": 16
         }
@@ -3241,14 +3241,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_bay_scallop",
+      "id": "flavor_immersed_daily_mari:raw_bay_scallop",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_bay_scallop.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_bay_scallop.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_bay_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_bay_scallop.png",
           "width": 16,
           "height": 16
         }
@@ -3260,14 +3260,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_blood_cockle",
+      "id": "flavor_immersed_daily_mari:raw_blood_cockle",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_blood_cockle.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_blood_cockle.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_blood_cockle.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_blood_cockle.png",
           "width": 16,
           "height": 16
         }
@@ -3279,14 +3279,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_blue_mussel",
+      "id": "flavor_immersed_daily_mari:raw_blue_mussel",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_blue_mussel.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_blue_mussel.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_blue_mussel.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_blue_mussel.png",
           "width": 16,
           "height": 16
         }
@@ -3298,14 +3298,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_blue_swimming_crab",
+      "id": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_blue_swimming_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_blue_swimming_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_blue_swimming_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_blue_swimming_crab.png",
           "width": 16,
           "height": 16
         }
@@ -3317,14 +3317,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_chinese_razor_clam",
+      "id": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_chinese_razor_clam.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_chinese_razor_clam.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_chinese_razor_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_chinese_razor_clam.png",
           "width": 16,
           "height": 16
         }
@@ -3336,14 +3336,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_geoduck",
+      "id": "flavor_immersed_daily_mari:raw_geoduck",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_geoduck.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_geoduck.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_geoduck.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_geoduck.png",
           "width": 16,
           "height": 16
         }
@@ -3355,14 +3355,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_giant_tiger_prawn",
+      "id": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_giant_tiger_prawn.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_giant_tiger_prawn.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_giant_tiger_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_giant_tiger_prawn.png",
           "width": 16,
           "height": 16
         }
@@ -3374,14 +3374,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_japanese_spiny_lobster",
+      "id": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_japanese_spiny_lobster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_japanese_spiny_lobster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_japanese_spiny_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_japanese_spiny_lobster.png",
           "width": 16,
           "height": 16
         }
@@ -3393,14 +3393,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_kuruma_prawn",
+      "id": "flavor_immersed_daily_mari:raw_kuruma_prawn",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_kuruma_prawn.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_kuruma_prawn.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_kuruma_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_kuruma_prawn.png",
           "width": 16,
           "height": 16
         }
@@ -3412,14 +3412,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_northern_shrimp",
+      "id": "flavor_immersed_daily_mari:raw_northern_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_northern_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_northern_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_northern_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_northern_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -3431,14 +3431,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_ornate_spiny_lobster",
+      "id": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_ornate_spiny_lobster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_ornate_spiny_lobster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_ornate_spiny_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_ornate_spiny_lobster.png",
           "width": 16,
           "height": 16
         }
@@ -3450,14 +3450,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_pacific_oyster",
+      "id": "flavor_immersed_daily_mari:raw_pacific_oyster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_pacific_oyster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_pacific_oyster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_pacific_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_pacific_oyster.png",
           "width": 16,
           "height": 16
         }
@@ -3469,14 +3469,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_purple_sea_urchin",
+      "id": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_purple_sea_urchin.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_purple_sea_urchin.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_purple_sea_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_purple_sea_urchin.png",
           "width": 16,
           "height": 16
         }
@@ -3488,14 +3488,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_red_sea_urchin",
+      "id": "flavor_immersed_daily_mari:raw_red_sea_urchin",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_red_sea_urchin.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_red_sea_urchin.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_red_sea_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_red_sea_urchin.png",
           "width": 16,
           "height": 16
         }
@@ -3507,14 +3507,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_sea_pineapple",
+      "id": "flavor_immersed_daily_mari:raw_sea_pineapple",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_sea_pineapple.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_sea_pineapple.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_sea_pineapple.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_sea_pineapple.png",
           "width": 16,
           "height": 16
         }
@@ -3526,14 +3526,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_sea_whelk",
+      "id": "flavor_immersed_daily_mari:raw_sea_whelk",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_sea_whelk.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_sea_whelk.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_sea_whelk.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_sea_whelk.png",
           "width": 16,
           "height": 16
         }
@@ -3545,14 +3545,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_slipper_lobster",
+      "id": "flavor_immersed_daily_mari:raw_slipper_lobster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_slipper_lobster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_slipper_lobster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_slipper_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_slipper_lobster.png",
           "width": 16,
           "height": 16
         }
@@ -3564,14 +3564,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_snow_crab",
+      "id": "flavor_immersed_daily_mari:raw_snow_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_snow_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_snow_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_snow_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_snow_crab.png",
           "width": 16,
           "height": 16
         }
@@ -3583,14 +3583,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_variegated_abalone",
+      "id": "flavor_immersed_daily_mari:raw_variegated_abalone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_variegated_abalone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_variegated_abalone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_variegated_abalone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_variegated_abalone.png",
           "width": 16,
           "height": 16
         }
@@ -3602,14 +3602,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_white_hard_clam",
+      "id": "flavor_immersed_daily_mari:raw_white_hard_clam",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_white_hard_clam.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_white_hard_clam.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_white_hard_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_white_hard_clam.png",
           "width": 16,
           "height": 16
         }
@@ -3621,14 +3621,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_whiteleg_shrimp",
+      "id": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_whiteleg_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_whiteleg_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_whiteleg_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_whiteleg_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -3640,14 +3640,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:raw_yesso_scallop",
+      "id": "flavor_immersed_daily_mari:raw_yesso_scallop",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/raw_yesso_scallop.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/raw_yesso_scallop.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/raw_yesso_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/raw_yesso_scallop.png",
           "width": 16,
           "height": 16
         }
@@ -3659,14 +3659,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:salt_grilled_prawn",
+      "id": "flavor_immersed_daily_mari:salt_grilled_prawn",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/salt_grilled_prawn.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/salt_grilled_prawn.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/salt_grilled_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/salt_grilled_prawn.png",
           "width": 16,
           "height": 16
         }
@@ -3678,14 +3678,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:sea_squirt_rice",
+      "id": "flavor_immersed_daily_mari:sea_squirt_rice",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sea_squirt_rice.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sea_squirt_rice.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sea_squirt_rice.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_squirt_rice.png",
           "width": 16,
           "height": 16
         }
@@ -3697,14 +3697,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:sea_urchin_rice",
+      "id": "flavor_immersed_daily_mari:sea_urchin_rice",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sea_urchin_rice.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sea_urchin_rice.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sea_urchin_rice.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_urchin_rice.png",
           "width": 16,
           "height": 16
         }
@@ -3716,14 +3716,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:sea_urchin_sushi",
+      "id": "flavor_immersed_daily_mari:sea_urchin_sushi",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sea_urchin_sushi.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sea_urchin_sushi.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sea_urchin_sushi.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_urchin_sushi.png",
           "width": 16,
           "height": 16
         }
@@ -3735,14 +3735,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_congee",
+      "id": "flavor_immersed_daily_mari:seafood_congee",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_congee.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_congee.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_congee.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_congee.png",
           "width": 16,
           "height": 16
         }
@@ -3754,14 +3754,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_miso_soup",
+      "id": "flavor_immersed_daily_mari:seafood_miso_soup",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_miso_soup.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_miso_soup.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_miso_soup.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_miso_soup.png",
           "width": 16,
           "height": 16
         }
@@ -3773,14 +3773,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_mushroom_soup",
+      "id": "flavor_immersed_daily_mari:seafood_mushroom_soup",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_mushroom_soup.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_mushroom_soup.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_mushroom_soup.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_mushroom_soup.png",
           "width": 16,
           "height": 16
         }
@@ -3792,14 +3792,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_pancake",
+      "id": "flavor_immersed_daily_mari:seafood_pancake",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_pancake.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_pancake.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_pancake.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_pancake.png",
           "width": 16,
           "height": 16
         }
@@ -3811,14 +3811,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_pizza",
+      "id": "flavor_immersed_daily_mari:seafood_pizza",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_pizza.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_pizza.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_pizza.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_pizza.png",
           "width": 16,
           "height": 16
         }
@@ -3830,14 +3830,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_tempura",
+      "id": "flavor_immersed_daily_mari:seafood_tempura",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_tempura.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_tempura.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_tempura.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_tempura.png",
           "width": 16,
           "height": 16
         }
@@ -3849,14 +3849,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:seafood_udon",
+      "id": "flavor_immersed_daily_mari:seafood_udon",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_udon.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_udon.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_udon.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_udon.png",
           "width": 16,
           "height": 16
         }
@@ -3868,14 +3868,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:spanish_seafood_rice",
+      "id": "flavor_immersed_daily_mari:spanish_seafood_rice",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/spanish_seafood_rice.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/spanish_seafood_rice.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/spanish_seafood_rice.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/spanish_seafood_rice.png",
           "width": 16,
           "height": 16
         }
@@ -3887,14 +3887,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_acorn_barnacle",
+      "id": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_acorn_barnacle.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_acorn_barnacle.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_acorn_barnacle.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_acorn_barnacle.png",
           "width": 16,
           "height": 16
         }
@@ -3906,14 +3906,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_beadlet_anemone",
+      "id": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_beadlet_anemone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_beadlet_anemone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_beadlet_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_beadlet_anemone.png",
           "width": 16,
           "height": 16
         }
@@ -3925,14 +3925,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_coconut_crab",
+      "id": "flavor_immersed_daily_mari:specimen_coconut_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_coconut_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_coconut_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_coconut_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_coconut_crab.png",
           "width": 16,
           "height": 16
         }
@@ -3944,14 +3944,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_common_starfish",
+      "id": "flavor_immersed_daily_mari:specimen_common_starfish",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_common_starfish.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_common_starfish.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_common_starfish.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_common_starfish.png",
           "width": 16,
           "height": 16
         }
@@ -3963,14 +3963,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_fiddler_crab",
+      "id": "flavor_immersed_daily_mari:specimen_fiddler_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_fiddler_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_fiddler_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_fiddler_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_fiddler_crab.png",
           "width": 16,
           "height": 16
         }
@@ -3982,14 +3982,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_giant_green_anemone",
+      "id": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_giant_green_anemone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_giant_green_anemone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_giant_green_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_giant_green_anemone.png",
           "width": 16,
           "height": 16
         }
@@ -4001,14 +4001,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_glass_sea_squirt",
+      "id": "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_glass_sea_squirt.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_glass_sea_squirt.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_glass_sea_squirt.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_glass_sea_squirt.png",
           "width": 16,
           "height": 16
         }
@@ -4020,14 +4020,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_hermit_crab",
+      "id": "flavor_immersed_daily_mari:specimen_hermit_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_hermit_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_hermit_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_hermit_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_hermit_crab.png",
           "width": 16,
           "height": 16
         }
@@ -4039,14 +4039,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_long_spined_urchin",
+      "id": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_long_spined_urchin.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_long_spined_urchin.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_long_spined_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_long_spined_urchin.png",
           "width": 16,
           "height": 16
         }
@@ -4058,14 +4058,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_peacock_mantis_shrimp",
+      "id": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_peacock_mantis_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_peacock_mantis_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_peacock_mantis_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_peacock_mantis_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -4077,14 +4077,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_plumose_anemone",
+      "id": "flavor_immersed_daily_mari:specimen_plumose_anemone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_plumose_anemone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_plumose_anemone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_plumose_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_plumose_anemone.png",
           "width": 16,
           "height": 16
         }
@@ -4096,14 +4096,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_red_sea_squirt",
+      "id": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_red_sea_squirt.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_red_sea_squirt.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_red_sea_squirt.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_red_sea_squirt.png",
           "width": 16,
           "height": 16
         }
@@ -4115,14 +4115,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_slate_pencil_urchin",
+      "id": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_slate_pencil_urchin.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_slate_pencil_urchin.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_slate_pencil_urchin.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_slate_pencil_urchin.png",
           "width": 16,
           "height": 16
         }
@@ -4134,14 +4134,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_snakelocks_anemone",
+      "id": "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_snakelocks_anemone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_snakelocks_anemone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_snakelocks_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_snakelocks_anemone.png",
           "width": 16,
           "height": 16
         }
@@ -4153,14 +4153,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_stalked_sea_squirt",
+      "id": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_stalked_sea_squirt.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_stalked_sea_squirt.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_stalked_sea_squirt.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_stalked_sea_squirt.png",
           "width": 16,
           "height": 16
         }
@@ -4172,14 +4172,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:specimen_strawberry_anemone",
+      "id": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/specimen_strawberry_anemone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/specimen_strawberry_anemone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/specimen_strawberry_anemone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/specimen_strawberry_anemone.png",
           "width": 16,
           "height": 16
         }
@@ -4191,14 +4191,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:spicy_sea_cucumber",
+      "id": "flavor_immersed_daily_mari:spicy_sea_cucumber",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/spicy_sea_cucumber.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/spicy_sea_cucumber.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/spicy_sea_cucumber.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/spicy_sea_cucumber.png",
           "width": 16,
           "height": 16
         }
@@ -4210,14 +4210,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:steamed_abalone",
+      "id": "flavor_immersed_daily_mari:steamed_abalone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/steamed_abalone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/steamed_abalone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/steamed_abalone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_abalone.png",
           "width": 16,
           "height": 16
         }
@@ -4229,14 +4229,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:steamed_garlic_oyster",
+      "id": "flavor_immersed_daily_mari:steamed_garlic_oyster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/steamed_garlic_oyster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/steamed_garlic_oyster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/steamed_garlic_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_garlic_oyster.png",
           "width": 16,
           "height": 16
         }
@@ -4248,14 +4248,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:steamed_sea_pineapple",
+      "id": "flavor_immersed_daily_mari:steamed_sea_pineapple",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/steamed_sea_pineapple.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/steamed_sea_pineapple.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/steamed_sea_pineapple.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_sea_pineapple.png",
           "width": 16,
           "height": 16
         }
@@ -4267,14 +4267,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:sweet_shrimp_sushi",
+      "id": "flavor_immersed_daily_mari:sweet_shrimp_sushi",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sweet_shrimp_sushi.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sweet_shrimp_sushi.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sweet_shrimp_sushi.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sweet_shrimp_sushi.png",
           "width": 16,
           "height": 16
         }
@@ -4286,14 +4286,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:typhoon_shelter_crab",
+      "id": "flavor_immersed_daily_mari:typhoon_shelter_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/typhoon_shelter_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/typhoon_shelter_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/typhoon_shelter_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/typhoon_shelter_crab.png",
           "width": 16,
           "height": 16
         }
@@ -4305,14 +4305,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:unbaked_seafood_pizza",
+      "id": "flavor_immersed_daily_mari:unbaked_seafood_pizza",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/unbaked_seafood_pizza.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/unbaked_seafood_pizza.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/unbaked_seafood_pizza.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/unbaked_seafood_pizza.png",
           "width": 16,
           "height": 16
         }
@@ -4324,14 +4324,14 @@
       "renderer": "minecraft:item/generated"
     },
     {
-      "id": "fid_coastal_life:white_miso",
+      "id": "flavor_immersed_daily_mari:white_miso",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/white_miso.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/white_miso.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/white_miso.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/white_miso.png",
           "width": 16,
           "height": 16
         }
@@ -4944,14 +4944,14 @@
       ]
     },
     {
-      "id": "fid_coastal_life:steamed_garlic_oyster",
+      "id": "flavor_immersed_daily_mari:steamed_garlic_oyster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/steamed_garlic_oyster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/steamed_garlic_oyster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/steamed_garlic_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_garlic_oyster.png",
           "width": 16,
           "height": 16
         }
@@ -4961,7 +4961,7 @@
         "en_us": "Steamed Garlic Oysters"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:steamed_garlic_oyster",
+      "recipe": "flavor_immersed_daily_mari:steamed_garlic_oyster",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -4970,14 +4970,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:steamed_abalone",
+      "id": "flavor_immersed_daily_mari:steamed_abalone",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/steamed_abalone.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/steamed_abalone.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/steamed_abalone.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_abalone.png",
           "width": 16,
           "height": 16
         }
@@ -4987,7 +4987,7 @@
         "en_us": "Steamed Abalone"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:steamed_abalone",
+      "recipe": "flavor_immersed_daily_mari:steamed_abalone",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -4996,14 +4996,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:steamed_sea_pineapple",
+      "id": "flavor_immersed_daily_mari:steamed_sea_pineapple",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/steamed_sea_pineapple.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/steamed_sea_pineapple.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/steamed_sea_pineapple.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_sea_pineapple.png",
           "width": 16,
           "height": 16
         }
@@ -5013,7 +5013,7 @@
         "en_us": "Steamed Sea Pineapple"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:steamed_sea_pineapple",
+      "recipe": "flavor_immersed_daily_mari:steamed_sea_pineapple",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5022,14 +5022,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:ginger_scallion_crab",
+      "id": "flavor_immersed_daily_mari:ginger_scallion_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/ginger_scallion_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/ginger_scallion_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/ginger_scallion_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/ginger_scallion_crab.png",
           "width": 16,
           "height": 16
         }
@@ -5039,7 +5039,7 @@
         "en_us": "Ginger Scallion Crab"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:ginger_scallion_crab",
+      "recipe": "flavor_immersed_daily_mari:ginger_scallion_crab",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5102,14 +5102,14 @@
       ]
     },
     {
-      "id": "fid_coastal_life:flash_fried_razor_clam",
+      "id": "flavor_immersed_daily_mari:flash_fried_razor_clam",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/flash_fried_razor_clam.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/flash_fried_razor_clam.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/flash_fried_razor_clam.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/flash_fried_razor_clam.png",
           "width": 16,
           "height": 16
         }
@@ -5119,7 +5119,7 @@
         "en_us": "Flash-Fried Razor Clams"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:flash_fried_razor_clam",
+      "recipe": "flavor_immersed_daily_mari:flash_fried_razor_clam",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5159,14 +5159,14 @@
       ]
     },
     {
-      "id": "fid_coastal_life:typhoon_shelter_crab",
+      "id": "flavor_immersed_daily_mari:typhoon_shelter_crab",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/typhoon_shelter_crab.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/typhoon_shelter_crab.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/typhoon_shelter_crab.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/typhoon_shelter_crab.png",
           "width": 16,
           "height": 16
         }
@@ -5176,7 +5176,7 @@
         "en_us": "Typhoon Shelter Crab"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:typhoon_shelter_crab",
+      "recipe": "flavor_immersed_daily_mari:typhoon_shelter_crab",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5256,14 +5256,14 @@
       }
     },
     {
-      "id": "fid_coastal_life:black_pepper_shrimp",
+      "id": "flavor_immersed_daily_mari:black_pepper_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/black_pepper_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/black_pepper_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/black_pepper_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/black_pepper_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -5273,7 +5273,7 @@
         "en_us": "Black Pepper Shrimp"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:black_pepper_shrimp",
+      "recipe": "flavor_immersed_daily_mari:black_pepper_shrimp",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5282,14 +5282,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:spicy_sea_cucumber",
+      "id": "flavor_immersed_daily_mari:spicy_sea_cucumber",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/spicy_sea_cucumber.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/spicy_sea_cucumber.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/spicy_sea_cucumber.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/spicy_sea_cucumber.png",
           "width": 16,
           "height": 16
         }
@@ -5299,7 +5299,7 @@
         "en_us": "Spicy Sea Cucumber"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:spicy_sea_cucumber",
+      "recipe": "flavor_immersed_daily_mari:spicy_sea_cucumber",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5339,14 +5339,14 @@
       ]
     },
     {
-      "id": "fid_coastal_life:grilled_garlic_scallop",
+      "id": "flavor_immersed_daily_mari:grilled_garlic_scallop",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/grilled_garlic_scallop.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/grilled_garlic_scallop.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/grilled_garlic_scallop.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/grilled_garlic_scallop.png",
           "width": 16,
           "height": 16
         }
@@ -5356,7 +5356,7 @@
         "en_us": "Grilled Garlic Scallops"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:grilled_garlic_scallop",
+      "recipe": "flavor_immersed_daily_mari:grilled_garlic_scallop",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5365,14 +5365,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:cheese_baked_lobster",
+      "id": "flavor_immersed_daily_mari:cheese_baked_lobster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/cheese_baked_lobster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/cheese_baked_lobster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/cheese_baked_lobster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/cheese_baked_lobster.png",
           "width": 16,
           "height": 16
         }
@@ -5382,7 +5382,7 @@
         "en_us": "Cheese-Baked Lobster"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:cheese_baked_lobster",
+      "recipe": "flavor_immersed_daily_mari:cheese_baked_lobster",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5391,14 +5391,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:butter_grilled_prawn",
+      "id": "flavor_immersed_daily_mari:butter_grilled_prawn",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/butter_grilled_prawn.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/butter_grilled_prawn.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/butter_grilled_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/butter_grilled_prawn.png",
           "width": 16,
           "height": 16
         }
@@ -5408,7 +5408,7 @@
         "en_us": "Butter-Grilled Prawns"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:butter_grilled_prawn",
+      "recipe": "flavor_immersed_daily_mari:butter_grilled_prawn",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5417,14 +5417,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:salt_grilled_prawn",
+      "id": "flavor_immersed_daily_mari:salt_grilled_prawn",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/salt_grilled_prawn.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/salt_grilled_prawn.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/salt_grilled_prawn.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/salt_grilled_prawn.png",
           "width": 16,
           "height": 16
         }
@@ -5434,7 +5434,7 @@
         "en_us": "Salt-Grilled Prawns"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:salt_grilled_prawn",
+      "recipe": "flavor_immersed_daily_mari:salt_grilled_prawn",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5443,14 +5443,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:cheese_baked_oyster",
+      "id": "flavor_immersed_daily_mari:cheese_baked_oyster",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/cheese_baked_oyster.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/cheese_baked_oyster.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/cheese_baked_oyster.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/cheese_baked_oyster.png",
           "width": 16,
           "height": 16
         }
@@ -5460,7 +5460,7 @@
         "en_us": "Cheese-Baked Oysters"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:cheese_baked_oyster",
+      "recipe": "flavor_immersed_daily_mari:cheese_baked_oyster",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5469,14 +5469,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_congee",
+      "id": "flavor_immersed_daily_mari:seafood_congee",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_congee.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_congee.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_congee.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_congee.png",
           "width": 16,
           "height": 16
         }
@@ -5486,7 +5486,7 @@
         "en_us": "Seafood Congee"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_congee",
+      "recipe": "flavor_immersed_daily_mari:seafood_congee",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5495,14 +5495,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:clam_tofu_soup",
+      "id": "flavor_immersed_daily_mari:clam_tofu_soup",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/clam_tofu_soup.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/clam_tofu_soup.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/clam_tofu_soup.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/clam_tofu_soup.png",
           "width": 16,
           "height": 16
         }
@@ -5512,7 +5512,7 @@
         "en_us": "Clam and Tofu Soup"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:clam_tofu_soup",
+      "recipe": "flavor_immersed_daily_mari:clam_tofu_soup",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5521,14 +5521,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_mushroom_soup",
+      "id": "flavor_immersed_daily_mari:seafood_mushroom_soup",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_mushroom_soup.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_mushroom_soup.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_mushroom_soup.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_mushroom_soup.png",
           "width": 16,
           "height": 16
         }
@@ -5538,7 +5538,7 @@
         "en_us": "Seafood Mushroom Soup"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_mushroom_soup",
+      "recipe": "flavor_immersed_daily_mari:seafood_mushroom_soup",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5547,14 +5547,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:lobster_bisque",
+      "id": "flavor_immersed_daily_mari:lobster_bisque",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/lobster_bisque.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/lobster_bisque.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/lobster_bisque.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/lobster_bisque.png",
           "width": 16,
           "height": 16
         }
@@ -5564,7 +5564,7 @@
         "en_us": "Lobster Bisque"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:lobster_bisque",
+      "recipe": "flavor_immersed_daily_mari:lobster_bisque",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5573,14 +5573,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:abalone_chicken_stew",
+      "id": "flavor_immersed_daily_mari:abalone_chicken_stew",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/abalone_chicken_stew.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/abalone_chicken_stew.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/abalone_chicken_stew.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/abalone_chicken_stew.png",
           "width": 16,
           "height": 16
         }
@@ -5590,7 +5590,7 @@
         "en_us": "Abalone Chicken Stew"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:abalone_chicken_stew",
+      "recipe": "flavor_immersed_daily_mari:abalone_chicken_stew",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5630,14 +5630,14 @@
       ]
     },
     {
-      "id": "fid_coastal_life:buddha_jumps_over_wall",
+      "id": "flavor_immersed_daily_mari:buddha_jumps_over_wall",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/buddha_jumps_over_wall.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/buddha_jumps_over_wall.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/buddha_jumps_over_wall.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/buddha_jumps_over_wall.png",
           "width": 16,
           "height": 16
         }
@@ -5647,7 +5647,7 @@
         "en_us": "Buddha Jumps Over the Wall"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:buddha_jumps_over_wall",
+      "recipe": "flavor_immersed_daily_mari:buddha_jumps_over_wall",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5656,14 +5656,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_miso_soup",
+      "id": "flavor_immersed_daily_mari:seafood_miso_soup",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_miso_soup.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_miso_soup.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_miso_soup.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_miso_soup.png",
           "width": 16,
           "height": 16
         }
@@ -5673,7 +5673,7 @@
         "en_us": "Seafood Miso Soup"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_miso_soup",
+      "recipe": "flavor_immersed_daily_mari:seafood_miso_soup",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5682,14 +5682,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:sea_urchin_sushi",
+      "id": "flavor_immersed_daily_mari:sea_urchin_sushi",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sea_urchin_sushi.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sea_urchin_sushi.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sea_urchin_sushi.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_urchin_sushi.png",
           "width": 16,
           "height": 16
         }
@@ -5699,7 +5699,7 @@
         "en_us": "Sea Urchin Sushi"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:sea_urchin_sushi",
+      "recipe": "flavor_immersed_daily_mari:sea_urchin_sushi",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5708,14 +5708,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:sea_urchin_rice",
+      "id": "flavor_immersed_daily_mari:sea_urchin_rice",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sea_urchin_rice.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sea_urchin_rice.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sea_urchin_rice.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_urchin_rice.png",
           "width": 16,
           "height": 16
         }
@@ -5725,7 +5725,7 @@
         "en_us": "Sea Urchin Rice Bowl"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:sea_urchin_rice",
+      "recipe": "flavor_immersed_daily_mari:sea_urchin_rice",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5734,14 +5734,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:sweet_shrimp_sushi",
+      "id": "flavor_immersed_daily_mari:sweet_shrimp_sushi",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sweet_shrimp_sushi.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sweet_shrimp_sushi.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sweet_shrimp_sushi.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sweet_shrimp_sushi.png",
           "width": 16,
           "height": 16
         }
@@ -5751,7 +5751,7 @@
         "en_us": "Sweet Shrimp Nigiri"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:sweet_shrimp_sushi",
+      "recipe": "flavor_immersed_daily_mari:sweet_shrimp_sushi",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5760,14 +5760,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:abalone_sashimi",
+      "id": "flavor_immersed_daily_mari:abalone_sashimi",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/abalone_sashimi.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/abalone_sashimi.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/abalone_sashimi.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/abalone_sashimi.png",
           "width": 16,
           "height": 16
         }
@@ -5777,7 +5777,7 @@
         "en_us": "Abalone Sashimi"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:abalone_sashimi",
+      "recipe": "flavor_immersed_daily_mari:abalone_sashimi",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5786,14 +5786,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:sea_squirt_rice",
+      "id": "flavor_immersed_daily_mari:sea_squirt_rice",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/sea_squirt_rice.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/sea_squirt_rice.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/sea_squirt_rice.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_squirt_rice.png",
           "width": 16,
           "height": 16
         }
@@ -5803,7 +5803,7 @@
         "en_us": "Sea Squirt Mixed Rice"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:sea_squirt_rice",
+      "recipe": "flavor_immersed_daily_mari:sea_squirt_rice",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5812,14 +5812,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_tempura",
+      "id": "flavor_immersed_daily_mari:seafood_tempura",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_tempura.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_tempura.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_tempura.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_tempura.png",
           "width": 16,
           "height": 16
         }
@@ -5829,7 +5829,7 @@
         "en_us": "Seafood Tempura"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_tempura",
+      "recipe": "flavor_immersed_daily_mari:seafood_tempura",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5838,14 +5838,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_pancake",
+      "id": "flavor_immersed_daily_mari:seafood_pancake",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_pancake.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_pancake.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_pancake.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_pancake.png",
           "width": 16,
           "height": 16
         }
@@ -5855,7 +5855,7 @@
         "en_us": "Seafood Pancake"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_pancake",
+      "recipe": "flavor_immersed_daily_mari:seafood_pancake",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5864,14 +5864,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_udon",
+      "id": "flavor_immersed_daily_mari:seafood_udon",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_udon.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_udon.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_udon.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_udon.png",
           "width": 16,
           "height": 16
         }
@@ -5881,7 +5881,7 @@
         "en_us": "Seafood Udon"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_udon",
+      "recipe": "flavor_immersed_daily_mari:seafood_udon",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5890,14 +5890,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:spanish_seafood_rice",
+      "id": "flavor_immersed_daily_mari:spanish_seafood_rice",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/spanish_seafood_rice.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/spanish_seafood_rice.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/spanish_seafood_rice.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/spanish_seafood_rice.png",
           "width": 16,
           "height": 16
         }
@@ -5907,7 +5907,7 @@
         "en_us": "Spanish Seafood Rice"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:spanish_seafood_rice",
+      "recipe": "flavor_immersed_daily_mari:spanish_seafood_rice",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5916,14 +5916,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:lobster_roll",
+      "id": "flavor_immersed_daily_mari:lobster_roll",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/lobster_roll.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/lobster_roll.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/lobster_roll.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/lobster_roll.png",
           "width": 16,
           "height": 16
         }
@@ -5933,7 +5933,7 @@
         "en_us": "Lobster Roll"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:lobster_roll",
+      "recipe": "flavor_immersed_daily_mari:lobster_roll",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5942,14 +5942,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:creamy_seafood_pasta",
+      "id": "flavor_immersed_daily_mari:creamy_seafood_pasta",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/creamy_seafood_pasta.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/creamy_seafood_pasta.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/creamy_seafood_pasta.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/creamy_seafood_pasta.png",
           "width": 16,
           "height": 16
         }
@@ -5959,7 +5959,7 @@
         "en_us": "Creamy Seafood Pasta"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:creamy_seafood_pasta",
+      "recipe": "flavor_immersed_daily_mari:creamy_seafood_pasta",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5968,14 +5968,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:clam_chowder",
+      "id": "flavor_immersed_daily_mari:clam_chowder",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/clam_chowder.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/clam_chowder.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/clam_chowder.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/clam_chowder.png",
           "width": 16,
           "height": 16
         }
@@ -5985,7 +5985,7 @@
         "en_us": "Clam Chowder"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:clam_chowder",
+      "recipe": "flavor_immersed_daily_mari:clam_chowder",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -5994,14 +5994,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:crab_cakes",
+      "id": "flavor_immersed_daily_mari:crab_cakes",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/crab_cakes.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/crab_cakes.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/crab_cakes.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/crab_cakes.png",
           "width": 16,
           "height": 16
         }
@@ -6011,7 +6011,7 @@
         "en_us": "Crab Cakes"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:crab_cakes",
+      "recipe": "flavor_immersed_daily_mari:crab_cakes",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -6020,14 +6020,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:lemon_butter_shrimp",
+      "id": "flavor_immersed_daily_mari:lemon_butter_shrimp",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/lemon_butter_shrimp.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/lemon_butter_shrimp.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/lemon_butter_shrimp.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/lemon_butter_shrimp.png",
           "width": 16,
           "height": 16
         }
@@ -6037,7 +6037,7 @@
         "en_us": "Lemon Butter Shrimp"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:lemon_butter_shrimp",
+      "recipe": "flavor_immersed_daily_mari:lemon_butter_shrimp",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -6046,14 +6046,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:mussels_in_white_sauce",
+      "id": "flavor_immersed_daily_mari:mussels_in_white_sauce",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/mussels_in_white_sauce.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/mussels_in_white_sauce.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/mussels_in_white_sauce.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/mussels_in_white_sauce.png",
           "width": 16,
           "height": 16
         }
@@ -6063,7 +6063,7 @@
         "en_us": "Mussels in White Sauce"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:mussels_in_white_sauce",
+      "recipe": "flavor_immersed_daily_mari:mussels_in_white_sauce",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -6072,14 +6072,14 @@
       "placeable": false
     },
     {
-      "id": "fid_coastal_life:seafood_pizza",
+      "id": "flavor_immersed_daily_mari:seafood_pizza",
       "ownership": "coastal_life",
       "model": {
-        "project_file": "src/main/resources/assets/fid_coastal_life/models/item/seafood_pizza.json"
+        "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/models/item/seafood_pizza.json"
       },
       "textures": [
         {
-          "project_file": "src/main/resources/assets/fid_coastal_life/textures/item/seafood_pizza.png",
+          "project_file": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/seafood_pizza.png",
           "width": 16,
           "height": 16
         }
@@ -6089,7 +6089,7 @@
         "en_us": "Seafood Pizza"
       },
       "renderer": "minecraft:item/generated",
-      "recipe": "fid_coastal_life:seafood_pizza",
+      "recipe": "flavor_immersed_daily_mari:seafood_pizza",
       "render_dependencies": [
         "Minecraft 1.21.1",
         "NeoForge 21.1.259",
@@ -6101,19 +6101,19 @@
   "approved_item_art": {
     "phase": "L5",
     "baseline": "L4.1 human approved",
-    "manifest": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Coastal-Life-Art\\approved\\item\\L4_1\\manifest.json",
+    "manifest": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Mari-Art\\approved\\item\\L4_1\\manifest.json",
     "textures": {
-      "fid_coastal_life:specimen_beadlet_anemone": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\specimen_beadlet_anemone.png",
-      "fid_coastal_life:raw_sea_pineapple": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\raw_sea_pineapple.png",
-      "fid_coastal_life:raw_purple_sea_urchin": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\raw_purple_sea_urchin.png",
-      "fid_coastal_life:raw_giant_tiger_prawn": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\raw_giant_tiger_prawn.png",
-      "fid_coastal_life:raw_blue_swimming_crab": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\raw_blue_swimming_crab.png",
-      "flavor_immersed_daily_argo:raw_lobster": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\raw_lobster.png",
-      "fid_coastal_life:specimen_peacock_mantis_shrimp": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\specimen_peacock_mantis_shrimp.png",
-      "fid_coastal_life:raw_variegated_abalone": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\raw_variegated_abalone.png",
-      "fid_coastal_life:raw_yesso_scallop": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\fid_coastal_life\\textures\\item\\raw_yesso_scallop.png",
-      "flavor_immersed_daily_argo:raw_razor_clam": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\raw_razor_clam.png",
-      "flavor_immersed_daily_argo:raw_clam": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Coastal-Life-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\raw_clam.png"
+      "flavor_immersed_daily_mari:specimen_beadlet_anemone": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_beadlet_anemone.png",
+      "flavor_immersed_daily_mari:raw_sea_pineapple": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_sea_pineapple.png",
+      "flavor_immersed_daily_mari:raw_purple_sea_urchin": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_purple_sea_urchin.png",
+      "flavor_immersed_daily_mari:raw_giant_tiger_prawn": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_giant_tiger_prawn.png",
+      "flavor_immersed_daily_mari:raw_blue_swimming_crab": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_blue_swimming_crab.png",
+      "flavor_immersed_daily_argo:raw_lobster": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\raw_lobster.png",
+      "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_peacock_mantis_shrimp.png",
+      "flavor_immersed_daily_mari:raw_variegated_abalone": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_variegated_abalone.png",
+      "flavor_immersed_daily_mari:raw_yesso_scallop": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_yesso_scallop.png",
+      "flavor_immersed_daily_argo:raw_razor_clam": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\raw_razor_clam.png",
+      "flavor_immersed_daily_argo:raw_clam": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\raw_clam.png"
     },
     "upstream_2d_overrides": [
       "flavor_immersed_daily_argo:raw_lobster",
@@ -6122,82 +6122,82 @@
     ]
   },
   "item_art_L6_L7": {
-    "manifest": "D:\\03_LLM\\FID_LoRA\\Phase_L6_L7\\final_texture_manifest.json",
+    "manifest": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Mari-Art\\final_texture_manifest.json",
     "user_approved": 11,
     "self_reviewed_pending_final": [
-      "fid_coastal_life:abalone_chicken_stew",
-      "fid_coastal_life:abalone_sashimi",
-      "fid_coastal_life:black_pepper_blend",
-      "fid_coastal_life:black_pepper_shrimp",
-      "fid_coastal_life:buddha_jumps_over_wall",
-      "fid_coastal_life:butter_grilled_prawn",
-      "fid_coastal_life:cheese_baked_lobster",
-      "fid_coastal_life:cheese_baked_oyster",
-      "fid_coastal_life:clam_chowder",
-      "fid_coastal_life:clam_tofu_soup",
-      "fid_coastal_life:coastal_cheese",
-      "fid_coastal_life:coastal_net",
-      "fid_coastal_life:crab_cakes",
-      "fid_coastal_life:creamy_seafood_pasta",
-      "fid_coastal_life:flash_fried_razor_clam",
-      "fid_coastal_life:ginger_scallion_crab",
-      "fid_coastal_life:grilled_garlic_scallop",
-      "fid_coastal_life:lemon_butter_shrimp",
-      "fid_coastal_life:lobster_bisque",
-      "fid_coastal_life:lobster_roll",
-      "fid_coastal_life:mussels_in_white_sauce",
-      "fid_coastal_life:raw_arctic_surf_clam",
-      "fid_coastal_life:raw_asiatic_hard_clam",
-      "fid_coastal_life:raw_bay_scallop",
-      "fid_coastal_life:raw_blood_cockle",
-      "fid_coastal_life:raw_blue_mussel",
-      "fid_coastal_life:raw_chinese_razor_clam",
-      "fid_coastal_life:raw_geoduck",
-      "fid_coastal_life:raw_japanese_spiny_lobster",
-      "fid_coastal_life:raw_kuruma_prawn",
-      "fid_coastal_life:raw_northern_shrimp",
-      "fid_coastal_life:raw_ornate_spiny_lobster",
-      "fid_coastal_life:raw_pacific_oyster",
-      "fid_coastal_life:raw_red_sea_urchin",
-      "fid_coastal_life:raw_sea_whelk",
-      "fid_coastal_life:raw_slipper_lobster",
-      "fid_coastal_life:raw_snow_crab",
-      "fid_coastal_life:raw_white_hard_clam",
-      "fid_coastal_life:raw_whiteleg_shrimp",
-      "fid_coastal_life:salt_grilled_prawn",
-      "fid_coastal_life:sea_squirt_rice",
-      "fid_coastal_life:sea_urchin_rice",
-      "fid_coastal_life:sea_urchin_sushi",
-      "fid_coastal_life:seafood_congee",
-      "fid_coastal_life:seafood_miso_soup",
-      "fid_coastal_life:seafood_mushroom_soup",
-      "fid_coastal_life:seafood_pancake",
-      "fid_coastal_life:seafood_pizza",
-      "fid_coastal_life:seafood_tempura",
-      "fid_coastal_life:seafood_udon",
-      "fid_coastal_life:spanish_seafood_rice",
-      "fid_coastal_life:specimen_acorn_barnacle",
-      "fid_coastal_life:specimen_coconut_crab",
-      "fid_coastal_life:specimen_common_starfish",
-      "fid_coastal_life:specimen_fiddler_crab",
-      "fid_coastal_life:specimen_giant_green_anemone",
-      "fid_coastal_life:specimen_glass_sea_squirt",
-      "fid_coastal_life:specimen_hermit_crab",
-      "fid_coastal_life:specimen_long_spined_urchin",
-      "fid_coastal_life:specimen_plumose_anemone",
-      "fid_coastal_life:specimen_red_sea_squirt",
-      "fid_coastal_life:specimen_slate_pencil_urchin",
-      "fid_coastal_life:specimen_snakelocks_anemone",
-      "fid_coastal_life:specimen_stalked_sea_squirt",
-      "fid_coastal_life:specimen_strawberry_anemone",
-      "fid_coastal_life:spicy_sea_cucumber",
-      "fid_coastal_life:steamed_abalone",
-      "fid_coastal_life:steamed_garlic_oyster",
-      "fid_coastal_life:steamed_sea_pineapple",
-      "fid_coastal_life:sweet_shrimp_sushi",
-      "fid_coastal_life:typhoon_shelter_crab",
-      "fid_coastal_life:unbaked_seafood_pizza",
-      "fid_coastal_life:white_miso"
+      "flavor_immersed_daily_mari:abalone_chicken_stew",
+      "flavor_immersed_daily_mari:abalone_sashimi",
+      "flavor_immersed_daily_mari:black_pepper_blend",
+      "flavor_immersed_daily_mari:black_pepper_shrimp",
+      "flavor_immersed_daily_mari:buddha_jumps_over_wall",
+      "flavor_immersed_daily_mari:butter_grilled_prawn",
+      "flavor_immersed_daily_mari:cheese_baked_lobster",
+      "flavor_immersed_daily_mari:cheese_baked_oyster",
+      "flavor_immersed_daily_mari:clam_chowder",
+      "flavor_immersed_daily_mari:clam_tofu_soup",
+      "flavor_immersed_daily_mari:coastal_cheese",
+      "flavor_immersed_daily_mari:coastal_net",
+      "flavor_immersed_daily_mari:crab_cakes",
+      "flavor_immersed_daily_mari:creamy_seafood_pasta",
+      "flavor_immersed_daily_mari:flash_fried_razor_clam",
+      "flavor_immersed_daily_mari:ginger_scallion_crab",
+      "flavor_immersed_daily_mari:grilled_garlic_scallop",
+      "flavor_immersed_daily_mari:lemon_butter_shrimp",
+      "flavor_immersed_daily_mari:lobster_bisque",
+      "flavor_immersed_daily_mari:lobster_roll",
+      "flavor_immersed_daily_mari:mussels_in_white_sauce",
+      "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+      "flavor_immersed_daily_mari:raw_bay_scallop",
+      "flavor_immersed_daily_mari:raw_blood_cockle",
+      "flavor_immersed_daily_mari:raw_blue_mussel",
+      "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+      "flavor_immersed_daily_mari:raw_geoduck",
+      "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+      "flavor_immersed_daily_mari:raw_kuruma_prawn",
+      "flavor_immersed_daily_mari:raw_northern_shrimp",
+      "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+      "flavor_immersed_daily_mari:raw_pacific_oyster",
+      "flavor_immersed_daily_mari:raw_red_sea_urchin",
+      "flavor_immersed_daily_mari:raw_sea_whelk",
+      "flavor_immersed_daily_mari:raw_slipper_lobster",
+      "flavor_immersed_daily_mari:raw_snow_crab",
+      "flavor_immersed_daily_mari:raw_white_hard_clam",
+      "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
+      "flavor_immersed_daily_mari:salt_grilled_prawn",
+      "flavor_immersed_daily_mari:sea_squirt_rice",
+      "flavor_immersed_daily_mari:sea_urchin_rice",
+      "flavor_immersed_daily_mari:sea_urchin_sushi",
+      "flavor_immersed_daily_mari:seafood_congee",
+      "flavor_immersed_daily_mari:seafood_miso_soup",
+      "flavor_immersed_daily_mari:seafood_mushroom_soup",
+      "flavor_immersed_daily_mari:seafood_pancake",
+      "flavor_immersed_daily_mari:seafood_pizza",
+      "flavor_immersed_daily_mari:seafood_tempura",
+      "flavor_immersed_daily_mari:seafood_udon",
+      "flavor_immersed_daily_mari:spanish_seafood_rice",
+      "flavor_immersed_daily_mari:specimen_acorn_barnacle",
+      "flavor_immersed_daily_mari:specimen_coconut_crab",
+      "flavor_immersed_daily_mari:specimen_common_starfish",
+      "flavor_immersed_daily_mari:specimen_fiddler_crab",
+      "flavor_immersed_daily_mari:specimen_giant_green_anemone",
+      "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
+      "flavor_immersed_daily_mari:specimen_hermit_crab",
+      "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+      "flavor_immersed_daily_mari:specimen_plumose_anemone",
+      "flavor_immersed_daily_mari:specimen_red_sea_squirt",
+      "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
+      "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
+      "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+      "flavor_immersed_daily_mari:specimen_strawberry_anemone",
+      "flavor_immersed_daily_mari:spicy_sea_cucumber",
+      "flavor_immersed_daily_mari:steamed_abalone",
+      "flavor_immersed_daily_mari:steamed_garlic_oyster",
+      "flavor_immersed_daily_mari:steamed_sea_pineapple",
+      "flavor_immersed_daily_mari:sweet_shrimp_sushi",
+      "flavor_immersed_daily_mari:typhoon_shelter_crab",
+      "flavor_immersed_daily_mari:unbaked_seafood_pizza",
+      "flavor_immersed_daily_mari:white_miso"
     ],
     "upstream_keep": 12,
     "models_and_UV_unchanged": true
@@ -6247,7 +6247,7 @@
   },
   "final_art_fix": {
     "modified_items": [
-      "fid_coastal_life:ginger_scallion_crab"
+      "flavor_immersed_daily_mari:ginger_scallion_crab"
     ],
     "audit": "D:\\03_LLM\\FID_LoRA\\final_art_fix\\final_duplicate_audit.json",
     "source_reference_labels_corrected": [
