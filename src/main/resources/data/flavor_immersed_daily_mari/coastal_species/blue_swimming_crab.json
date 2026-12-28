@@ -2,7 +2,8 @@
   "entity": "flavor_immersed_daily_mari:blue_swimming_crab",
   "ingredient": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
   "static": false,
-  "harvest": "net",
+  "reef_role": "crab",
+  "harvest": "tongs",
   "spawn": {
     "order": 1032,
     "weight": 40,

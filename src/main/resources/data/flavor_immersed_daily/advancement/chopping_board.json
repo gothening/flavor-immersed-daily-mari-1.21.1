@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:first_hearth",
+  "display": {
+    "icon": {
+      "id": "fidworkblock:choppingboard"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.chopping_board.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.chopping_board.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:choppingboard"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

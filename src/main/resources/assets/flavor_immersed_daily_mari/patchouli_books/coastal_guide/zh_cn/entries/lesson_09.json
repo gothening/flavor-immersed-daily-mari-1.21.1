@@ -1,0 +1,25 @@
+{
+  "name": "5.1 生机盎然的海藻沙",
+  "category": "flavor_immersed_daily_mari:chapter_5",
+  "sortnum": 8,
+  "icon": "flavor_immersed_daily_mari:seaweed_sand",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_bf157f2399e7",
+      "slot0": "flavor_immersed_daily_mari:seaweed_sand",
+      "copy0": "海藻沙$(br)浅滩常见的沙子，表$(br)面覆盖绿色藻类。",
+      "slot1": "flavor_immersed_daily_mari:seaweed_sand_with_air_hole",
+      "copy1": "含气孔的海藻沙$(br)气孔提示沙下可能有$(br)贝类，可用铲子挖$(br)开。",
+      "slot2": "flavor_immersed_daily_mari:seaweed_dirt",
+      "copy2": "海藻土$(br)在湿润海岸和浅水底$(br)生长，精准采集可带$(br)回。",
+      "copy3": "一格深的沿海浅水里海产$(br)丰富。海藻沙和海藻土上$(br)会逐渐补充适生海产。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_ef86098c3365",
+      "copy0": "海藻沙只在上方有静止水$(br)源、旁边同高还有水源时$(br)向水源下的普通沙子蔓$(br)延。骨粉也需满足这些条$(br)件。",
+      "copy1": "当海藻沙的生长表面被其$(br)他方块遮盖时，它会逐渐$(br)退化为普通沙子。",
+      "copy2": "在适合的水域中，海藻沙$(br)上还可以生长海草。",
+      "copy3": "海藻沙保留了普通沙子的$(br)大部分用途，也可以用于$(br)许多原本需要沙子的合成$(br)配方。"
+    }
+  ]
+}

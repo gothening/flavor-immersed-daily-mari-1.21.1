@@ -1,0 +1,23 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_urchins"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 150
+}

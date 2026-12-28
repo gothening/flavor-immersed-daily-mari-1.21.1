@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ],
+  "parent": "flavor_immersed_daily_argo:ranger_clipboard",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:fire_extinguisher"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.forestry_kit.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.forestry_kit.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "item_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:fire_extinguisher"
+          }
+        ]
+      }
+    },
+    "item_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:tree_paint"
+          }
+        ]
+      }
+    },
+    "item_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:herbicide"
+          }
+        ]
+      }
+    },
+    "item_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:weather_instrument"
+          }
+        ]
+      }
+    }
+  }
+}

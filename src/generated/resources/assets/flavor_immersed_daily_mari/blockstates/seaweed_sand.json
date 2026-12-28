@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "flavor_immersed_daily_mari:block/seaweed_sand"
+      }
+    },
+    {
+      "when": {
+        "film": "true"
+      },
+      "apply": {
+        "model": "flavor_immersed_daily_mari:block/sand_film"
+      }
+    }
+  ]
+}

@@ -5,6 +5,12 @@
     {
       "id": "#c:sands",
       "required": false
-    }
+    },
+    {
+      "id": "spawn:algal_sand",
+      "required": false
+    },
+    "flavor_immersed_daily_mari:seaweed_sand",
+    "flavor_immersed_daily_mari:seaweed_sand_with_air_hole"
   ]
 }

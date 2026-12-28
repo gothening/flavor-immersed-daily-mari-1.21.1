@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_squirts"
+    },
+    {
+      "item": "flavor_immersed_daily:soy"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:braised_sea_squirt",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 150
+}

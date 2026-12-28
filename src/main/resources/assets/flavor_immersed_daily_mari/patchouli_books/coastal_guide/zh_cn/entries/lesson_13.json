@@ -1,0 +1,42 @@
+{
+  "name": "6.2 海边的素味",
+  "category": "flavor_immersed_daily_mari:chapter_6",
+  "sortnum": 12,
+  "icon": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_f627e619f287",
+      "copy0": "海岸带来的食材并不只有$(br)海鲜。",
+      "copy1": "紫菜可以加工成料理食$(br)材，与鸡蛋一同制作鲜美$(br)的紫菜蛋花汤。",
+      "copy2": "原版蕨、大型蕨和部分滨$(br)海蕨类也能入菜。",
+      "slot3": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
+      "copy3": "紫菜蛋花汤$(br)紫菜与蛋花同煮。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_6ecc199288d6",
+      "slot0": "flavor_immersed_daily_mari:cold_fern_salad",
+      "copy0": "凉拌蕨菜$(br)调味后凉拌。",
+      "slot1": "flavor_immersed_daily_mari:garlic_fern",
+      "copy1": "蒜蓉蕨菜$(br)蒜末与蕨菜同炒。",
+      "slot2": "flavor_immersed_daily_mari:stir_fried_fern_with_pork",
+      "copy2": "蕨菜炒肉丝$(br)蕨菜搭配肉丝。",
+      "slot3": "flavor_immersed_daily_mari:seaweed_salad",
+      "copy3": "凉拌海藻$(br)石莼、礁膜、海萝或$(br)鹅肠菜加醋和盐。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_25521aa50745",
+      "slot0": "flavor_immersed_daily_mari:seaweed_soup",
+      "copy0": "海藻汤$(br)用鼠尾藻等加净水与$(br)盐煮汤。",
+      "slot1": "flavor_immersed_daily:omelette",
+      "copy1": "煎蛋$(br)浒苔搭配鸡蛋和盐。",
+      "slot2": "flavor_immersed_daily:jelly",
+      "copy2": "果冻$(br)石花菜或角叉菜加糖$(br)和净水。",
+      "copy3": "愿每一次沿海漫步，都能$(br)带回新的发现。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "flavor_immersed_daily_mari:coastal_guide",
+      "text": "指南遗失后，可用书和紫菜食材重新合成。"
+    }
+  ]
+}

@@ -3,7 +3,8 @@
   "ingredient": "flavor_immersed_daily_argo:raw_lobster",
   "reuse_upstream": true,
   "static": false,
-  "harvest": "net",
+  "reef_role": "lobster",
+  "harvest": "tongs",
   "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
   "spawn": {
     "order": 100,

@@ -1,0 +1,76 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:oil_salt_sauce_vinegar",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily:fivespicepowder"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.five_spice_rack.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.five_spice_rack.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "item_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily:aniseedpowder"
+          }
+        ]
+      }
+    },
+    "item_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily:cinnamonpowder"
+          }
+        ]
+      }
+    },
+    "item_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily:cuminpowder"
+          }
+        ]
+      }
+    },
+    "item_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily:chinesepicklyashpowder"
+          }
+        ]
+      }
+    },
+    "item_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily:fivespicepowder"
+          }
+        ]
+      }
+    }
+  }
+}

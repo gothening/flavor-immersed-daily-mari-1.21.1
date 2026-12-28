@@ -1,0 +1,11 @@
+{
+  "biomes": {
+    "add": [
+      "minecraft:warm_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:mangrove_swamp",
+      "flavor_immersed_daily_mari:shoal"
+    ]
+  }
+}

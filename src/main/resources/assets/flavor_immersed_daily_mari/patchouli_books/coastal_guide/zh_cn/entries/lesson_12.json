@@ -1,0 +1,18 @@
+{
+  "name": "6.1 从海岸到餐桌",
+  "category": "flavor_immersed_daily_mari:chapter_6",
+  "sortnum": 11,
+  "icon": "flavor_immersed_daily_mari:seafood_congee",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_2c54821941ba",
+      "copy0": "赶海获得的虾蟹、贝类、$(br)龙虾及其他海产，可以用$(br)于制作各种海鲜料理。",
+      "copy1": "使用烟火凡人心及东篱南$(br)山居已有的烹饪器具，便$(br)可以体验蒸制、煮汤、炒$(br)制、烧烤等料理方式。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_6c0d982696f3",
+      "copy0": "不同海产拥有不同的料理$(br)用途。通过配方查看，可$(br)以了解需要准备的食材、$(br)调味品及烹饪器具。",
+      "copy1": "并非所有采集物都可以直$(br)接食用。部分生物或料理$(br)具有特殊的游戏内负面效$(br)果，食用前请留意物品提$(br)示。"
+    }
+  ]
+}

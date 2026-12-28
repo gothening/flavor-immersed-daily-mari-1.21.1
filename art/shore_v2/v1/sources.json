@@ -1,0 +1,1446 @@
+[
+  {
+    "id": "sea_spleenwort",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_spleenwort.png",
+    "sha256": "af682864f3ebbad2e8d68244036e2bb15c7bd4ee48a9373308b76b99952a5f9e",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/fern; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "60 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#597431",
+          "#668539",
+          "#70933E",
+          "#799E43",
+          "#7EA546",
+          "#89B34C"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.34765625,
+        "components": 73
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "golden_leather_fern",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\golden_leather_fern.png",
+    "sha256": "793d1a35a569a53ea80f25b4de97a47a4e776982a9ac1b0bc2a88b8d85b29455",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/large_fern_top; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "16 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#495625",
+          "#798F3E",
+          "#8AA447",
+          "#9CB950",
+          "#ADCD59",
+          "#D3FA6C"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.54296875,
+        "components": 38
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "mangrove_fern",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\mangrove_fern.png",
+    "sha256": "4273e24b115a8aa4006590477caf1a678cbb4a2977222d30e296c7a4b838a35f",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 12,
+    "notes": "minecraft:block/large_fern_bottom; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "51 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 12,
+        "counted_colors": 12,
+        "palette": [
+          "#224029",
+          "#386A44",
+          "#40794D",
+          "#488857",
+          "#509861",
+          "#522713",
+          "#62B976",
+          "#884120",
+          "#9B4B25",
+          "#AF5429",
+          "#C35E2E",
+          "#ED7238"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.43359375,
+        "components": 65
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "maritime_moss_block",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\maritime_moss_block.png",
+    "sha256": "c3a8ecf6277e844b03b7a18a9db5976a1caeda7622844c8393c1f1e6a68652b2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/moss_block; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "unusual_coverage",
+          "message": "visible coverage is 1.000"
+        },
+        {
+          "code": "small_clusters",
+          "message": "143 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#3F4823",
+          "#444D25",
+          "#495228",
+          "#4D572A",
+          "#545F2E",
+          "#5C6833"
+        ],
+        "alpha_values": [
+          255
+        ],
+        "coverage": 1.0,
+        "components": 179
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "dune_moss_block",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\dune_moss_block.png",
+    "sha256": "509b49f6f37bd0103a105859599eb362d10e6817323a08d5fccf4ae46a39c6c7",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/moss_block; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "unusual_coverage",
+          "message": "visible coverage is 1.000"
+        },
+        {
+          "code": "small_clusters",
+          "message": "143 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#61702D",
+          "#677830",
+          "#6F8134",
+          "#758937",
+          "#7F943C",
+          "#8CA342"
+        ],
+        "alpha_values": [
+          255
+        ],
+        "coverage": 1.0,
+        "components": 179
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "salt_marsh_moss_block",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\salt_marsh_moss_block.png",
+    "sha256": "2129606b9d73e9cb7f1f6623c4aa8354f280dc77117b776d4df3e8a3ddb06993",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/moss_block; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "unusual_coverage",
+          "message": "visible coverage is 1.000"
+        },
+        {
+          "code": "small_clusters",
+          "message": "143 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#36583F",
+          "#3A5E44",
+          "#3F6549",
+          "#426B4D",
+          "#487454",
+          "#4F805C"
+        ],
+        "alpha_values": [
+          255
+        ],
+        "coverage": 1.0,
+        "components": 179
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "sea_lettuce",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_lettuce.png",
+    "sha256": "0ece28062ea782a98b41ce48591f4cd8ee27dad23cd5e8031c933e9668c1c303",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "30 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#40631F",
+          "#57862B",
+          "#6DA836",
+          "#96E74A"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.65234375,
+        "components": 50
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_sea_lettuce",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_lettuce.png",
+    "source_sha256": "0ece28062ea782a98b41ce48591f4cd8ee27dad23cd5e8031c933e9668c1c303",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_sea_lettuce.png",
+    "sha256": "e30dcfdbcdecafa5e3f675f26086814d964b931d63557f3dbf7758d85515927b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "21 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#334E19",
+          "#5F932F",
+          "#98EB4B"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4609375,
+        "components": 36
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "green_tide_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\green_tide_algae.png",
+    "sha256": "957eeecedfe3d22566bd0c7a5f5ce96f8121a9b61cf3b276be1a5dbd5ffc3f2b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "58 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#627229",
+          "#889D38",
+          "#B2CE4A",
+          "#D7FA5A"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.50390625,
+        "components": 78
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_green_tide_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\green_tide_algae.png",
+    "source_sha256": "957eeecedfe3d22566bd0c7a5f5ce96f8121a9b61cf3b276be1a5dbd5ffc3f2b",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_green_tide_algae.png",
+    "sha256": "e73dc742cc489d1dac14f4f52b9380f0c7f29beea17dce080202882495328921",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "16 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#4F5C21",
+          "#95AD3E",
+          "#EDFF63"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.375,
+        "components": 27
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "green_laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\green_laver.png",
+    "sha256": "ece64c9e790708f00de9f7ae3b691c3560761cff0cad326081246292f4038636",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "27 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#17573D",
+          "#1F7653",
+          "#279468",
+          "#35CC8F"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.6640625,
+        "components": 47
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_green_laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\green_laver.png",
+    "source_sha256": "ece64c9e790708f00de9f7ae3b691c3560761cff0cad326081246292f4038636",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_green_laver.png",
+    "sha256": "eed711ff638c0ab89bdf51890377c6cf2c1fd4f91135e23f2bba577d8e4f7674",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "15 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#124530",
+          "#22825B",
+          "#36CF91"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.484375,
+        "components": 33
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\laver.png",
+    "sha256": "85cdfdf41015f96ee52e60549a7bb3f03f138988e340823cb5831525e7bf17cb",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "30 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#521F35",
+          "#6F2A48",
+          "#8B355B",
+          "#BF497D"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.60546875,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\laver.png",
+    "source_sha256": "85cdfdf41015f96ee52e60549a7bb3f03f138988e340823cb5831525e7bf17cb",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_laver.png",
+    "sha256": "672526a158cd0167bf98296ad3213942d678f1a45dda0c815d51d59c3f9e14c4",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "13 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#41182A",
+          "#7A2E50",
+          "#C24A7F"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.390625,
+        "components": 30
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "funori",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\funori.png",
+    "sha256": "30f0c8256d09d35d6a7879218f6cce76844b3ece55ab701b9c3675d56bd22ce5",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "41 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#5B2020",
+          "#7E2C2C",
+          "#A53A3A",
+          "#C84747"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.59765625,
+        "components": 56
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_funori",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\funori.png",
+    "source_sha256": "30f0c8256d09d35d6a7879218f6cce76844b3ece55ab701b9c3675d56bd22ce5",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_funori.png",
+    "sha256": "6701be9995a0045fd0f4de5d66dae6061b5750139dfd965d34e71784f2b3b4cf",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "20 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#4A1A1A",
+          "#8B3131",
+          "#DD4E4E"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.47265625,
+        "components": 35
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "agar_seaweed",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\agar_seaweed.png",
+    "sha256": "4ef4c7e8f6325b4dc2b4da456ff0b81001e210f50aca2c5e4b9701bcedf6a55a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#66301F",
+          "#8D432C",
+          "#B95839",
+          "#E06A45"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.60546875,
+        "components": 46
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_agar_seaweed",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\agar_seaweed.png",
+    "source_sha256": "4ef4c7e8f6325b4dc2b4da456ff0b81001e210f50aca2c5e4b9701bcedf6a55a",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_agar_seaweed.png",
+    "sha256": "55b7ca7b11c81fcf1d34e832bcc0c0c1b516362fadd99411a843a0583aea7042",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "15 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#532719",
+          "#9B4930",
+          "#F7754D"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.37890625,
+        "components": 25
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "thunberg_sargassum",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\thunberg_sargassum.png",
+    "sha256": "f6af5a0c07e86f83a33041f342b49400f7872ccafdec1db3acd5d7c330651449",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 5,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "54 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 5,
+        "counted_colors": 5,
+        "palette": [
+          "#4A401A",
+          "#675924",
+          "#7B6B2B",
+          "#87752F",
+          "#A38E39"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.62890625,
+        "components": 71
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_thunberg_sargassum",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\thunberg_sargassum.png",
+    "source_sha256": "f6af5a0c07e86f83a33041f342b49400f7872ccafdec1db3acd5d7c330651449",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_thunberg_sargassum.png",
+    "sha256": "42ecbdef6c059d29dcfd4a9b1d0b6b8d41a0cbb1bb853e0622acf36091a231c1",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "21 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#3C3415",
+          "#716227",
+          "#B49C3E"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4609375,
+        "components": 36
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "brown_bubble_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\brown_bubble_algae.png",
+    "sha256": "55bf217c3b549b2a3214b2e91d806fc6fd580c44fdd0f03b5de6a9161398d5cf",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "41 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#7C5A20",
+          "#9C7028",
+          "#DC9F38",
+          "#FFDA4D"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.609375,
+        "components": 66
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "coralline_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\coralline_algae.png",
+    "sha256": "2d7dab857b3dc622861136489666534dd05dd2c376f2783a6dcdba3fc57b6b04",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 5,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "51 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 5,
+        "counted_colors": 5,
+        "palette": [
+          "#7E4A47",
+          "#AE6762",
+          "#D17B76",
+          "#E48781",
+          "#FFA39C"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.6328125,
+        "components": 71
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "chondrus",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\chondrus.png",
+    "sha256": "870edfcd3d8ab5c44f9e9cbe92af32e332906c58b5da270eb184eca4fbcf3479",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "33 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#4C252A",
+          "#683239",
+          "#823F48",
+          "#B35663"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.609375,
+        "components": 52
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_chondrus",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\chondrus.png",
+    "source_sha256": "870edfcd3d8ab5c44f9e9cbe92af32e332906c58b5da270eb184eca4fbcf3479",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_chondrus.png",
+    "sha256": "2dfb8cc846cb70870ab80209643cd38e79e4462c74fc684cac9da2d7e1fb1b0e",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "13 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#3D1D21",
+          "#72373F",
+          "#B65864"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.390625,
+        "components": 30
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "feather_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\feather_algae.png",
+    "sha256": "9a9ef3f9a67e2efd47ede0d2f12ad1de202b4c05e965b0b27f8ffcdfad95daf6",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 5,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "86 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 5,
+        "counted_colors": 5,
+        "palette": [
+          "#1B4329",
+          "#255C39",
+          "#2D6F45",
+          "#31794B",
+          "#3B935B"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.57421875,
+        "components": 104
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "petalonia",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\petalonia.png",
+    "sha256": "221e5cbdf2aa6d25a0c1f78cb16b60ceb97cdcaa624dbf7781f0e2b2ee07fa15",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "minecraft:block/glow_lichen; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "34 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#5B4219",
+          "#7C5A22",
+          "#9B712B",
+          "#D59B3B"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.43359375,
+        "components": 55
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "raw_petalonia",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\petalonia.png",
+    "source_sha256": "221e5cbdf2aa6d25a0c1f78cb16b60ceb97cdcaa624dbf7781f0e2b2ee07fa15",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_petalonia.png",
+    "sha256": "65be6fff5bf210654c65fc2bcd03f50fda4d3e4d772c4126ea895f2b145380f0",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "Folded seaweed strips; matching frond palette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "15 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#483514",
+          "#886325",
+          "#D99E3C"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.37890625,
+        "components": 25
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "seaweed_egg_drop_soup",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_anemone_soup.png",
+    "source_sha256": "b3ec6f185c9ce058367fbf0e33c4e2a7022ed0f375c295e313030a21b2716215",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\seaweed_egg_drop_soup.png",
+    "sha256": "e750b23c656b3e8b57758873f917d8dfa1d11c0a249d5889ea658e4cbdc1fea5",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 17,
+    "notes": "Preserved Mari vessel, native garnish clusters",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "25 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 17,
+        "counted_colors": 17,
+        "palette": [
+          "#330F00",
+          "#483E31",
+          "#492D42",
+          "#513709",
+          "#571B2B",
+          "#6C4B0F",
+          "#6F4D0F",
+          "#703550",
+          "#7A2936",
+          "#93743A",
+          "#A6874B",
+          "#AC5A4A",
+          "#C58135",
+          "#E19A4A",
+          "#E77F70",
+          "#FFB08E",
+          "#FFE793"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4609375,
+        "components": 55
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "cold_fern_salad",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_squirt_salad.png",
+    "source_sha256": "78a22867341f78af77407a1fec53339050792e3f8088c53e23568fcee64f1ff4",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\cold_fern_salad.png",
+    "sha256": "f6debbc416961a6b17f374f6b4b22940ec9a888cc3830f3a9b598d8c298a5fe2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 28,
+    "notes": "Preserved Mari vessel, native garnish clusters",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "49 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 28,
+        "counted_colors": 28,
+        "palette": [
+          "#365227",
+          "#47A50E",
+          "#4D7D2D",
+          "#58813E",
+          "#6D7D77",
+          "#716B56",
+          "#72817C",
+          "#736751",
+          "#798884",
+          "#7C271D",
+          "#81291E",
+          "#87B16D",
+          "#89AC4C",
+          "#94A19F",
+          "#A6C953",
+          "#ABA27E",
+          "#B03F25",
+          "#B0DB97",
+          "#B8C3C1",
+          "#CBD8D5",
+          "#CEE380",
+          "#D4CDA7",
+          "#D95D33",
+          "#D9DFDF",
+          "#E5E5E5",
+          "#F79855",
+          "#F89A57",
+          "#FDBF75"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.578125,
+        "components": 77
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "garlic_fern",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\stir_fried_sea_anemone.png",
+    "source_sha256": "9673f48c589c9150263c9133554c48f107e0cbc202812c90927a20a4aaf1ff94",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\garlic_fern.png",
+    "sha256": "9458209a45807f1dd14d5dc3b5301db08877443b418609bc2fe81bf9f58982ab",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 24,
+    "notes": "Preserved Mari vessel, native garnish clusters",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "46 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 24,
+        "counted_colors": 24,
+        "palette": [
+          "#365227",
+          "#44522A",
+          "#7C463B",
+          "#855B41",
+          "#859644",
+          "#88503C",
+          "#8CAA38",
+          "#8E5238",
+          "#9CA74F",
+          "#A66A3E",
+          "#A6AE56",
+          "#A97A48",
+          "#B3723F",
+          "#B77B42",
+          "#B87534",
+          "#CE974B",
+          "#D7993B",
+          "#DBBD70",
+          "#E0D37C",
+          "#EAB656",
+          "#EDC668",
+          "#EEBF4C",
+          "#F1CA55",
+          "#FFE4AE"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.63671875,
+        "components": 81
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "stir_fried_fern_with_pork",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\spanish_seafood_rice.png",
+    "source_sha256": "766943687de97b6f71a10b3043843fb069eae916d96babeafb2a27d41fcfbf7f",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\stir_fried_fern_with_pork.png",
+    "sha256": "0cd190a9bb7f90f4669dbe9f9db68d8c720fc0ff791a9095edabc9286bc734ff",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 22,
+    "notes": "Preserved Mari vessel, native garnish clusters",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 22,
+        "counted_colors": 22,
+        "palette": [
+          "#1C1C1C",
+          "#29465E",
+          "#323232",
+          "#365227",
+          "#3F4650",
+          "#424242",
+          "#474747",
+          "#5C5C5C",
+          "#709635",
+          "#757575",
+          "#844000",
+          "#8A8A8A",
+          "#903C29",
+          "#955B2E",
+          "#995502",
+          "#9D5E2E",
+          "#A4612E",
+          "#AB6613",
+          "#BA9441",
+          "#C9893B",
+          "#E28969",
+          "#F5A478"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.6640625,
+        "components": 65
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  }
+]

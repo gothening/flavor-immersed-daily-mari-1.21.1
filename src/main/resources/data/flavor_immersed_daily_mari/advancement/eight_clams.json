@@ -1,0 +1,100 @@
+{
+  "parent": "flavor_immersed_daily_mari:under_sand",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:raw_geoduck"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.eight_clams.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.eight_clams.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "clam_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:raw_clam"
+          }
+        ]
+      }
+    },
+    "clam_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_asiatic_hard_clam"
+          }
+        ]
+      }
+    },
+    "clam_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:raw_razor_clam"
+          }
+        ]
+      }
+    },
+    "clam_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_chinese_razor_clam"
+          }
+        ]
+      }
+    },
+    "clam_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_blood_cockle"
+          }
+        ]
+      }
+    },
+    "clam_6": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_geoduck"
+          }
+        ]
+      }
+    },
+    "clam_7": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_white_hard_clam"
+          }
+        ]
+      }
+    },
+    "clam_8": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_arctic_surf_clam"
+          }
+        ]
+      }
+    }
+  }
+}

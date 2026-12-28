@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "flavor_immersed_daily_mari:block/salt_marsh_moss_block",
+    "particle": "flavor_immersed_daily_mari:block/salt_marsh_moss_block"
+  }
+}

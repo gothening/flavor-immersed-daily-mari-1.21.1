@@ -1,0 +1,29 @@
+{
+  "name": "4.2 Seaside Keepsakes",
+  "category": "flavor_immersed_daily_mari:chapter_4",
+  "sortnum": 7,
+  "icon": "flavor_immersed_daily_mari:specimen_common_starfish",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_9c308e523673",
+      "copy0": "Starfish, anemones,$(br)sea urchins and some$(br)crustaceans are$(br)lovely sights and fine$(br)specimens to collect.",
+      "slot1": "flavor_immersed_daily_mari:specimen_common_starfish",
+      "copy1": "Starfish specimen$(br)Five radiating$(br)arms."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_16abeee41505",
+      "slot0": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
+      "copy0": "Beadlet anemone$(br)specimen$(br)A ring of$(br)tentacles.",
+      "slot1": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+      "copy1": "Long-spined$(br)urchin specimen$(br)Long slender$(br)spines.",
+      "slot2": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+      "copy2": "Peacock mantis$(br)shrimp specimen$(br)A colorful shell."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_ec5d42fce939",
+      "copy0": "Place some specimens$(br)directly in homes,$(br)aquariums or marine$(br)exhibits.",
+      "copy1": "For names, habitats$(br)and gathering$(br)methods, consult the$(br)Biology Dictionary.",
+      "copy2": "Gather creatures$(br)from different$(br)shores to build your$(br)own marine collection."
+    }
+  ]
+}

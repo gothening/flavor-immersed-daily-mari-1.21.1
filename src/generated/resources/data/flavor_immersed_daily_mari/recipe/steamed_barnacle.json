@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_barnacles"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:steamed_barnacle",
+    "count": 1
+  },
+  "appliance": "steambox",
+  "cookingTime": 150
+}

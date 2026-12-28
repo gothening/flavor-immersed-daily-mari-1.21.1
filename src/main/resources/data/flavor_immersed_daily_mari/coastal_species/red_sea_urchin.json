@@ -2,6 +2,7 @@
   "entity": "flavor_immersed_daily_mari:red_sea_urchin",
   "ingredient": "flavor_immersed_daily_mari:raw_red_sea_urchin",
   "static": true,
+  "reef_role": "guest",
   "harvest": "hand",
   "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
   "spawn": {

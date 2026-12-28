@@ -1,0 +1,28 @@
+{
+  "parent": "flavor_immersed_daily_mari:tide_listener",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:steamed_garlic_oyster"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.first_dish.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.first_dish.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:steamed_garlic_oyster"
+        }
+      }
+    }
+  }
+}

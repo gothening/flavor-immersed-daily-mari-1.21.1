@@ -1,0 +1,15 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_sea_urchins"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:grilled_sea_urchin",
+    "count": 1
+  },
+  "appliance": "dryer",
+  "cookingTime": 150,
+  "mode": "oven"
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "asset_id": "stir_fried_sea_anemone",
+  "description": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+  "prompt": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+  "asset_type": "static",
+  "style_profile": "coastal_item",
+  "project_root": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1",
+  "project_config": null,
+  "width": 16,
+  "height": 16,
+  "palette": {
+    "mode": "fixed",
+    "colors": [
+      "#333820",
+      "#3F4B27",
+      "#44522A",
+      "#7C463B",
+      "#88503C",
+      "#8E5238",
+      "#516633",
+      "#855B41",
+      "#576F36",
+      "#627839",
+      "#A66A3E",
+      "#B3723F",
+      "#B87534",
+      "#A97A48",
+      "#798C40",
+      "#B77B42",
+      "#859644",
+      "#92A148",
+      "#CE974B",
+      "#9CA74F",
+      "#D7993B",
+      "#A6AE56",
+      "#B1B55D",
+      "#B5B85F",
+      "#EAB656",
+      "#DBBD70",
+      "#EEBF4C",
+      "#EDC668",
+      "#F1CA55",
+      "#E0D37C"
+    ],
+    "color_count": 30,
+    "max_colors": null,
+    "count_rule": "exact",
+    "source": "request",
+    "roles": {},
+    "role_masks": {}
+  },
+  "alpha": {
+    "mode": "binary",
+    "transparent_counts_as_color": false
+  },
+  "background": {
+    "mode": "transparent",
+    "color": "#000000"
+  },
+  "style": {
+    "profile": "clean_sprite",
+    "outline": "automatic",
+    "shading_levels": 2,
+    "dithering": "off"
+  },
+  "composition": {
+    "subject_scale": 0.8,
+    "alignment": "center",
+    "padding": 1
+  },
+  "downsample": {
+    "method": "area"
+  },
+  "references": {
+    "mode": "auto",
+    "paths": [],
+    "category": "any",
+    "minimum": 3,
+    "maximum": 6
+  },
+  "generation": {
+    "provider": "offline",
+    "variants": 3,
+    "candidates": null,
+    "seed": null,
+    "allow_image_generation": false,
+    "backend": null,
+    "model": "gpt-image-2",
+    "quality": "medium"
+  },
+  "cleanup": {
+    "remove_isolated_pixels": true,
+    "minimum_cluster_size": 2,
+    "binary_alpha": true,
+    "connectivity": 4,
+    "protected_mask": null
+  },
+  "animation": {
+    "frame_width": 32,
+    "frame_height": 32,
+    "frame_count": 1,
+    "columns": 1,
+    "rows": 1,
+    "actions": [],
+    "baseline_tolerance": 2,
+    "anchor_tolerance": 2
+  },
+  "patches": [],
+  "max_repair_rounds": 2,
+  "export": {
+    "preview_scale": 12,
+    "save_manifest": true,
+    "save_intermediate": true,
+    "output_dir": null,
+    "overwrite": false,
+    "promote": false,
+    "promote_to": null,
+    "aseprite": "auto"
+  }
+}

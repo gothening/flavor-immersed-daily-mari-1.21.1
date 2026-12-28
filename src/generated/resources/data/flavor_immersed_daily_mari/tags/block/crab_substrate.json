@@ -7,6 +7,8 @@
     {
       "id": "#c:stones",
       "required": false
-    }
+    },
+    "flavor_immersed_daily_mari:seaweed_gravel",
+    "flavor_immersed_daily_mari:seaweed_stone"
   ]
 }

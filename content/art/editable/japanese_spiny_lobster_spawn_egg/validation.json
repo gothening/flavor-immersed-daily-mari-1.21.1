@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "hard_failures": [],
+  "soft_warnings": [
+    {
+      "code": "small_clusters",
+      "message": "28 clusters are below minimum size"
+    }
+  ],
+  "metrics": {
+    "visible_colors": 10,
+    "counted_colors": 10,
+    "palette": [
+      "#1F0A12",
+      "#53252F",
+      "#5E2B34",
+      "#743541",
+      "#984337",
+      "#9D4958",
+      "#B35767",
+      "#D27D85",
+      "#F5C5C5",
+      "#FCDDDC"
+    ],
+    "alpha_values": [
+      0,
+      255
+    ],
+    "coverage": 0.4375,
+    "components": 51
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "algae",
+  "climate": "any",
+  "pending": [
+    "Review plant placement, resources and runtime behaviour"
+  ]
+}

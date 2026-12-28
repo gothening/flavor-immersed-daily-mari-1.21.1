@@ -1,0 +1,76 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ],
+  "parent": "flavor_immersed_daily_argo:ranger_clipboard",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:water_quality_detector"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.water_inspect.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.water_inspect.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "item_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:ranging_rope"
+          }
+        ]
+      }
+    },
+    "item_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:water_level_gauge"
+          }
+        ]
+      }
+    },
+    "item_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:water_quality_detector"
+          }
+        ]
+      }
+    },
+    "item_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:water_oxygen_machine"
+          }
+        ]
+      }
+    },
+    "item_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:microbe_powder"
+          }
+        ]
+      }
+    }
+  }
+}

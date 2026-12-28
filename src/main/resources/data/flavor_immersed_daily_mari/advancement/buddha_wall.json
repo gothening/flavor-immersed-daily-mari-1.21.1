@@ -1,0 +1,28 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:buddha_jumps_over_wall"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.buddha_wall.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.buddha_wall.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:buddha_jumps_over_wall"
+        }
+      }
+    }
+  }
+}

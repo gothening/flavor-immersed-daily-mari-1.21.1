@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/ferns"
+    },
+    {
+      "item": "flavor_immersed_daily:vinegar"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:cold_fern_salad",
+    "count": 1
+  }
+}

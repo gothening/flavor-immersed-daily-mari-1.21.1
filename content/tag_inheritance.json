@@ -1,0 +1,13 @@
+{
+  "flavor_immersed_daily_mari:coastal_tongs": {
+    "reference": "flavor_immersed_daily_mari:coastal_net",
+    "inherited_tags": [],
+    "assigned_tags": [
+      "flavor_immersed_daily_mari:tools/coastal_tongs"
+    ],
+    "excluded_tags": [
+      "flavor_immersed_daily_mari:tools/coastal_nets"
+    ],
+    "compatible_recipes": []
+  }
+}

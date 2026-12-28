@@ -1,0 +1,23 @@
+{
+  "name": "2.1 赶海工具",
+  "category": "flavor_immersed_daily_mari:chapter_2",
+  "sortnum": 2,
+  "icon": "flavor_immersed_daily_mari:coastal_tongs",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_7536b79839f4",
+      "copy0": "不同海产生物需要使用不$(br)同的采集方式。",
+      "copy1": "徒手$(br)对准能够直接拾取的海产$(br)生物，右键即可采集。",
+      "slot2": "minecraft:iron_shovel",
+      "copy2": "铲子$(br)找到气孔后挖开沙$(br)地，徒手拾取露出的$(br)贝类。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_0cbf40cd811b",
+      "slot0": "flavor_immersed_daily_mari:coastal_net",
+      "copy0": "捕捞网$(br)手持网具，瞄准适合$(br)网捕的活动生物右$(br)键。",
+      "slot1": "flavor_immersed_daily_mari:coastal_tongs",
+      "copy1": "赶海钳$(br)对准虾蟹露出的身体$(br)右键，即使藏在礁石$(br)中也能捕捉。",
+      "copy2": "若不确定某种生物需要使$(br)用什么工具，可以查阅生$(br)物辞典或对应物品的提示$(br)信息。"
+    }
+  ]
+}

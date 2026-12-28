@@ -1,0 +1,27 @@
+{
+  "components": [
+    {
+      "type": "patchouli:item",
+      "item": "#slot0",
+      "x": 0,
+      "y": 0,
+      "link_recipe": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#copy0",
+      "x": 21,
+      "y": 0,
+      "max_width": 95,
+      "line_height": 9
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#copy1",
+      "x": 0,
+      "y": 41,
+      "max_width": 116,
+      "line_height": 9
+    }
+  ]
+}

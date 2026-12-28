@@ -1,0 +1,206 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:kitchen_four",
+  "display": {
+    "icon": {
+      "id": "fidworkblock:pressurecooker"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.kitchen_complete.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.kitchen_complete.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "place_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:steambox"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_2": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:wok"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_3": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:pressurecooker"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_4": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:choppingboard"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_5": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:fryingpan"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_6": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:dryer"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_7": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:squeezingmachine"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_8": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:jar"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_9": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:teapot"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_10": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:pot"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_11": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:mortar"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "place_12": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "fidworkblock:meatmincer"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

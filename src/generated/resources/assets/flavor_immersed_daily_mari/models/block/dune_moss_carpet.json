@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "flavor_immersed_daily_mari:block/dune_moss_block",
+    "particle": "flavor_immersed_daily_mari:block/dune_moss_block"
+  }
+}

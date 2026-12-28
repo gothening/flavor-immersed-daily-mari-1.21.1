@@ -1,0 +1,86 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ],
+  "parent": "flavor_immersed_daily_argo:first_rod",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:rod_bamboo"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.rod_six_parts.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.rod_six_parts.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "item_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:rod_bamboo"
+          }
+        ]
+      }
+    },
+    "item_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:reel_hand"
+          }
+        ]
+      }
+    },
+    "item_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:line_cotton"
+          }
+        ]
+      }
+    },
+    "item_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:float_reed"
+          }
+        ]
+      }
+    },
+    "item_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:sinker_split"
+          }
+        ]
+      }
+    },
+    "item_6": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:bait_grass"
+          }
+        ]
+      }
+    }
+  }
+}

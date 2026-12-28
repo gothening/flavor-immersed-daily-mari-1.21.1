@@ -1,0 +1,23 @@
+{
+  "name": "2.1 Foraging Tools",
+  "category": "flavor_immersed_daily_mari:chapter_2",
+  "sortnum": 2,
+  "icon": "flavor_immersed_daily_mari:coastal_tongs",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_e1c8d6da1354",
+      "copy0": "Different creatures$(br)call for different$(br)ways of gathering.",
+      "copy1": "Bare Hands$(br)Aim at a creature you$(br)can pick up directly$(br)and right-click.",
+      "slot2": "minecraft:iron_shovel",
+      "copy2": "Shovel$(br)Dig at air holes,$(br)then pick up the$(br)exposed shellfish$(br)by hand."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_2f87f1c5947b",
+      "slot0": "flavor_immersed_daily_mari:coastal_net",
+      "copy0": "Coastal Net$(br)Hold the net and$(br)right-click a$(br)moving creature$(br)suited to netting.",
+      "slot1": "flavor_immersed_daily_mari:coastal_tongs",
+      "copy1": "Coastal Tongs$(br)Right-click an$(br)exposed crab or$(br)lobster, even$(br)inside a reef.",
+      "copy2": "Unsure which tool to$(br)use? Consult the$(br)Biology Dictionary or$(br)the item's tooltip."
+    }
+  ]
+}

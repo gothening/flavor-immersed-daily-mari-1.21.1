@@ -1,0 +1,31 @@
+{
+  "id": "example_ingredient",
+  "kind": "ingredient",
+  "zh_cn": "示例原料",
+  "en_us": "Example Ingredient",
+  "source": "Agent must resolve prototype and asset provenance",
+  "pending": [
+    "Review real gameplay and artwork"
+  ],
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "minecraft:kelp"
+      }
+    ],
+    "result": {
+      "id": "flavor_immersed_daily_mari:example_ingredient",
+      "count": 1
+    }
+  },
+  "art": {
+    "source": "content/art/example_ingredient.png"
+  },
+  "reference": "flavor_immersed_daily_mari:raw_variegated_abalone",
+  "edible": true,
+  "nutrition": 2,
+  "saturation": 0.2,
+  "toxic": false,
+  "exclude_tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavor_immersed_daily_mari:block/food/salt_pepper_mantis_shrimp",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "flavor_immersed_daily_mari:block/food/salt_pepper_mantis_shrimp",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavor_immersed_daily_mari:block/food/salt_pepper_mantis_shrimp",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavor_immersed_daily_mari:block/food/salt_pepper_mantis_shrimp",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ],
+  "parent": "flavor_immersed_daily_argo:shopping_pc",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:catering_business_license"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.license.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.license.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "flavor_immersed_daily_argo:catering_business_license"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

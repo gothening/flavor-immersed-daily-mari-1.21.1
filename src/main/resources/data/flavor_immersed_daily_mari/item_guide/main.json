@@ -20,6 +20,23 @@
       "order": 0
     },
     {
+      "item": "flavor_immersed_daily_mari:coastal_tongs",
+      "category": 1,
+      "kind": "tool",
+      "tab": true,
+      "order": 1,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:coastal_tongs"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.tongs"
+    },
+    {
       "item": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
       "category": 2,
       "kind": "whole_specimen",
@@ -30,7 +47,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\beadlet_anemone.json"
@@ -48,7 +65,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\giant_green_anemone.json"
@@ -66,7 +83,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\strawberry_anemone.json"
@@ -84,7 +101,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\snakelocks_anemone.json"
@@ -102,7 +119,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\plumose_anemone.json"
@@ -138,7 +155,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\stalked_sea_squirt.json"
@@ -156,7 +173,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\glass_sea_squirt.json"
@@ -174,7 +191,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\red_sea_squirt.json"
@@ -248,7 +265,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\slate_pencil_urchin.json"
@@ -266,7 +283,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\long_spined_urchin.json"
@@ -284,7 +301,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\common_starfish.json"
@@ -414,7 +431,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\peacock_mantis_shrimp.json"
@@ -602,7 +619,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\coconut_crab.json"
@@ -620,7 +637,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\fiddler_crab.json"
@@ -638,7 +655,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\hermit_crab.json"
@@ -1138,7 +1155,7 @@
       "recipes": [],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.harvest",
       "habitat_source": "coastal_species",
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.specimen",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\coastal_species\\acorn_barnacle.json"
@@ -2275,7 +2292,7 @@
       ],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
       "habitat_source": null,
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\grilled_garlic_scallop.json"
@@ -2779,7 +2796,7 @@
       ],
       "obtaining_key": "guide.flavor_immersed_daily_mari.obtain.recipe",
       "habitat_source": null,
-      "usage_key": null,
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish",
       "upstream_compat": false,
       "sources": [
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\cheese_baked_lobster.json"
@@ -2875,6 +2892,1477 @@
         "src\\main\\resources\\data\\flavor_immersed_daily_mari\\recipe\\steamed_garlic_oyster.json"
       ],
       "order": 159
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_anemone_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2000,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_anemone_soup"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2001,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:stir_fried_sea_anemone"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_anemone_tempura",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2002,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_anemone_tempura"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_squirt_sashimi",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2003,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_squirt_sashimi"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_squirt_salad",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2004,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_squirt_salad"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:braised_sea_squirt",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2005,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:braised_sea_squirt"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:barnacle_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2006,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:barnacle_soup"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:steamed_barnacle",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2007,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:steamed_barnacle"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:grilled_sea_urchin",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2008,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:grilled_sea_urchin"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2009,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:sea_urchin_steamed_egg"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:coconut_crab_curry",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2010,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:coconut_crab_curry"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:crispy_fiddler_crab",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2011,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:crispy_fiddler_crab"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2012,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:mantis_shrimp_tempura"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2013,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ],
+      "usage_key": "guide.flavor_immersed_daily_mari.usage.dish"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_sea_lettuce",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2015,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_sea_lettuce"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_green_tide_algae",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2016,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_green_tide_algae"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_green_laver",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2017,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_green_laver"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_laver",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2018,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_laver"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_funori",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2019,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_funori"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_agar_seaweed",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2020,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_agar_seaweed"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_thunberg_sargassum",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2021,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_thunberg_sargassum"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_chondrus",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2022,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_chondrus"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_petalonia",
+      "category": 13,
+      "kind": "ingredient",
+      "tab": true,
+      "order": 2023,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:raw_petalonia"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2024,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seaweed_egg_drop_soup"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:cold_fern_salad",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2025,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:cold_fern_salad"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:garlic_fern",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2026,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:garlic_fern"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:stir_fried_fern_with_pork",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2027,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:stir_fried_fern_with_pork"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seaweed_salad",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2028,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seaweed_salad"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:seaweed_soup",
+      "category": 15,
+      "kind": "dish",
+      "tab": true,
+      "order": 2029,
+      "species": [],
+      "recipes": [
+        "flavor_immersed_daily_mari:seaweed_soup"
+      ],
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_spleenwort",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2400,
+      "species": [],
+      "plant_hint": "plant.fern",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:golden_leather_fern",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2401,
+      "species": [],
+      "plant_hint": "plant.fern",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:mangrove_fern",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2402,
+      "species": [],
+      "plant_hint": "plant.fern",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:maritime_moss_block",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2403,
+      "species": [],
+      "plant_hint": "plant.moss",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:maritime_moss_carpet",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2404,
+      "species": [],
+      "plant_hint": "plant.carpet",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:dune_moss_block",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2405,
+      "species": [],
+      "plant_hint": "plant.moss",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:dune_moss_carpet",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2406,
+      "species": [],
+      "plant_hint": "plant.carpet",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:salt_marsh_moss_block",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2407,
+      "species": [],
+      "plant_hint": "plant.moss",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:salt_marsh_moss_carpet",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2408,
+      "species": [],
+      "plant_hint": "plant.carpet",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_lettuce",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2409,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:green_tide_algae",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2410,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:green_laver",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2411,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:laver",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2412,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:funori",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2413,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:agar_seaweed",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2414,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:thunberg_sargassum",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2415,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:brown_bubble_algae",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2416,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:coralline_algae",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2417,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:chondrus",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2418,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:feather_algae",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2419,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:petalonia",
+      "kind": "plant",
+      "category": 13,
+      "tab": true,
+      "order": 2420,
+      "species": [],
+      "plant_hint": "plant.algae",
+      "generated_by": "mari-content",
+      "upstream_compat": false
+    },
+    {
+      "item": "flavor_immersed_daily_mari:acorn_barnacle_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3000,
+      "species": [
+        "flavor_immersed_daily_mari:acorn_barnacle"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:acorn_barnacle",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:arctic_surf_clam_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3001,
+      "species": [
+        "flavor_immersed_daily_mari:arctic_surf_clam"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:arctic_surf_clam",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:asiatic_hard_clam_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3002,
+      "species": [
+        "flavor_immersed_daily_mari:asiatic_hard_clam"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:bamboo_razor_clam_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3003,
+      "species": [
+        "flavor_immersed_daily_mari:bamboo_razor_clam"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:bamboo_razor_clam",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:bay_scallop_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3004,
+      "species": [
+        "flavor_immersed_daily_mari:bay_scallop"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:bay_scallop",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:beadlet_anemone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3005,
+      "species": [
+        "flavor_immersed_daily_mari:beadlet_anemone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:beadlet_anemone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:blood_cockle_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3006,
+      "species": [
+        "flavor_immersed_daily_mari:blood_cockle"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:blood_cockle",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:blue_mussel_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3007,
+      "species": [
+        "flavor_immersed_daily_mari:blue_mussel"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:blue_mussel",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:blue_swimming_crab_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3008,
+      "species": [
+        "flavor_immersed_daily_mari:blue_swimming_crab"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:blue_swimming_crab",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:chinese_razor_clam_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3009,
+      "species": [
+        "flavor_immersed_daily_mari:chinese_razor_clam"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:chinese_razor_clam",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:coconut_crab_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3010,
+      "species": [
+        "flavor_immersed_daily_mari:coconut_crab"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:coconut_crab",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:common_starfish_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3011,
+      "species": [
+        "flavor_immersed_daily_mari:common_starfish"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:common_starfish",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:fida_oyster_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3012,
+      "species": [
+        "flavor_immersed_daily_mari:fida_oyster"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:fida_oyster",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:fida_scallop_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3013,
+      "species": [
+        "flavor_immersed_daily_mari:fida_scallop"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:fida_scallop",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:fiddler_crab_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3014,
+      "species": [
+        "flavor_immersed_daily_mari:fiddler_crab"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:fiddler_crab",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:geoduck_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3015,
+      "species": [
+        "flavor_immersed_daily_mari:geoduck"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:geoduck",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:giant_green_anemone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3016,
+      "species": [
+        "flavor_immersed_daily_mari:giant_green_anemone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:giant_green_anemone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:giant_tiger_prawn_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3017,
+      "species": [
+        "flavor_immersed_daily_mari:giant_tiger_prawn"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:giant_tiger_prawn",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:glass_sea_squirt_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3018,
+      "species": [
+        "flavor_immersed_daily_mari:glass_sea_squirt"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:glass_sea_squirt",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:hermit_crab_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3019,
+      "species": [
+        "flavor_immersed_daily_mari:hermit_crab"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:hermit_crab",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:horse_dung_urchin_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3020,
+      "species": [
+        "flavor_immersed_daily_mari:horse_dung_urchin"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:horse_dung_urchin",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:japanese_mantis_shrimp_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3021,
+      "species": [
+        "flavor_immersed_daily_mari:japanese_mantis_shrimp"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:japanese_sea_cucumber_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3022,
+      "species": [
+        "flavor_immersed_daily_mari:japanese_sea_cucumber"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:japanese_sea_cucumber",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:japanese_spiny_lobster_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3023,
+      "species": [
+        "flavor_immersed_daily_mari:japanese_spiny_lobster"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:kuruma_prawn_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3024,
+      "species": [
+        "flavor_immersed_daily_mari:kuruma_prawn"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:kuruma_prawn",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:long_spined_urchin_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3025,
+      "species": [
+        "flavor_immersed_daily_mari:long_spined_urchin"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:long_spined_urchin",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:manila_clam_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3026,
+      "species": [
+        "flavor_immersed_daily_mari:manila_clam"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:manila_clam",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:northern_shrimp_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3027,
+      "species": [
+        "flavor_immersed_daily_mari:northern_shrimp"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:northern_shrimp",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:ornate_spiny_lobster_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3028,
+      "species": [
+        "flavor_immersed_daily_mari:ornate_spiny_lobster"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:pacific_abalone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3029,
+      "species": [
+        "flavor_immersed_daily_mari:pacific_abalone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:pacific_abalone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:pacific_oyster_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3030,
+      "species": [
+        "flavor_immersed_daily_mari:pacific_oyster"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:pacific_oyster",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:peacock_mantis_shrimp_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3031,
+      "species": [
+        "flavor_immersed_daily_mari:peacock_mantis_shrimp"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:plumose_anemone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3032,
+      "species": [
+        "flavor_immersed_daily_mari:plumose_anemone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:plumose_anemone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:purple_sea_urchin_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3033,
+      "species": [
+        "flavor_immersed_daily_mari:purple_sea_urchin"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:purple_sea_urchin",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:red_sea_squirt_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3034,
+      "species": [
+        "flavor_immersed_daily_mari:red_sea_squirt"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:red_sea_squirt",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:red_sea_urchin_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3035,
+      "species": [
+        "flavor_immersed_daily_mari:red_sea_urchin"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:red_sea_urchin",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_pineapple_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3036,
+      "species": [
+        "flavor_immersed_daily_mari:sea_pineapple"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:sea_pineapple",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:sea_whelk_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3037,
+      "species": [
+        "flavor_immersed_daily_mari:sea_whelk"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:sea_whelk",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:slate_pencil_urchin_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3038,
+      "species": [
+        "flavor_immersed_daily_mari:slate_pencil_urchin"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:slate_pencil_urchin",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:slipper_lobster_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3039,
+      "species": [
+        "flavor_immersed_daily_mari:slipper_lobster"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:slipper_lobster",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:snakelocks_anemone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3040,
+      "species": [
+        "flavor_immersed_daily_mari:snakelocks_anemone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:snakelocks_anemone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:snow_crab_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3041,
+      "species": [
+        "flavor_immersed_daily_mari:snow_crab"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:snow_crab",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:stalked_sea_squirt_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3042,
+      "species": [
+        "flavor_immersed_daily_mari:stalked_sea_squirt"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:stalked_sea_squirt",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:strawberry_anemone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3043,
+      "species": [
+        "flavor_immersed_daily_mari:strawberry_anemone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:strawberry_anemone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:variegated_abalone_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3044,
+      "species": [
+        "flavor_immersed_daily_mari:variegated_abalone"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:variegated_abalone",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:white_hard_clam_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3045,
+      "species": [
+        "flavor_immersed_daily_mari:white_hard_clam"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:white_hard_clam",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:whiteleg_shrimp_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3046,
+      "species": [
+        "flavor_immersed_daily_mari:whiteleg_shrimp"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:whiteleg_shrimp",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
+    },
+    {
+      "item": "flavor_immersed_daily_mari:yesso_scallop_spawn_egg",
+      "category": 99,
+      "kind": "spawn_egg",
+      "tab": true,
+      "order": 3047,
+      "species": [
+        "flavor_immersed_daily_mari:yesso_scallop"
+      ],
+      "spawn_entity": "flavor_immersed_daily_mari:yesso_scallop",
+      "upstream_compat": false,
+      "generated_by": "mari-content",
+      "sources": [
+        "content/mari_content.json"
+      ]
     }
   ]
 }

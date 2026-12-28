@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:chondrus"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:raw_chondrus",
+    "count": 1
+  }
+}

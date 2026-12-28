@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:specimen_coconut_crab"
+    },
+    {
+      "item": "flavor_immersed_daily:curry"
+    },
+    {
+      "item": "flavor_immersed_daily:coconutmeat"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:coconut_crab_curry",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 200,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

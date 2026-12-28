@@ -1,0 +1,30 @@
+{
+  "parent": "flavor_immersed_daily_mari:tide_listener",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:raw_grouper"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.argo_angler.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.argo_angler.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:raw_grouper"
+          }
+        ]
+      }
+    }
+  }
+}

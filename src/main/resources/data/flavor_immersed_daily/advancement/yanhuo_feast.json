@@ -1,0 +1,90 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily:stirfriedboiledporkslicesinhotsauce"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.yanhuo_feast.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.yanhuo_feast.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "consume_1": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:stirfriedboiledporkslicesinhotsauce"
+        }
+      }
+    },
+    "consume_2": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:stewedporkwithbrownsauce"
+        }
+      }
+    },
+    "consume_3": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:spicytofu"
+        }
+      }
+    },
+    "consume_4": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:scrambledeggwithtomato"
+        }
+      }
+    },
+    "consume_5": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:cookeddumpling"
+        }
+      }
+    },
+    "consume_6": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:cooked_baozi"
+        }
+      }
+    },
+    "consume_7": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:steamedbread"
+        }
+      }
+    },
+    "consume_8": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:noodles"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ],
+  "parent": "flavor_immersed_daily_argo:four_feeds",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:poultry_catching_net"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.catching_sack.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.catching_sack.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:poultry_catching_net"
+          }
+        ]
+      }
+    }
+  }
+}

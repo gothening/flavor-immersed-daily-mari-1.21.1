@@ -1,0 +1,26 @@
+{
+  "name": "4.2 收藏海边的记忆",
+  "category": "flavor_immersed_daily_mari:chapter_4",
+  "sortnum": 7,
+  "icon": "flavor_immersed_daily_mari:specimen_common_starfish",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_0c2891a7ba00",
+      "copy0": "海星、海葵、海胆以及部$(br)分甲壳类生物，不仅是海$(br)边独特的风景，也可以成$(br)为值得收藏的标本。",
+      "slot1": "flavor_immersed_daily_mari:specimen_common_starfish",
+      "copy1": "海星标本$(br)五臂向外舒展。",
+      "slot2": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
+      "copy2": "红海葵标本$(br)触手环绕口盘。",
+      "slot3": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+      "copy3": "长棘海胆标本$(br)长刺向外伸展。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_39539c3431f7",
+      "slot0": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+      "copy0": "雀尾螳螂虾标本$(br)色彩鲜艳的甲壳。",
+      "copy1": "部分标本能够直接摆放，$(br)用于装饰住宅、水族景观$(br)或海洋展览。",
+      "copy2": "若想了解某种生物的名$(br)称、栖息环境与获取方$(br)式，可以查阅生物辞典。",
+      "copy3": "收集不同海岸的生物，建$(br)立属于自己的海洋收藏$(br)吧。"
+    }
+  ]
+}

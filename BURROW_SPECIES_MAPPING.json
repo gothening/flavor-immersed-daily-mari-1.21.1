@@ -1,0 +1,74 @@
+{
+  "mode": "burrow",
+  "scope": "all_biomes",
+  "storage": "mari_burrows",
+  "dig": "shovel",
+  "collect": "empty_hand",
+  "window_ticks": 200,
+  "wrong_tool_retry_ticks": 10,
+  "initial_percent": 5,
+  "species": [
+    {
+      "entity": "flavor_immersed_daily_mari:arctic_surf_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "burrow_waters": [
+        "cold"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+      "burrow_waters": [
+        "temperate",
+        "warm"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:bamboo_razor_clam",
+      "ingredient": "flavor_immersed_daily_argo:raw_razor_clam",
+      "burrow_waters": [
+        "temperate",
+        "warm"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:blood_cockle",
+      "ingredient": "flavor_immersed_daily_mari:raw_blood_cockle",
+      "burrow_waters": [
+        "warm"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:chinese_razor_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+      "burrow_waters": [
+        "temperate",
+        "warm"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:geoduck",
+      "ingredient": "flavor_immersed_daily_mari:raw_geoduck",
+      "burrow_waters": [
+        "cold",
+        "temperate"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:manila_clam",
+      "ingredient": "flavor_immersed_daily_argo:raw_clam",
+      "burrow_waters": [
+        "temperate",
+        "warm"
+      ]
+    },
+    {
+      "entity": "flavor_immersed_daily_mari:white_hard_clam",
+      "ingredient": "flavor_immersed_daily_mari:raw_white_hard_clam",
+      "burrow_waters": [
+        "temperate",
+        "warm"
+      ]
+    }
+  ]
+}

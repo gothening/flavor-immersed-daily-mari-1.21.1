@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/safe_anemones"
+    },
+    {
+      "item": "flavor_immersed_daily:wheatflour"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:sea_anemone_tempura",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 150
+}

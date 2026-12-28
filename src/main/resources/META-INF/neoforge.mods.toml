@@ -2,6 +2,9 @@ modLoader="javafml"
 loaderVersion="[1,)"
 license="All Rights Reserved"
 
+[[mixins]]
+config="mari.shoal.mixins.json"
+
 [[mods]]
 modId="flavor_immersed_daily_mari"
 version="${mod_version}"
@@ -17,7 +20,7 @@ side="BOTH"
 [[dependencies.flavor_immersed_daily_mari]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.259,21.2)"
+versionRange="[21.1.219,21.2)"
 side="BOTH"
 
 [[dependencies.flavor_immersed_daily_mari]]
@@ -38,5 +41,12 @@ side="BOTH"
 modId="biologydictionary"
 type="optional"
 versionRange="[1.4.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.flavor_immersed_daily_mari]]
+modId="patchouli"
+type="optional"
+versionRange="[1.21.1-93,)"
 ordering="AFTER"
 side="BOTH"

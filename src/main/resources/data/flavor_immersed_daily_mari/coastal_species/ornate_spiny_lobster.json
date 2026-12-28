@@ -2,7 +2,8 @@
   "entity": "flavor_immersed_daily_mari:ornate_spiny_lobster",
   "ingredient": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
   "static": false,
-  "harvest": "net",
+  "reef_role": "lobster",
+  "harvest": "tongs",
   "spawn": {
     "order": 1036,
     "weight": 10,

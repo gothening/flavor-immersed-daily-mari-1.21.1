@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/ferns"
+    },
+    {
+      "item": "flavor_immersed_daily:rawpigstreakypork"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:stir_fried_fern_with_pork",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 100
+}

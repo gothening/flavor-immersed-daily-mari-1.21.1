@@ -1,8 +1,36 @@
+# 20261217v1
+
+- 海浪改用原版水花和云雾粒子，移除半透明浪面以修复透视异常。保留浪高、浪宽、冲岸距离和周期配置。
+
+# 20261215v2
+
+- 写入本模组 29 项进度（`data/flavor_immersed_daily_mari/advancement/`）：根节点 `tide_listener`（碧海听潮，持有 `coastal_guide`），28 个子节点覆盖浅滩群系、三件套、埋沙贝类、标本陈列、海藻与苔藓、料理及 FID/FIDA 联动物品。
+- 双语 `lang` 各新增 58 行（29 组标题与描述）；构建与静态校验通过并部署到实例。
+
+# 20261215v1
+
+- 为上游 `flavor_immersed_daily` 与 `flavor_immersed_daily_argo` 各新增 1 个根节点（`yanhuo_fanrenxin` 烟火凡人心、`dongli_nanshanju` 东篱南山居，获得对应教程书 `fidworkblock:startbook` / `flavor_immersed_daily_argo:guide_book` 时达成）及 31 / 40 个子进度，共 32 + 41 个 JSON。
+- 新进度全部带 `neoforge:mod_loaded` 条件，仅在对应上游模组安装时联动加载；标题与描述写入中英双语 `lang`。
+- 已完成离线构建与 JAR 静态校验，并部署到整合包实例。
+
+# 20261214v4
+
+- 正式切换到 Minecraft 1.21.1、NeoForge 21.1.219、Java 21。
+- 保留此前的浅滩世界生成、埋沙、天然礁石、滨海植物、料理、视觉潮汐及双语赶海指南。
+- 生成器按 Gradle 目标读取原版制品。修复新增物种草稿的生态模式同步与礁石生成器蟹类扩展校验。
+- 目标环境 clean build、纯逻辑测试和静态 JAR 审计通过。JEI 19.51.0.417 的版本要求见最终报告。
+
 # mari 当前迁移记录
 
-2026-12-12：正式身份为 `flavor_immersed_daily_mari` / Flavor Immersed Daily: mari / 烟火南山：碧海听潮生。下列旧版本记录按历史原文保留，最新验收见 Phase L9 报告。
+2026-12-12：正式身份为 `flavor_immersed_daily_mari` / Flavor Immersed Daily: mari / 烟火南山：碧海听潮生。下列旧版本记录按历史原文保留，历史迁移验收见 Phase L9 报告。
 
 # 变更记录
+
+## 20261213v1
+
+- 新增赶海钳和铁锭、木棍合成配方。8 种 Mari、6 种 FIDA 蟹类与龙虾使用赶海钳。
+- 内容生成器按参考对象扩展现有标签，补齐新物种及料理的验证规则。
+- 正式 JAR 采用日期加当日序号。客户端及服务端实机验收由用户按清单完成。
 
 ## 0.9.0 候选版
 

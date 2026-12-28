@@ -1,0 +1,18 @@
+{
+  "name": "1.1 Between Land and Sea",
+  "category": "flavor_immersed_daily_mari:chapter_1",
+  "sortnum": 0,
+  "icon": "flavor_immersed_daily_mari:seaweed_sand",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_6c0d982696f3",
+      "copy0": "Between the beach$(br)and the ocean lies a$(br)low, damp stretch of$(br)land called the Shoal.",
+      "copy1": "Coastal plants grow$(br)among natural reefs$(br)here. Look for shrimp,$(br)crabs, shellfish and$(br)other marine life."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_c9ab9e0d345f",
+      "copy0": "Shoals are richer in$(br)seafood than$(br)ordinary shores. Walk$(br)the waterline, watching$(br)for air holes$(br)underfoot and$(br)movement among the$(br)rocks.",
+      "copy1": "Hostile mobs do not$(br)spawn naturally on$(br)shoals, but monsters$(br)may wander in."
+    }
+  ]
+}

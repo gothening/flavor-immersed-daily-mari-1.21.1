@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "hard_failures": [],
+  "soft_warnings": [
+    {
+      "code": "subject_touches_border",
+      "message": "visible subject touches the image border"
+    },
+    {
+      "code": "small_clusters",
+      "message": "54 clusters are below minimum size"
+    }
+  ],
+  "metrics": {
+    "visible_colors": 24,
+    "counted_colors": 24,
+    "palette": [
+      "#344423",
+      "#385E25",
+      "#405978",
+      "#536A85",
+      "#5F872A",
+      "#709632",
+      "#75491F",
+      "#798B9F",
+      "#80A637",
+      "#833923",
+      "#8A6644",
+      "#8BAD36",
+      "#99A8BB",
+      "#A6BA48",
+      "#A7BC49",
+      "#A86E17",
+      "#A88565",
+      "#B4511D",
+      "#C0A082",
+      "#C3612E",
+      "#C9903B",
+      "#CA6C3D",
+      "#E1F4FF",
+      "#EFAD72"
+    ],
+    "alpha_values": [
+      0,
+      255
+    ],
+    "coverage": 0.5703125,
+    "components": 78
+  }
+}

@@ -16,17 +16,14 @@ final class CoastalCuisine {
     private CoastalCuisine() {}
 
     static void register(DeferredRegister.Items items) {
-        for (var dish : CoastalDishes.MENU) {
-            var portion = new FoodProperties.Builder().nutrition(dish.nutrition())
-                    .saturationModifier(dish.saturation());
+        for (var dish : java.util.stream.Stream.concat(CoastalDishes.MENU.stream(), GeneratedContent.DISHES.stream()).toList()) {
             var properties = new Item.Properties();
             if (dish.bowl()) {
-                portion.usingConvertsTo(Items.BOWL);
                 properties.stacksTo(16);
             }
-            FOODS.add(items.registerSimpleItem(dish.id(), properties.food(portion.build())));
+            FOODS.add(items.register(dish.id(), () -> MariDisplays.item(dish.id(), properties.food(MariFoods.food(dish.id(), dish.nutrition(), dish.saturation(), dish.bowl())))));
         }
-        for (String path : CoastalDishes.INGREDIENTS) INGREDIENTS.add(items.registerSimpleItem(path));
+        for (String path : CoastalDishes.INGREDIENTS) INGREDIENTS.add(items.registerSimpleItem(path, MariFoods.material(path)));
     }
 
     record Dish(String id, int nutrition, float saturation, boolean bowl) {}

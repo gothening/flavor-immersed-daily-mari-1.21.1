@@ -3,7 +3,8 @@
   "ingredient": "flavor_immersed_daily_argo:raw_swimming_crab",
   "reuse_upstream": true,
   "static": false,
-  "harvest": "net",
+  "reef_role": "crab",
+  "harvest": "tongs",
   "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
   "spawn": {
     "order": 60,

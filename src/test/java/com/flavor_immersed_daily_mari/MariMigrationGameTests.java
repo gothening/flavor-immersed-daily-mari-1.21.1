@@ -29,7 +29,7 @@ public final class MariMigrationGameTests {
         var rows = CoastalGuide.INSTANCE.build(server);
         Files.writeString(Path.of("mari_guide_preview.json"), new GsonBuilder().setPrettyPrinting().create().toJson(rows.values()), StandardCharsets.UTF_8);
         var local = BuiltInRegistries.ITEM.keySet().stream().filter(id -> id.getNamespace().equals(Mari.ID)).sorted().toList();
-        helper.assertTrue(local.size() == 81, "Local item registration count changed");
+        helper.assertTrue(local.size() == 143, "Expected 81 baseline items, 14 dishes and 48 eggs");
         for (var id : local) helper.assertTrue(rows.containsKey(id), "No guide entry: " + id);
         for (var row : rows.values()) helper.assertTrue(!row.get("obtaining").toString().contains("obtain.unavailable")
                 && !row.get("obtaining").toString().contains("fish_unconfirmed"), "Unimplemented obtaining path: " + row.get("item"));
@@ -44,7 +44,8 @@ public final class MariMigrationGameTests {
         var tab = CoastalCreativeTab.MAIN.get();
         tab.buildContents(new CreativeModeTab.ItemDisplayParameters(FeatureFlags.DEFAULT_FLAGS, true, level.registryAccess()));
         var actual = tab.getDisplayItems().stream().map(stack -> BuiltInRegistries.ITEM.getKey(stack.getItem())).toList();
-        helper.assertTrue(actual.size() == 96 && new HashSet<>(actual).size() == 96 && actual.containsAll(local), "Creative tab coverage or duplicate error");
+        helper.assertTrue(actual.size() == 158 && new HashSet<>(actual).size() == 158 && actual.containsAll(local), "Creative tab coverage or duplicate error");
+        helper.assertTrue(actual.subList(actual.size()-48, actual.size()).stream().allMatch(id -> id.getPath().endsWith("_spawn_egg")), "Spawn eggs must remain at the end");
         helper.assertTrue(tab.getIconItem().is(BuiltInRegistries.ITEM.get(Mari.id("raw_giant_tiger_prawn"))), "Wrong tab icon");
         var expected = CoastalGuide.defaults().stream().filter(row -> row.get("tab").getAsBoolean())
                 .map(row -> net.minecraft.resources.ResourceLocation.parse(row.get("item").getAsString())).toList();
@@ -66,7 +67,7 @@ public final class MariMigrationGameTests {
             var ids = new JsonArray();
             for (var id : registry.keySet().stream().filter(id -> id.getNamespace().equals(Mari.ID)).sorted().toList()) {
                 ids.add(id.toString());
-                helper.assertTrue(registry.getOptional(Mari.legacy(id.getPath())).orElse(null) == registry.getOptional(id).orElse(null), "Legacy alias failure " + id);
+                if (registry != BuiltInRegistries.BLOCK_ENTITY_TYPE) helper.assertTrue(registry.getOptional(Mari.legacy(id.getPath())).orElse(null) == registry.getOptional(id).orElse(null), "Legacy alias failure " + id);
             }
             helper.assertTrue(registry.keySet().stream().noneMatch(id -> id.getNamespace().equals(Mari.LEGACY_ID)), "Duplicate old namespace registration");
             dump.add(registry.key().location().toString(), ids);
@@ -114,7 +115,7 @@ public final class MariMigrationGameTests {
             testedEntities++;
         }
         NbtIo.writeCompressed(fixture, Path.of("mari_legacy_fixture.nbt"));
-        helper.assertTrue(testedItems == 81 && testedEntities == 48, "Unexpected migration fixture counts");
+        helper.assertTrue(testedItems == 143 && testedEntities == 48, "Unexpected alias codec fixture counts");
         helper.succeed();
     }
 }

@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ],
+  "parent": "flavor_immersed_daily_argo:four_feeds",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:river_silt"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.silt_abalone.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.silt_abalone.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "place_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "flavor_immersed_daily_argo:river_silt"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "item_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:raw_abalone"
+          }
+        ]
+      }
+    }
+  }
+}

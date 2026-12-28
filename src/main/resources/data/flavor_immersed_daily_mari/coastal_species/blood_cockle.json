@@ -3,6 +3,7 @@
   "ingredient": "flavor_immersed_daily_mari:raw_blood_cockle",
   "static": true,
   "harvest": "shovel",
+  "burrow_waters": ["warm"],
   "food_category": "flavor_immersed_daily_mari:foods/raw_cockles",
   "spawn": {
     "order": 1050,

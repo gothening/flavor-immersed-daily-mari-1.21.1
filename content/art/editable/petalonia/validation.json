@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "hard_failures": [],
+  "soft_warnings": [
+    {
+      "code": "subject_touches_border",
+      "message": "visible subject touches the image border"
+    },
+    {
+      "code": "small_clusters",
+      "message": "4 clusters are below minimum size"
+    }
+  ],
+  "metrics": {
+    "visible_colors": 3,
+    "counted_colors": 3,
+    "palette": [
+      "#563921",
+      "#B78838",
+      "#E3B954"
+    ],
+    "alpha_values": [
+      0,
+      255
+    ],
+    "coverage": 0.640625,
+    "components": 61
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "4.1 Hidden Habitats",
+  "category": "flavor_immersed_daily_mari:chapter_4",
+  "sortnum": 6,
+  "icon": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_afdf07fe1162",
+      "copy0": "Other creatures may$(br)appear on rocks, in$(br)shallows, on mudflats$(br)or near caves. Each$(br)habitat rewards$(br)another visit.",
+      "copy1": "Buried shellfish ·$(br)Look for air holes in$(br)seaweed sand."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_d3cc25cc9771",
+      "slot0": "flavor_immersed_daily_argo:raw_razor_clam",
+      "copy0": "Bamboo razor$(br)clam$(br)Beneath the sand.",
+      "slot1": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+      "copy1": "Chinese razor$(br)clam$(br)Burrows in sand.",
+      "slot2": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+      "copy2": "Asiatic hard clam$(br)Under air holes.",
+      "slot3": "flavor_immersed_daily_argo:raw_clam",
+      "copy3": "Manila clam$(br)In the sand."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_bbba891b4507",
+      "slot0": "flavor_immersed_daily_mari:raw_white_hard_clam",
+      "copy0": "White hard clam$(br)Buried in sand.",
+      "slot1": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "copy1": "Arctic surf clam$(br)Cold coastal sand.",
+      "slot2": "flavor_immersed_daily_mari:raw_blood_cockle",
+      "copy2": "Blood cockle$(br)Below the$(br)surface.",
+      "slot3": "flavor_immersed_daily_mari:raw_geoduck",
+      "copy3": "Geoduck$(br)Burrows in sand."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_d9de5ff84c51",
+      "copy0": "Lobsters live$(br)naturally only in reef$(br)caves.",
+      "slot1": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+      "copy1": "Japanese spiny$(br)lobster$(br)Check for$(br)antennae."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_f0f66067ffeb",
+      "slot0": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+      "copy0": "Ornate spiny$(br)lobster$(br)In reef caves.",
+      "slot1": "flavor_immersed_daily_mari:raw_slipper_lobster",
+      "copy1": "Slipper lobster$(br)Shelters in caves.",
+      "slot2": "flavor_immersed_daily_argo:raw_lobster",
+      "copy2": "Common lobster$(br)Check cave$(br)mouths."
+    }
+  ]
+}

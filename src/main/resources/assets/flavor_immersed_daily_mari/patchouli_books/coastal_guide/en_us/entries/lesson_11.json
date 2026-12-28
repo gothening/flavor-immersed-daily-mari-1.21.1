@@ -1,0 +1,48 @@
+{
+  "name": "5.3 Seaweed in Color",
+  "category": "flavor_immersed_daily_mari:chapter_5",
+  "sortnum": 10,
+  "icon": "flavor_immersed_daily_mari:laver",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_161c94f8c6dc",
+      "copy0": "Algae of many shapes$(br)grow on shoals and in$(br)shallow seas.",
+      "slot1": "flavor_immersed_daily_mari:sea_lettuce",
+      "copy1": "Sea Lettuce$(br)Broad green$(br)folds.",
+      "slot2": "flavor_immersed_daily_mari:green_tide_algae",
+      "copy2": "Green Tide Algae$(br)Tangled green$(br)threads.",
+      "slot3": "flavor_immersed_daily_mari:green_laver",
+      "copy3": "Green Laver$(br)Curled green film.",
+      "slot4": "flavor_immersed_daily_mari:laver",
+      "copy4": "Laver$(br)Thin purple$(br)sheets."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_2e358b097f1a",
+      "slot0": "flavor_immersed_daily_mari:funori",
+      "copy0": "Funori$(br)Fine red sprays.",
+      "slot1": "flavor_immersed_daily_mari:agar_seaweed",
+      "copy1": "Agar Seaweed$(br)Rust-red$(br)branchlets.",
+      "slot2": "flavor_immersed_daily_mari:thunberg_sargassum",
+      "copy2": "Thunberg$(br)Sargassum$(br)Leafy brown$(br)stems.",
+      "slot3": "flavor_immersed_daily_mari:brown_bubble_algae",
+      "copy3": "Brown Bubble$(br)Algae$(br)Round amber$(br)sacs."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_ffb91475485d",
+      "slot0": "flavor_immersed_daily_mari:petalonia",
+      "copy0": "Petalonia$(br)Curved tan$(br)ribbons.",
+      "slot1": "flavor_immersed_daily_mari:coralline_algae",
+      "copy1": "Coralline Algae$(br)Jointed pink$(br)branches.",
+      "slot2": "flavor_immersed_daily_mari:chondrus",
+      "copy2": "Chondrus$(br)Forked flat$(br)blades.",
+      "slot3": "flavor_immersed_daily_mari:feather_algae",
+      "copy3": "Feather Algae$(br)Feathery$(br)branches."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_ec5d42fce939",
+      "copy0": "Use shears to$(br)harvest algae intact.$(br)Bare hands yield$(br)nothing.",
+      "copy1": "Algae attach to$(br)different block faces$(br)and spread with bone$(br)meal.",
+      "copy2": "Some algae become$(br)separate cooking$(br)ingredients. Plants$(br)and ingredients have$(br)different uses. Check$(br)recipes for$(br)processing methods."
+    }
+  ]
+}

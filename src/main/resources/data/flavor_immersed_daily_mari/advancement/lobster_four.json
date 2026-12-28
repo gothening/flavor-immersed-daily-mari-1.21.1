@@ -1,0 +1,60 @@
+{
+  "parent": "flavor_immersed_daily_mari:tide_listener",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.lobster_four.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.lobster_four.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "lobster_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_argo:raw_lobster"
+          }
+        ]
+      }
+    },
+    "lobster_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster"
+          }
+        ]
+      }
+    },
+    "lobster_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster"
+          }
+        ]
+      }
+    },
+    "lobster_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:raw_slipper_lobster"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -3,6 +3,7 @@
   "ingredient": "flavor_immersed_daily_mari:raw_geoduck",
   "static": true,
   "harvest": "shovel",
+  "burrow_waters": ["cold", "temperate"],
   "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
   "spawn": {
     "order": 1051,

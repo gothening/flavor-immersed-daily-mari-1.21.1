@@ -4,6 +4,7 @@
   "reuse_upstream": false,
   "static": true,
   "harvest": "shovel",
+  "burrow_waters": ["temperate", "warm"],
   "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
   "spawn": {
     "order": 10,

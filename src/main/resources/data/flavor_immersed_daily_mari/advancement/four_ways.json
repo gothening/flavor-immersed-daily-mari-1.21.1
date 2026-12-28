@@ -1,0 +1,52 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:steamed_garlic_oyster"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.four_ways.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.four_ways.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "steam": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:steamed_garlic_oyster"
+        }
+      }
+    },
+    "stir_fry": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:flash_fried_razor_clam"
+        }
+      }
+    },
+    "boil": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:clam_tofu_soup"
+        }
+      }
+    },
+    "roast": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_argo:roast_oyster"
+        }
+      }
+    }
+  }
+}

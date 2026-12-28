@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/glow_lichen",
+  "textures": {
+    "glow_lichen": "flavor_immersed_daily_mari:block/green_laver",
+    "particle": "flavor_immersed_daily_mari:block/green_laver"
+  },
+  "render_type": "minecraft:cutout"
+}

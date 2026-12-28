@@ -1,0 +1,9 @@
+{
+  "biomes": {
+    "add": [
+      "minecraft:stony_shore",
+      "minecraft:mangrove_swamp",
+      "flavor_immersed_daily_mari:shoal"
+    ]
+  }
+}

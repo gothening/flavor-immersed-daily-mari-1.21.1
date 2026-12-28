@@ -1,0 +1,10 @@
+{
+  "name": "item.flavor_immersed_daily_mari.coastal_guide",
+  "landing_text": "guide.flavor_immersed_daily_mari.landing",
+  "model": "flavor_immersed_daily_mari:coastal_guide",
+  "dont_generate_book": true,
+  "custom_book_item": "flavor_immersed_daily_mari:coastal_guide",
+  "use_resource_pack": true,
+  "show_progress": false,
+  "version": 0
+}

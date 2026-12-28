@@ -1,0 +1,20 @@
+{
+  "name": "3.3 不要惊扰它们",
+  "category": "flavor_immersed_daily_mari:chapter_3",
+  "sortnum": 5,
+  "icon": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "scale": 1.0,
+      "text": "受击后可能完全缩藏，到次日清晨才探身。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "flavor_immersed_daily_mari:blue_swimming_crab",
+      "scale": 1.0,
+      "text": "螃蟹受击会加速逃跑。直接用赶海钳更方便。"
+    }
+  ]
+}

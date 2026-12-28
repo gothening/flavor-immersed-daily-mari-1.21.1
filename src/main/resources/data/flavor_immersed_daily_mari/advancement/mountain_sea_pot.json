@@ -1,0 +1,28 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:abalone_chicken_stew"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.mountain_sea_pot.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.mountain_sea_pot.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:abalone_chicken_stew"
+        }
+      }
+    }
+  }
+}

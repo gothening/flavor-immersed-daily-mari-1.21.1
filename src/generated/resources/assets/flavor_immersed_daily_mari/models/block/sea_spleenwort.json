@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "flavor_immersed_daily_mari:block/sea_spleenwort",
+    "particle": "flavor_immersed_daily_mari:block/sea_spleenwort"
+  },
+  "render_type": "minecraft:cutout"
+}

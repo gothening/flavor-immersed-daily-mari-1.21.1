@@ -18,7 +18,8 @@
     "collection": {
       "H": "empty_hand",
       "N": "net",
-      "D": "shovel"
+      "D": "shovel",
+      "T": "tongs"
     },
     "reuse_status": {
       "E": "existing_entity_clue",
@@ -866,7 +867,7 @@
         "M"
       ],
       "substrate": "湿沙或浅水沙底",
-      "collection": "N",
+      "collection": "T",
       "weight": 65,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：宽菱形甲、末对桨足",
@@ -913,7 +914,7 @@
         "W"
       ],
       "substrate": "泥滩及浅水",
-      "collection": "N",
+      "collection": "T",
       "weight": 45,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：青褐宽甲、粗大双螯",
@@ -959,7 +960,7 @@
         "C"
       ],
       "substrate": "近岸水下岩沙底",
-      "collection": "N",
+      "collection": "T",
       "weight": 15,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：优先复用FIDA模型，长足、甲面棘",
@@ -1006,7 +1007,7 @@
         "C"
       ],
       "substrate": "近岸岩沙底",
-      "collection": "N",
+      "collection": "T",
       "weight": 40,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：优先复用FIDA模型，圆宽甲、深色螯尖",
@@ -1052,7 +1053,7 @@
         "C"
       ],
       "substrate": "近岸水下底层",
-      "collection": "N",
+      "collection": "T",
       "weight": 20,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：小圆甲、细长足",
@@ -1086,7 +1087,7 @@
         "W"
       ],
       "substrate": "海岸干沙及邻近陆地",
-      "collection": "N",
+      "collection": "T",
       "weight": 8,
       "food_tag": null,
       "model": "C：厚重深蓝褐甲、粗螯，不配置食材",
@@ -1120,7 +1121,7 @@
         "M"
       ],
       "substrate": "湿沙及露出泥滩",
-      "collection": "N",
+      "collection": "T",
       "weight": 80,
       "food_tag": null,
       "model": "C：单侧大螯、小型甲壳",
@@ -1155,7 +1156,7 @@
         "W"
       ],
       "substrate": "海岸沙石",
-      "collection": "N",
+      "collection": "T",
       "weight": 75,
       "food_tag": null,
       "model": "C：螺壳、外露螯足；归类为甲壳类",
@@ -1189,7 +1190,7 @@
         "W"
       ],
       "substrate": "近岸浅水沙底",
-      "collection": "N",
+      "collection": "T",
       "weight": 40,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：蓝色斑纹、宽甲、桨足",
@@ -1225,7 +1226,7 @@
         "W"
       ],
       "substrate": "近岸水下岩底，待原种核定",
-      "collection": "N",
+      "collection": "T",
       "weight": 25,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "model": "L：复用FIDA模型和动画，原种身份待核",
@@ -1272,7 +1273,7 @@
         "C"
       ],
       "substrate": "水下礁石",
-      "collection": "N",
+      "collection": "T",
       "weight": 18,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "model": "L：深蓝体色、粗大双螯",
@@ -1307,7 +1308,7 @@
         "W"
       ],
       "substrate": "浅水礁石",
-      "collection": "N",
+      "collection": "T",
       "weight": 25,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "model": "L：无大螯、长触角、棕红体色",
@@ -1342,7 +1343,7 @@
         "W"
       ],
       "substrate": "浅水礁石",
-      "collection": "N",
+      "collection": "T",
       "weight": 10,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "model": "L：蓝绿黄斑纹、长触角",
@@ -1377,7 +1378,7 @@
         "W"
       ],
       "substrate": "水下沙岩底",
-      "collection": "N",
+      "collection": "T",
       "weight": 25,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_lobsters",
       "model": "L：扁宽体、片状触角，无大螯",
@@ -2005,7 +2006,7 @@
         "M"
       ],
       "substrate": "河口低盐水域及泥底，附属生成未排期",
-      "collection": "N",
+      "collection": "T",
       "weight": 30,
       "food_tag": "flavor_immersed_daily_mari:foods/raw_crabs",
       "model": "C：复用 FIDA 大闸蟹模型、绒螯与行走动画",

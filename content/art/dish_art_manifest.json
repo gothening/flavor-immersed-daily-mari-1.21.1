@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "sea_anemone_soup",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\seafood_mushroom_soup.png",
+    "source_sha256": "84d5f3b6aa5f472f31612c4a308a16a8ffd1039380e9d63a45a2a1d5ad9c48a8",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_anemone_soup.png",
+    "sha256": "b3ec6f185c9ce058367fbf0e33c4e2a7022ed0f375c295e313030a21b2716215",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 28,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "42 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 28,
+        "counted_colors": 28,
+        "palette": [
+          "#330F00",
+          "#483E31",
+          "#513709",
+          "#571B2B",
+          "#6B5F50",
+          "#6C4B0F",
+          "#6F4D0F",
+          "#7A2936",
+          "#7A2937",
+          "#93743A",
+          "#973441",
+          "#993542",
+          "#9B3743",
+          "#A6874B",
+          "#A94149",
+          "#AC434B",
+          "#AC5A4A",
+          "#BC5052",
+          "#C58135",
+          "#CB5B59",
+          "#DA6660",
+          "#DB6861",
+          "#E19A4A",
+          "#E57C6D",
+          "#E77F70",
+          "#F8A185",
+          "#FBA789",
+          "#FFB08E"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.453125,
+        "components": 68
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 46
+  },
+  {
+    "id": "stir_fried_sea_anemone",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\seafood_tempura.png",
+    "source_sha256": "6da320bb5f60a1504bae125fec9b8dbf0b37bd82d2adb4598975eee0f3cabeb7",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\stir_fried_sea_anemone.png",
+    "sha256": "9673f48c589c9150263c9133554c48f107e0cbc202812c90927a20a4aaf1ff94",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 30,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "68 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 30,
+        "counted_colors": 30,
+        "palette": [
+          "#333820",
+          "#3F4B27",
+          "#44522A",
+          "#516633",
+          "#576F36",
+          "#627839",
+          "#798C40",
+          "#7C463B",
+          "#855B41",
+          "#859644",
+          "#88503C",
+          "#8E5238",
+          "#92A148",
+          "#9CA74F",
+          "#A66A3E",
+          "#A6AE56",
+          "#A97A48",
+          "#B1B55D",
+          "#B3723F",
+          "#B5B85F",
+          "#B77B42",
+          "#B87534",
+          "#CE974B",
+          "#D7993B",
+          "#DBBD70",
+          "#E0D37C",
+          "#EAB656",
+          "#EDC668",
+          "#EEBF4C",
+          "#F1CA55"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.63671875,
+        "components": 105
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 54
+  },
+  {
+    "id": "sea_anemone_tempura",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\seafood_tempura.png",
+    "source_sha256": "6da320bb5f60a1504bae125fec9b8dbf0b37bd82d2adb4598975eee0f3cabeb7",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_anemone_tempura.png",
+    "sha256": "3a66dd23248b0d87dcb86d1f1f2bc8b1ac3010580daf839cd03cff9bff486333",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 33,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "69 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 33,
+        "counted_colors": 33,
+        "palette": [
+          "#76341A",
+          "#7C463B",
+          "#823C1C",
+          "#855B41",
+          "#88503C",
+          "#8B421E",
+          "#8E5238",
+          "#93471F",
+          "#A66A3E",
+          "#A95623",
+          "#A97A48",
+          "#AC5824",
+          "#B35C25",
+          "#B3723F",
+          "#B77B42",
+          "#B87534",
+          "#BD682A",
+          "#CE974B",
+          "#D08133",
+          "#D7993B",
+          "#DB8E38",
+          "#DBBD70",
+          "#E69C3D",
+          "#E9A445",
+          "#EAB656",
+          "#EBA84A",
+          "#EDAC4D",
+          "#EDC668",
+          "#EEBF4C",
+          "#F0B556",
+          "#F1B859",
+          "#F1CA55",
+          "#FFD97B"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.63671875,
+        "components": 107
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 64
+  },
+  {
+    "id": "sea_squirt_sashimi",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\abalone_sashimi.png",
+    "source_sha256": "ed443ac1831db03ece0fa6dac5b433e7d71350a9fffa679c9e2f406e8aead6c4",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_squirt_sashimi.png",
+    "sha256": "1a0e2c9cacea027912883b321e50d20b8485346b8cef6c168858e1357161dad4",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 29,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "56 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 29,
+        "counted_colors": 29,
+        "palette": [
+          "#47A50E",
+          "#58813E",
+          "#6D7D77",
+          "#716B56",
+          "#72817C",
+          "#736751",
+          "#74211A",
+          "#78231B",
+          "#798884",
+          "#87B16D",
+          "#94A19F",
+          "#A03320",
+          "#A13420",
+          "#ABA27E",
+          "#B0DB97",
+          "#B8C3C1",
+          "#BA3E24",
+          "#C84D2C",
+          "#C94E2C",
+          "#CA502D",
+          "#CBD8D5",
+          "#D4CDA7",
+          "#D9DFDF",
+          "#E5E5E5",
+          "#EB7340",
+          "#F0854D",
+          "#F0874F",
+          "#FCAF6D",
+          "#FFBB76"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.578125,
+        "components": 88
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 58
+  },
+  {
+    "id": "sea_squirt_salad",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\abalone_sashimi.png",
+    "source_sha256": "ed443ac1831db03ece0fa6dac5b433e7d71350a9fffa679c9e2f406e8aead6c4",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_squirt_salad.png",
+    "sha256": "78a22867341f78af77407a1fec53339050792e3f8088c53e23568fcee64f1ff4",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 30,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "65 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 30,
+        "counted_colors": 30,
+        "palette": [
+          "#274A24",
+          "#47A50E",
+          "#4D7D2D",
+          "#58813E",
+          "#6D7D77",
+          "#716B56",
+          "#72817C",
+          "#736751",
+          "#798884",
+          "#7C271D",
+          "#81291E",
+          "#87B16D",
+          "#89AC4C",
+          "#94A19F",
+          "#ABA27E",
+          "#B03F25",
+          "#B0DB97",
+          "#B8C3C1",
+          "#CBD8D5",
+          "#CD4C2A",
+          "#D4CDA7",
+          "#D95D33",
+          "#D95E33",
+          "#D9DFDF",
+          "#E5E5E5",
+          "#F58848",
+          "#F79855",
+          "#F89A57",
+          "#FDBF75",
+          "#FFCA7E"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.578125,
+        "components": 94
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 58
+  },
+  {
+    "id": "braised_sea_squirt",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\steamed_sea_pineapple.png",
+    "source_sha256": "a78173506c89ec3bdcc7b1fbe4a10c198e3518800b31c26474bd4c88708bfae1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\braised_sea_squirt.png",
+    "sha256": "8f71538d502f10a32719812cc84cdc9246dff7b543ba432fa75c4dde8b8a7ee2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 32,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "77 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 32,
+        "counted_colors": 32,
+        "palette": [
+          "#274A24",
+          "#3C1D24",
+          "#4D7D2D",
+          "#552024",
+          "#591915",
+          "#6D2017",
+          "#79362B",
+          "#7D2619",
+          "#84272A",
+          "#873D3E",
+          "#89AC4C",
+          "#8A2B1A",
+          "#902D1B",
+          "#922E1B",
+          "#9C351D",
+          "#A14C3F",
+          "#A2391E",
+          "#AC4020",
+          "#AF352D",
+          "#B14321",
+          "#BC5F40",
+          "#CB5526",
+          "#CC5526",
+          "#D27847",
+          "#D54B2D",
+          "#E17539",
+          "#E47A3C",
+          "#E49857",
+          "#EF6A32",
+          "#F7974D",
+          "#FF9348",
+          "#FFC16B"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.48828125,
+        "components": 95
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 63
+  },
+  {
+    "id": "barnacle_soup",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\clam_tofu_soup.png",
+    "source_sha256": "82dd2da85ff8305b4deb98d5e0fca1893160f47a8b0d725854672af4e26c7e1c",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\barnacle_soup.png",
+    "sha256": "c331c6bba3271080e21078da7e33294eed741238becdbf6b047de42d7daf8f9b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 33,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "48 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 33,
+        "counted_colors": 33,
+        "palette": [
+          "#330F00",
+          "#355F3C",
+          "#4C453E",
+          "#513709",
+          "#5E554A",
+          "#665D50",
+          "#6C4B0F",
+          "#6F4D0F",
+          "#726958",
+          "#7F7561",
+          "#827763",
+          "#93743A",
+          "#9DBD4D",
+          "#A6874B",
+          "#A89A7E",
+          "#B2A486",
+          "#BFDB77",
+          "#C5B593",
+          "#CBD2B8",
+          "#CCBB98",
+          "#D2C19D",
+          "#E7D4AD",
+          "#E8D5AE",
+          "#EAD7AF",
+          "#F1DDB5",
+          "#F4FFD9",
+          "#F5E0B7",
+          "#F5E1B7",
+          "#F5E1B8",
+          "#FAE5BB",
+          "#FEE9BD",
+          "#FEE9BE",
+          "#FFEABF"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.453125,
+        "components": 73
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 46
+  },
+  {
+    "id": "steamed_barnacle",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\steamed_abalone.png",
+    "source_sha256": "18a8b266d207f3f1f5594e8cca886ee5368cefd53fb3723301bdad8202d44936",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\steamed_barnacle.png",
+    "sha256": "233af4b5aed7841ec71c07c84446e53310de3b0c044a668b132104392af57e7c",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 58,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "72 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 58,
+        "counted_colors": 58,
+        "palette": [
+          "#3F3217",
+          "#413D2A",
+          "#4E4229",
+          "#524036",
+          "#5A4C31",
+          "#5C5744",
+          "#5E5038",
+          "#603C0C",
+          "#654F40",
+          "#695A42",
+          "#6C6856",
+          "#6D5645",
+          "#6D624A",
+          "#6F2F00",
+          "#724D1B",
+          "#724D1C",
+          "#735A48",
+          "#745B48",
+          "#775E4A",
+          "#7A604C",
+          "#7D624D",
+          "#815F37",
+          "#82633B",
+          "#836751",
+          "#846851",
+          "#883D0F",
+          "#886231",
+          "#8A3E10",
+          "#8D6F55",
+          "#8D6F56",
+          "#906A57",
+          "#907258",
+          "#95775C",
+          "#9C7E61",
+          "#A08264",
+          "#A57B61",
+          "#A68868",
+          "#A78969",
+          "#AA8C6B",
+          "#AE4C22",
+          "#AF8068",
+          "#B14B23",
+          "#B39571",
+          "#B79974",
+          "#B85D3B",
+          "#BA9C77",
+          "#BB9D77",
+          "#BC9E77",
+          "#CA7A5C",
+          "#CA7C5A",
+          "#CAAC82",
+          "#CCAF84",
+          "#CDB085",
+          "#E0BD9B",
+          "#E9CDA1",
+          "#F5DAAD",
+          "#FBE0B3",
+          "#FBE7C5"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.56640625,
+        "components": 94
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 63
+  },
+  {
+    "id": "grilled_sea_urchin",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_purple_sea_urchin.png",
+    "source_sha256": "f00545e33b5a79e90b04ed5a33bb59d53abefc5005bc741cb7669e6f80b0a9b3",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\grilled_sea_urchin.png",
+    "sha256": "97d8dd78848f30c12dfb49c513d1dc8831b5fa4a60e55197e40fae799c27d835",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 14,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "44 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 14,
+        "counted_colors": 14,
+        "palette": [
+          "#201823",
+          "#241A25",
+          "#271D28",
+          "#2D202C",
+          "#342531",
+          "#392834",
+          "#3F2B33",
+          "#513432",
+          "#533532",
+          "#694330",
+          "#83552F",
+          "#AC4810",
+          "#EB841B",
+          "#FFCC50"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.66796875,
+        "components": 73
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 171
+  },
+  {
+    "id": "sea_urchin_steamed_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\sea_urchin_rice.png",
+    "source_sha256": "5e8c3efe152e2b84808249856ff96a7c5be5e5026862ba89cf47124e6aaf9e98",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_urchin_steamed_egg.png",
+    "sha256": "fd10a1aedf187c8a5e27fb0ce701e9872d29a9ea371d36821bc7fc8631aaa42c",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 56,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "78 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 56,
+        "counted_colors": 56,
+        "palette": [
+          "#274A24",
+          "#330F00",
+          "#355F3C",
+          "#4D7D2D",
+          "#513709",
+          "#581B11",
+          "#621F00",
+          "#6C4B0F",
+          "#6F4D0F",
+          "#713616",
+          "#713716",
+          "#723716",
+          "#793605",
+          "#864515",
+          "#895A1F",
+          "#89AC4C",
+          "#8A5B1F",
+          "#8B4210",
+          "#915735",
+          "#915736",
+          "#924E2C",
+          "#93743A",
+          "#996926",
+          "#9A6A27",
+          "#A16A4B",
+          "#A16A4C",
+          "#A6874B",
+          "#A86640",
+          "#AD7B2F",
+          "#AE7C30",
+          "#B18165",
+          "#B18265",
+          "#B28E77",
+          "#B78161",
+          "#BE947B",
+          "#BF947B",
+          "#C5A089",
+          "#C6A189",
+          "#C7933C",
+          "#C9973F",
+          "#CC9A42",
+          "#D19F46",
+          "#D1A046",
+          "#D5A44A",
+          "#D87B19",
+          "#DFB053",
+          "#E0B154",
+          "#E2B355",
+          "#E8BB5C",
+          "#E9BC5C",
+          "#EEC6AE",
+          "#F0C565",
+          "#F1C668",
+          "#F4CF76",
+          "#FFB836",
+          "#FFDF77"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.57421875,
+        "components": 103
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 48
+  },
+  {
+    "id": "coconut_crab_curry",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\sea_urchin_rice.png",
+    "source_sha256": "5e8c3efe152e2b84808249856ff96a7c5be5e5026862ba89cf47124e6aaf9e98",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\coconut_crab_curry.png",
+    "sha256": "f395fd9be9c228f0e1396dc941123d0651207e826760e0c1b3bdb404dffb1b1d",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 54,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "76 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 54,
+        "counted_colors": 54,
+        "palette": [
+          "#274A24",
+          "#330F00",
+          "#355F3C",
+          "#4D7D2D",
+          "#513709",
+          "#581B11",
+          "#621F00",
+          "#6C4B0F",
+          "#6F4D0F",
+          "#713616",
+          "#713716",
+          "#723716",
+          "#763B19",
+          "#793605",
+          "#864515",
+          "#89AC4C",
+          "#8B481C",
+          "#8C4129",
+          "#8C481C",
+          "#915735",
+          "#915736",
+          "#924E2C",
+          "#93743A",
+          "#A16A4B",
+          "#A16A4C",
+          "#A55A21",
+          "#A6874B",
+          "#A86640",
+          "#A95D22",
+          "#AC6123",
+          "#B18165",
+          "#B18265",
+          "#B26625",
+          "#B28E77",
+          "#B36725",
+          "#B76B26",
+          "#B78161",
+          "#BE947B",
+          "#BF947B",
+          "#C27529",
+          "#C3762A",
+          "#C4782A",
+          "#C5A089",
+          "#C6792A",
+          "#C6A189",
+          "#CA6B39",
+          "#CF812D",
+          "#D98C31",
+          "#DA8E33",
+          "#E39B3C",
+          "#E8A442",
+          "#EEC6AE",
+          "#F9A65B",
+          "#FABF55"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.57421875,
+        "components": 101
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 48
+  },
+  {
+    "id": "crispy_fiddler_crab",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\typhoon_shelter_crab.png",
+    "source_sha256": "dbe474daca8c1704b71fbc30da5f7af4b0f9473b7fe8d2d7d3cfe507c06931e9",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\crispy_fiddler_crab.png",
+    "sha256": "e82d9c301c79d8aac724d43d534c494cc58d2a526fb61d3d49f9f6478c74895d",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 45,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "59 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 45,
+        "counted_colors": 45,
+        "palette": [
+          "#405978",
+          "#536A85",
+          "#592A07",
+          "#632712",
+          "#672912",
+          "#732F14",
+          "#798B9F",
+          "#7A2604",
+          "#7F3615",
+          "#7F3616",
+          "#803308",
+          "#8B4E23",
+          "#8F3E0F",
+          "#903E0F",
+          "#9B4418",
+          "#A24819",
+          "#A34813",
+          "#A34917",
+          "#AA4D19",
+          "#AB4D19",
+          "#AE4C14",
+          "#B2411E",
+          "#B5571E",
+          "#B8591E",
+          "#BA5116",
+          "#C26121",
+          "#C36221",
+          "#C37338",
+          "#CA5E25",
+          "#CD562A",
+          "#D05C19",
+          "#D67026",
+          "#DB7427",
+          "#DB7950",
+          "#DD682A",
+          "#E38331",
+          "#E76D2C",
+          "#E79E59",
+          "#E98031",
+          "#EB8132",
+          "#EC7233",
+          "#EF9B40",
+          "#F37A3C",
+          "#F78042",
+          "#FFB953"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.70703125,
+        "components": 92
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 61
+  },
+  {
+    "id": "mantis_shrimp_tempura",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\seafood_tempura.png",
+    "source_sha256": "6da320bb5f60a1504bae125fec9b8dbf0b37bd82d2adb4598975eee0f3cabeb7",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\mantis_shrimp_tempura.png",
+    "sha256": "350bf7a0f24ddd903cbd42abd9976525558aee0306a1a386c80ad884bba65679",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 33,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "70 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 33,
+        "counted_colors": 33,
+        "palette": [
+          "#72381A",
+          "#7C463B",
+          "#7E411D",
+          "#855B41",
+          "#86471F",
+          "#88503C",
+          "#8E4D21",
+          "#8E5238",
+          "#A45E26",
+          "#A66A3E",
+          "#A76026",
+          "#A97A48",
+          "#AE6528",
+          "#B3723F",
+          "#B77B42",
+          "#B87534",
+          "#CA8538",
+          "#CA8539",
+          "#CE974B",
+          "#D5913F",
+          "#D7993B",
+          "#DBBD70",
+          "#DF9D45",
+          "#E3A54D",
+          "#E5A953",
+          "#E7AD57",
+          "#EAB656",
+          "#ECB660",
+          "#EDB963",
+          "#EDC668",
+          "#EEBF4C",
+          "#F1CA55",
+          "#FFDA88"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.63671875,
+        "components": 108
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 66
+  },
+  {
+    "id": "salt_pepper_mantis_shrimp",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\black_pepper_shrimp.png",
+    "source_sha256": "f38604b75faf34a26d12924b31cc271344996b39eb8ff630ac143a6c6adffb64",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\salt_pepper_mantis_shrimp.png",
+    "sha256": "4559738e962d1a358f1f2969ce899dc38d8a1c1b1dee659e5c7d39cb1cc06878",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 33,
+    "notes": "Preserved mature container/outline clusters; separately mapped core food material ramp with source-color lightness ordering; bounded species, garnish and cooking-state edits.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "54 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 33,
+        "counted_colors": 33,
+        "palette": [
+          "#405978",
+          "#413026",
+          "#536A85",
+          "#642E1F",
+          "#662F20",
+          "#673020",
+          "#783924",
+          "#798B9F",
+          "#7D3C25",
+          "#833F27",
+          "#854127",
+          "#964A2C",
+          "#9A4C2D",
+          "#9D4E2D",
+          "#A05E47",
+          "#A3512F",
+          "#B25E37",
+          "#B66239",
+          "#B6C7D9",
+          "#BC7858",
+          "#CA7545",
+          "#D07A48",
+          "#D17B49",
+          "#D69E78",
+          "#D7814C",
+          "#DB844E",
+          "#E18F58",
+          "#E1F4FF",
+          "#E3B68D",
+          "#E69860",
+          "#EDD8AB",
+          "#FFC98B",
+          "#FFFFFF"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.53515625,
+        "components": 81
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "changed_visible_pixels": 50
+  }
+]

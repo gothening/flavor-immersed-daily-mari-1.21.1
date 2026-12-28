@@ -1,0 +1,28 @@
+{
+  "name": "5.1 Living Sand",
+  "category": "flavor_immersed_daily_mari:chapter_5",
+  "sortnum": 8,
+  "icon": "flavor_immersed_daily_mari:seaweed_sand",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_6caf96dfda7f",
+      "slot0": "flavor_immersed_daily_mari:seaweed_sand",
+      "copy0": "Seaweed Sand$(br)Green algae$(br)cover this common$(br)shoal sand.",
+      "slot1": "flavor_immersed_daily_mari:seaweed_sand_with_air_hole",
+      "copy1": "Seaweed Sand with$(br)Air Holes$(br)Air holes hint at$(br)shellfish. Dig with$(br)a shovel.",
+      "slot2": "flavor_immersed_daily_mari:seaweed_dirt",
+      "copy2": "Seaweed Dirt$(br)Grows on damp$(br)shores and$(br)shallow beds.$(br)Harvest with Silk$(br)Touch."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_8429e3809633",
+      "copy0": "Look in knee-deep$(br)coastal water. Marine$(br)life returns to$(br)suitable seaweed sand$(br)and dirt over time.",
+      "copy1": "Sand spreads only$(br)under still water. A$(br)neighboring source at$(br)the same height and a$(br)source over the$(br)target are required,$(br)even with bone meal."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_92b4031f119c",
+      "copy0": "Cover its growing$(br)surface with blocks$(br)and it slowly turns$(br)back to regular sand.",
+      "copy1": "Seagrass can grow on$(br)it in suitable waters.",
+      "copy2": "It retains most uses$(br)of sand, including$(br)many crafting recipes."
+    }
+  ]
+}

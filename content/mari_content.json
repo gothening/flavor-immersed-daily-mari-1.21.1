@@ -1,0 +1,1950 @@
+{
+  "schema_version": 1,
+  "namespace": "flavor_immersed_daily_mari",
+  "version": "20261213v1",
+  "design_basis": "Explicit fictional M1 implementation decisions, not prior user-approved species food properties",
+  "food_profiles": {
+    "specimen_acorn_barnacle": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_arctic_surf_clam": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_asiatic_hard_clam": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_bay_scallop": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_beadlet_anemone": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_blood_cockle": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_blue_mussel": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_blue_swimming_crab": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_chinese_razor_clam": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_coconut_crab": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_common_starfish": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_fiddler_crab": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_geoduck": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_giant_green_anemone": {
+      "edible": true,
+      "toxic": true,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_giant_tiger_prawn": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_glass_sea_squirt": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_hermit_crab": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_japanese_spiny_lobster": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_kuruma_prawn": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_long_spined_urchin": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_northern_shrimp": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_ornate_spiny_lobster": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_pacific_oyster": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_peacock_mantis_shrimp": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_plumose_anemone": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_purple_sea_urchin": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_red_sea_squirt": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_red_sea_urchin": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_sea_pineapple": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_sea_whelk": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_slate_pencil_urchin": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_slipper_lobster": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_snakelocks_anemone": {
+      "edible": true,
+      "toxic": true,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_snow_crab": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_stalked_sea_squirt": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "specimen_strawberry_anemone": {
+      "edible": false,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_variegated_abalone": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_whiteleg_shrimp": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_white_hard_clam": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "raw_yesso_scallop": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "coastal_cheese": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "white_miso": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 1,
+      "saturation": 0.2,
+      "bowl": false
+    },
+    "unbaked_seafood_pizza": {
+      "edible": true,
+      "toxic": false,
+      "nutrition": 2,
+      "saturation": 0.2,
+      "bowl": false
+    }
+  },
+  "specimens": {
+    "specimen_acorn_barnacle": "flavor_immersed_daily_mari:acorn_barnacle",
+    "specimen_beadlet_anemone": "flavor_immersed_daily_mari:beadlet_anemone",
+    "specimen_coconut_crab": "flavor_immersed_daily_mari:coconut_crab",
+    "specimen_common_starfish": "flavor_immersed_daily_mari:common_starfish",
+    "specimen_fiddler_crab": "flavor_immersed_daily_mari:fiddler_crab",
+    "specimen_giant_green_anemone": "flavor_immersed_daily_mari:giant_green_anemone",
+    "specimen_glass_sea_squirt": "flavor_immersed_daily_mari:glass_sea_squirt",
+    "specimen_hermit_crab": "flavor_immersed_daily_mari:hermit_crab",
+    "specimen_long_spined_urchin": "flavor_immersed_daily_mari:long_spined_urchin",
+    "specimen_peacock_mantis_shrimp": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+    "specimen_plumose_anemone": "flavor_immersed_daily_mari:plumose_anemone",
+    "specimen_red_sea_squirt": "flavor_immersed_daily_mari:red_sea_squirt",
+    "specimen_slate_pencil_urchin": "flavor_immersed_daily_mari:slate_pencil_urchin",
+    "specimen_snakelocks_anemone": "flavor_immersed_daily_mari:snakelocks_anemone",
+    "specimen_stalked_sea_squirt": "flavor_immersed_daily_mari:stalked_sea_squirt",
+    "specimen_strawberry_anemone": "flavor_immersed_daily_mari:strawberry_anemone"
+  },
+  "species_classification": [
+    {
+      "species": "flavor_immersed_daily_mari:acorn_barnacle",
+      "entity": "flavor_immersed_daily_mari:acorn_barnacle",
+      "item": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:arctic_surf_clam",
+      "entity": "flavor_immersed_daily_mari:arctic_surf_clam",
+      "item": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "item": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:bamboo_razor_clam",
+      "entity": "flavor_immersed_daily_mari:bamboo_razor_clam",
+      "item": "flavor_immersed_daily_argo:raw_razor_clam",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:bay_scallop",
+      "entity": "flavor_immersed_daily_mari:bay_scallop",
+      "item": "flavor_immersed_daily_mari:raw_bay_scallop",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:beadlet_anemone",
+      "entity": "flavor_immersed_daily_mari:beadlet_anemone",
+      "item": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:blood_cockle",
+      "entity": "flavor_immersed_daily_mari:blood_cockle",
+      "item": "flavor_immersed_daily_mari:raw_blood_cockle",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:blue_mussel",
+      "entity": "flavor_immersed_daily_mari:blue_mussel",
+      "item": "flavor_immersed_daily_mari:raw_blue_mussel",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:blue_swimming_crab",
+      "entity": "flavor_immersed_daily_mari:blue_swimming_crab",
+      "item": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:brown_crab",
+      "entity": "flavor_immersed_daily_argo:brown_crab",
+      "item": "flavor_immersed_daily_argo:raw_brown_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:chinese_razor_clam",
+      "entity": "flavor_immersed_daily_mari:chinese_razor_clam",
+      "item": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:coconut_crab",
+      "entity": "flavor_immersed_daily_mari:coconut_crab",
+      "item": "flavor_immersed_daily_mari:specimen_coconut_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:common_starfish",
+      "entity": "flavor_immersed_daily_mari:common_starfish",
+      "item": "flavor_immersed_daily_mari:specimen_common_starfish",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:fida_oyster",
+      "entity": "flavor_immersed_daily_mari:fida_oyster",
+      "item": "flavor_immersed_daily_argo:raw_oyster",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:fida_scallop",
+      "entity": "flavor_immersed_daily_mari:fida_scallop",
+      "item": "flavor_immersed_daily_argo:raw_scallop",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:fiddler_crab",
+      "entity": "flavor_immersed_daily_mari:fiddler_crab",
+      "item": "flavor_immersed_daily_mari:specimen_fiddler_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:geoduck",
+      "entity": "flavor_immersed_daily_mari:geoduck",
+      "item": "flavor_immersed_daily_mari:raw_geoduck",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:giant_green_anemone",
+      "entity": "flavor_immersed_daily_mari:giant_green_anemone",
+      "item": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
+      "classification": "toxic_food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": true
+    },
+    {
+      "species": "flavor_immersed_daily_mari:giant_tiger_prawn",
+      "entity": "flavor_immersed_daily_mari:giant_tiger_prawn",
+      "item": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:glass_sea_squirt",
+      "entity": "flavor_immersed_daily_mari:glass_sea_squirt",
+      "item": "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:hairy_crab",
+      "entity": "flavor_immersed_daily_argo:hairy_crab",
+      "item": "flavor_immersed_daily_argo:raw_hairy_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:hermit_crab",
+      "entity": "flavor_immersed_daily_mari:hermit_crab",
+      "item": "flavor_immersed_daily_mari:specimen_hermit_crab",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:horse_dung_urchin",
+      "entity": "flavor_immersed_daily_mari:horse_dung_urchin",
+      "item": "flavor_immersed_daily_argo:raw_sea_urchin",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
+      "entity": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
+      "item": "flavor_immersed_daily_argo:raw_mantis_shrimp",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:japanese_sea_cucumber",
+      "entity": "flavor_immersed_daily_mari:japanese_sea_cucumber",
+      "item": "flavor_immersed_daily_argo:raw_sea_cucumber",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "item": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:king_crab",
+      "entity": "flavor_immersed_daily_argo:king_crab",
+      "item": "flavor_immersed_daily_argo:raw_king_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:kuruma_prawn",
+      "entity": "flavor_immersed_daily_mari:kuruma_prawn",
+      "item": "flavor_immersed_daily_mari:raw_kuruma_prawn",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:lobster",
+      "entity": "flavor_immersed_daily_argo:lobster",
+      "item": "flavor_immersed_daily_argo:raw_lobster",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:long_spined_urchin",
+      "entity": "flavor_immersed_daily_mari:long_spined_urchin",
+      "item": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:manila_clam",
+      "entity": "flavor_immersed_daily_mari:manila_clam",
+      "item": "flavor_immersed_daily_argo:raw_clam",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:mud_crab",
+      "entity": "flavor_immersed_daily_argo:mud_crab",
+      "item": "flavor_immersed_daily_argo:raw_mud_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:northern_shrimp",
+      "entity": "flavor_immersed_daily_mari:northern_shrimp",
+      "item": "flavor_immersed_daily_mari:raw_northern_shrimp",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+      "entity": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+      "item": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:pacific_abalone",
+      "entity": "flavor_immersed_daily_mari:pacific_abalone",
+      "item": "flavor_immersed_daily_argo:raw_abalone",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:pacific_oyster",
+      "entity": "flavor_immersed_daily_mari:pacific_oyster",
+      "item": "flavor_immersed_daily_mari:raw_pacific_oyster",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+      "entity": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+      "item": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:plumose_anemone",
+      "entity": "flavor_immersed_daily_mari:plumose_anemone",
+      "item": "flavor_immersed_daily_mari:specimen_plumose_anemone",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:prawn",
+      "entity": "flavor_immersed_daily_argo:prawn",
+      "item": "flavor_immersed_daily_argo:raw_prawn",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:purple_sea_urchin",
+      "entity": "flavor_immersed_daily_mari:purple_sea_urchin",
+      "item": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:red_sea_squirt",
+      "entity": "flavor_immersed_daily_mari:red_sea_squirt",
+      "item": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:red_sea_urchin",
+      "entity": "flavor_immersed_daily_mari:red_sea_urchin",
+      "item": "flavor_immersed_daily_mari:raw_red_sea_urchin",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:sea_pineapple",
+      "entity": "flavor_immersed_daily_mari:sea_pineapple",
+      "item": "flavor_immersed_daily_mari:raw_sea_pineapple",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:sea_whelk",
+      "entity": "flavor_immersed_daily_mari:sea_whelk",
+      "item": "flavor_immersed_daily_mari:raw_sea_whelk",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:slate_pencil_urchin",
+      "entity": "flavor_immersed_daily_mari:slate_pencil_urchin",
+      "item": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:slipper_lobster",
+      "entity": "flavor_immersed_daily_mari:slipper_lobster",
+      "item": "flavor_immersed_daily_mari:raw_slipper_lobster",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:snakelocks_anemone",
+      "entity": "flavor_immersed_daily_mari:snakelocks_anemone",
+      "item": "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
+      "classification": "toxic_food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": true
+    },
+    {
+      "species": "flavor_immersed_daily_mari:snow_crab",
+      "entity": "flavor_immersed_daily_mari:snow_crab",
+      "item": "flavor_immersed_daily_mari:raw_snow_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:stalked_sea_squirt",
+      "entity": "flavor_immersed_daily_mari:stalked_sea_squirt",
+      "item": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:strawberry_anemone",
+      "entity": "flavor_immersed_daily_mari:strawberry_anemone",
+      "item": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
+      "classification": "ornamental",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": false,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:swimming_crab",
+      "entity": "flavor_immersed_daily_argo:swimming_crab",
+      "item": "flavor_immersed_daily_argo:raw_swimming_crab",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:variegated_abalone",
+      "entity": "flavor_immersed_daily_mari:variegated_abalone",
+      "item": "flavor_immersed_daily_mari:raw_variegated_abalone",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:whiteleg_shrimp",
+      "entity": "flavor_immersed_daily_mari:whiteleg_shrimp",
+      "item": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:white_hard_clam",
+      "entity": "flavor_immersed_daily_mari:white_hard_clam",
+      "item": "flavor_immersed_daily_mari:raw_white_hard_clam",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    },
+    {
+      "species": "flavor_immersed_daily_mari:yesso_scallop",
+      "entity": "flavor_immersed_daily_mari:yesso_scallop",
+      "item": "flavor_immersed_daily_mari:raw_yesso_scallop",
+      "classification": "food",
+      "basis": "M1 fictional gameplay design; not a real-world edibility or toxicity claim",
+      "edible": true,
+      "toxic": false
+    }
+  ],
+  "extra_content": [
+    {
+      "id": "sea_anemone_soup",
+      "zh_cn": "海葵汤",
+      "en_us": "Sea Anemone Soup",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": true,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/safe_anemones"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          },
+          {
+            "item": "flavor_immersed_daily:scallion_2"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:sea_anemone_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 150,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "art": {
+        "reference": "seafood_mushroom_soup",
+        "family": "soup",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_anemone_soup.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "stir_fried_sea_anemone",
+      "zh_cn": "炒海葵",
+      "en_us": "Stir-fried Sea Anemone",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": true,
+      "placeable": false,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:specimen_snakelocks_anemone"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "flash_fried_razor_clam",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/stir_fried_sea_anemone.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "sea_anemone_tempura",
+      "zh_cn": "海葵天妇罗",
+      "en_us": "Sea Anemone Tempura",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": false,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/safe_anemones"
+          },
+          {
+            "item": "flavor_immersed_daily:wheatflour"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:sea_anemone_tempura",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "seafood_tempura",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_anemone_tempura.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "sea_squirt_sashimi",
+      "zh_cn": "海鞘刺身",
+      "en_us": "Sea Squirt Sashimi",
+      "kind": "dish",
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": false,
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_sea_squirts"
+          },
+          {
+            "item": "flavor_immersed_daily:soy"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:sea_squirt_sashimi",
+          "count": 1
+        }
+      },
+      "art": {
+        "reference": "abalone_sashimi",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_squirt_sashimi.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "sea_squirt_salad",
+      "zh_cn": "凉拌海鞘",
+      "en_us": "Sea Squirt Salad",
+      "kind": "dish",
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": false,
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_sea_squirts"
+          },
+          {
+            "item": "flavor_immersed_daily:sesameoil"
+          },
+          {
+            "item": "flavor_immersed_daily:scallion_2"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:sea_squirt_salad",
+          "count": 1
+        }
+      },
+      "art": {
+        "reference": "abalone_sashimi",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_squirt_salad.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "braised_sea_squirt",
+      "zh_cn": "红烧海鞘",
+      "en_us": "Braised Sea Squirt",
+      "kind": "dish",
+      "nutrition": 8,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_sea_squirts"
+          },
+          {
+            "item": "flavor_immersed_daily:soy"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:braised_sea_squirt",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "steamed_sea_pineapple",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/braised_sea_squirt.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "barnacle_soup",
+      "zh_cn": "藤壶汤",
+      "en_us": "Barnacle Soup",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": true,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_barnacles"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:barnacle_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 150,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "art": {
+        "reference": "clam_tofu_soup",
+        "family": "soup",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/barnacle_soup.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "steamed_barnacle",
+      "zh_cn": "清蒸藤壶",
+      "en_us": "Steamed Barnacles",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": false,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_barnacles"
+          },
+          {
+            "item": "flavor_immersed_daily:ginger"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:steamed_barnacle",
+          "count": 1
+        },
+        "appliance": "steambox",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "steamed_abalone",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_barnacle.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "grilled_sea_urchin",
+      "zh_cn": "烤海胆",
+      "en_us": "Grilled Sea Urchin",
+      "kind": "dish",
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": false,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_sea_urchins"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:grilled_sea_urchin",
+          "count": 1
+        },
+        "appliance": "dryer",
+        "cookingTime": 150,
+        "mode": "oven"
+      },
+      "art": {
+        "reference": "sea_urchin_sushi",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/grilled_sea_urchin.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "sea_urchin_steamed_egg",
+      "zh_cn": "海胆蒸蛋",
+      "en_us": "Sea Urchin Steamed Egg",
+      "kind": "dish",
+      "nutrition": 8,
+      "saturation": 0.6,
+      "bowl": true,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_sea_urchins"
+          },
+          {
+            "item": "minecraft:egg"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          },
+          {
+            "item": "minecraft:bowl"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
+          "count": 1
+        },
+        "appliance": "steambox",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "sea_urchin_rice",
+        "family": "bowl",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/sea_urchin_steamed_egg.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "coconut_crab_curry",
+      "zh_cn": "椰子蟹咖喱",
+      "en_us": "Coconut Crab Curry",
+      "kind": "dish",
+      "nutrition": 10,
+      "saturation": 0.65,
+      "bowl": true,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:specimen_coconut_crab"
+          },
+          {
+            "item": "flavor_immersed_daily:curry"
+          },
+          {
+            "item": "flavor_immersed_daily:coconutmeat"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:coconut_crab_curry",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 200,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "art": {
+        "reference": "ginger_scallion_crab",
+        "family": "bowl",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/coconut_crab_curry.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "crispy_fiddler_crab",
+      "zh_cn": "香酥招潮蟹",
+      "en_us": "Crispy Fiddler Crab",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:specimen_fiddler_crab"
+          },
+          {
+            "item": "flavor_immersed_daily:wheatflour"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:crispy_fiddler_crab",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "typhoon_shelter_crab",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/crispy_fiddler_crab.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "mantis_shrimp_tempura",
+      "zh_cn": "虾蛄天妇罗",
+      "en_us": "Mantis Shrimp Tempura",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_mantis_shrimps"
+          },
+          {
+            "item": "flavor_immersed_daily:wheatflour"
+          },
+          {
+            "item": "minecraft:egg"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "seafood_tempura",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/mantis_shrimp_tempura.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "salt_pepper_mantis_shrimp",
+      "zh_cn": "椒盐虾蛄",
+      "en_us": "Salt and Pepper Mantis Shrimp",
+      "kind": "dish",
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": false,
+      "toxic": false,
+      "placeable": true,
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/raw_mantis_shrimps"
+          },
+          {
+            "item": "flavor_immersed_daily_mari:black_pepper_blend"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 150
+      },
+      "art": {
+        "reference": "black_pepper_shrimp",
+        "family": "plate",
+        "target": "src/main/resources/assets/flavor_immersed_daily_mari/textures/item/salt_pepper_mantis_shrimp.png"
+      },
+      "source": "User M1 candidate; explicit current-phase game design, pending final acceptance"
+    },
+    {
+      "id": "coastal_tongs",
+      "kind": "tool",
+      "zh_cn": "赶海钳",
+      "en_us": "Coastal Tongs",
+      "reference": "flavor_immersed_daily_mari:coastal_net",
+      "source": "Mari coastal net capture and tool category; iron and wood palette derived from existing tool sprites",
+      "tool_role": "tongs",
+      "durability": 256,
+      "category": 1,
+      "art": {
+        "source": "content/art/coastal_tongs.png",
+        "reference": "coastal_net",
+        "open": "content/art/coastal_tongs_open.png"
+      },
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "category": "equipment",
+        "pattern": [
+          "I I",
+          " I ",
+          "S S"
+        ],
+        "key": {
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "S": {
+            "item": "minecraft:stick"
+          }
+        },
+        "result": {
+          "id": "flavor_immersed_daily_mari:coastal_tongs",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_sea_lettuce",
+      "zh_cn": "石莼（食材）",
+      "en_us": "Sea Lettuce (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:sea_lettuce"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_sea_lettuce",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_green_tide_algae",
+      "zh_cn": "浒苔（食材）",
+      "en_us": "Green Tide Algae (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:green_tide_algae"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_green_tide_algae",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_green_laver",
+      "zh_cn": "礁膜（食材）",
+      "en_us": "Green Laver (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:green_laver"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_green_laver",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_laver",
+      "zh_cn": "紫菜（食材）",
+      "en_us": "Laver (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:laver"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_laver",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_funori",
+      "zh_cn": "海萝（食材）",
+      "en_us": "Funori (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:funori"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_funori",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_agar_seaweed",
+      "zh_cn": "石花菜（食材）",
+      "en_us": "Agar Seaweed (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:agar_seaweed"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_agar_seaweed",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_thunberg_sargassum",
+      "zh_cn": "鼠尾藻（食材）",
+      "en_us": "Thunberg Sargassum (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:thunberg_sargassum"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_thunberg_sargassum",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_chondrus",
+      "zh_cn": "角叉菜（食材）",
+      "en_us": "Chondrus (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:chondrus"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_chondrus",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "raw_petalonia",
+      "zh_cn": "鹅肠菜（食材）",
+      "en_us": "Petalonia (Ingredient)",
+      "kind": "ingredient",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "flavor_immersed_daily_mari:petalonia"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:raw_petalonia",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "seaweed_egg_drop_soup",
+      "zh_cn": "紫菜蛋花汤",
+      "en_us": "Laver Egg Drop Soup",
+      "kind": "dish",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/laver"
+          },
+          {
+            "tag": "c:eggs"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 150,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": true,
+      "placeable": false,
+      "toxic": false
+    },
+    {
+      "id": "cold_fern_salad",
+      "zh_cn": "凉拌蕨菜",
+      "en_us": "Chilled Fern Salad",
+      "kind": "dish",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/ferns"
+          },
+          {
+            "item": "flavor_immersed_daily:vinegar"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:cold_fern_salad",
+          "count": 1
+        }
+      },
+      "nutrition": 5,
+      "saturation": 0.45,
+      "bowl": false,
+      "placeable": false,
+      "toxic": false
+    },
+    {
+      "id": "garlic_fern",
+      "zh_cn": "蒜蓉炒蕨菜",
+      "en_us": "Garlic Stir-Fried Ferns",
+      "kind": "dish",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/ferns"
+          },
+          {
+            "item": "flavor_immersed_daily_argo:garlic_mince"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:garlic_fern",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 100
+      },
+      "nutrition": 6,
+      "saturation": 0.6,
+      "bowl": false,
+      "placeable": false,
+      "toxic": false
+    },
+    {
+      "id": "stir_fried_fern_with_pork",
+      "zh_cn": "蕨菜炒肉丝",
+      "en_us": "Stir-Fried Ferns with Pork",
+      "kind": "dish",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/ferns"
+          },
+          {
+            "item": "flavor_immersed_daily:rawpigstreakypork"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:stir_fried_fern_with_pork",
+          "count": 1
+        },
+        "appliance": "wok",
+        "cookingTime": 100
+      },
+      "nutrition": 9,
+      "saturation": 0.6,
+      "bowl": false,
+      "placeable": false,
+      "toxic": false
+    },
+    {
+      "id": "seaweed_salad",
+      "zh_cn": "凉拌海藻",
+      "en_us": "Seaweed Salad",
+      "kind": "dish",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/salad_algae"
+          },
+          {
+            "item": "flavor_immersed_daily:vinegar"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:seaweed_salad",
+          "count": 1
+        }
+      },
+      "nutrition": 5,
+      "saturation": 0.45,
+      "bowl": false,
+      "placeable": false,
+      "toxic": false
+    },
+    {
+      "id": "seaweed_soup",
+      "zh_cn": "海藻汤",
+      "en_us": "Seaweed Soup",
+      "kind": "dish",
+      "source": "shoal_plants",
+      "recipe": {
+        "type": "fidworkblock:cooking",
+        "ingredients": [
+          {
+            "tag": "flavor_immersed_daily_mari:foods/soup_algae"
+          },
+          {
+            "item": "flavor_immersed_daily:salt"
+          },
+          {
+            "item": "flavor_immersed_daily:tidywater"
+          }
+        ],
+        "result": {
+          "id": "flavor_immersed_daily_mari:seaweed_soup",
+          "count": 1
+        },
+        "appliance": "pot",
+        "cookingTime": 150,
+        "container": {
+          "id": "minecraft:bowl",
+          "count": 1
+        }
+      },
+      "nutrition": 7,
+      "saturation": 0.6,
+      "bowl": true,
+      "placeable": false,
+      "toxic": false
+    }
+  ],
+  "placeable_existing_dishes": [
+    "grilled_garlic_scallop",
+    "cheese_baked_lobster"
+  ],
+  "new_tags": {
+    "safe_anemones": [
+      "flavor_immersed_daily_mari:specimen_beadlet_anemone"
+    ],
+    "toxic_seafood": [
+      "flavor_immersed_daily_mari:specimen_giant_green_anemone",
+      "flavor_immersed_daily_mari:specimen_snakelocks_anemone"
+    ],
+    "raw_barnacles": [
+      "flavor_immersed_daily_mari:specimen_acorn_barnacle"
+    ],
+    "raw_mantis_shrimps": [
+      "flavor_immersed_daily_argo:raw_mantis_shrimp",
+      "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp"
+    ],
+    "edible_seaweed": [
+      "flavor_immersed_daily_mari:raw_sea_lettuce",
+      "flavor_immersed_daily_mari:raw_green_tide_algae",
+      "flavor_immersed_daily_mari:raw_green_laver",
+      "flavor_immersed_daily_mari:raw_laver",
+      "flavor_immersed_daily_mari:raw_funori",
+      "flavor_immersed_daily_mari:raw_agar_seaweed",
+      "flavor_immersed_daily_mari:raw_thunberg_sargassum",
+      "flavor_immersed_daily_mari:raw_chondrus",
+      "flavor_immersed_daily_mari:raw_petalonia"
+    ],
+    "laver": [
+      "flavor_immersed_daily_mari:raw_laver"
+    ],
+    "ferns": [
+      "minecraft:fern",
+      "minecraft:large_fern",
+      "flavor_immersed_daily_mari:golden_leather_fern"
+    ]
+  },
+  "append_tags": {
+    "raw_sea_squirts": [
+      "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+      "flavor_immersed_daily_mari:specimen_red_sea_squirt"
+    ],
+    "raw_crabs": [
+      "flavor_immersed_daily_mari:specimen_coconut_crab",
+      "flavor_immersed_daily_mari:specimen_fiddler_crab"
+    ],
+    "raw_shrimps": [
+      "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp"
+    ]
+  },
+  "sync_shoal_dictionary": true,
+  "plants": [
+    {
+      "id": "sea_spleenwort",
+      "zh_cn": "海滨铁角蕨",
+      "en_us": "Sea Spleenwort",
+      "kind": "fern",
+      "climate": "any"
+    },
+    {
+      "id": "golden_leather_fern",
+      "zh_cn": "卤蕨",
+      "en_us": "Golden Leather Fern",
+      "kind": "fern",
+      "climate": "warm"
+    },
+    {
+      "id": "mangrove_fern",
+      "zh_cn": "尖叶卤蕨",
+      "en_us": "Mangrove Fern",
+      "kind": "fern",
+      "climate": "warm"
+    },
+    {
+      "id": "maritime_moss_block",
+      "zh_cn": "海滨藓块",
+      "en_us": "Maritime Moss Block",
+      "kind": "moss",
+      "climate": "cool"
+    },
+    {
+      "id": "maritime_moss_carpet",
+      "zh_cn": "海滨藓地毯",
+      "en_us": "Maritime Moss Carpet",
+      "kind": "carpet",
+      "climate": "cool"
+    },
+    {
+      "id": "dune_moss_block",
+      "zh_cn": "沙丘扭口藓块",
+      "en_us": "Dune Moss Block",
+      "kind": "moss",
+      "climate": "any"
+    },
+    {
+      "id": "dune_moss_carpet",
+      "zh_cn": "沙丘扭口藓地毯",
+      "en_us": "Dune Moss Carpet",
+      "kind": "carpet",
+      "climate": "any"
+    },
+    {
+      "id": "salt_marsh_moss_block",
+      "zh_cn": "宽叶细齿藓块",
+      "en_us": "Salt Marsh Moss Block",
+      "kind": "moss",
+      "climate": "marsh"
+    },
+    {
+      "id": "salt_marsh_moss_carpet",
+      "zh_cn": "宽叶细齿藓地毯",
+      "en_us": "Salt Marsh Moss Carpet",
+      "kind": "carpet",
+      "climate": "marsh"
+    },
+    {
+      "id": "sea_lettuce",
+      "zh_cn": "石莼",
+      "en_us": "Sea Lettuce",
+      "kind": "algae",
+      "climate": "any"
+    },
+    {
+      "id": "green_tide_algae",
+      "zh_cn": "浒苔",
+      "en_us": "Green Tide Algae",
+      "kind": "algae",
+      "climate": "any"
+    },
+    {
+      "id": "green_laver",
+      "zh_cn": "礁膜",
+      "en_us": "Green Laver",
+      "kind": "algae",
+      "climate": "any"
+    },
+    {
+      "id": "laver",
+      "zh_cn": "紫菜",
+      "en_us": "Laver",
+      "kind": "algae",
+      "climate": "cool"
+    },
+    {
+      "id": "funori",
+      "zh_cn": "海萝",
+      "en_us": "Funori",
+      "kind": "algae",
+      "climate": "any"
+    },
+    {
+      "id": "agar_seaweed",
+      "zh_cn": "石花菜",
+      "en_us": "Agar Seaweed",
+      "kind": "algae",
+      "climate": "any"
+    },
+    {
+      "id": "thunberg_sargassum",
+      "zh_cn": "鼠尾藻",
+      "en_us": "Thunberg Sargassum",
+      "kind": "algae",
+      "climate": "warm"
+    },
+    {
+      "id": "brown_bubble_algae",
+      "zh_cn": "囊藻",
+      "en_us": "Brown Bubble Algae",
+      "kind": "algae",
+      "climate": "warm"
+    },
+    {
+      "id": "coralline_algae",
+      "zh_cn": "珊瑚藻",
+      "en_us": "Coralline Algae",
+      "kind": "algae",
+      "climate": "warm"
+    },
+    {
+      "id": "chondrus",
+      "zh_cn": "角叉菜",
+      "en_us": "Chondrus",
+      "kind": "algae",
+      "climate": "cool"
+    },
+    {
+      "id": "feather_algae",
+      "zh_cn": "羽状羽藻",
+      "en_us": "Feather Algae",
+      "kind": "algae",
+      "climate": "any"
+    },
+    {
+      "id": "petalonia",
+      "zh_cn": "鹅肠菜",
+      "en_us": "Petalonia",
+      "kind": "algae",
+      "climate": "cool"
+    }
+  ]
+}

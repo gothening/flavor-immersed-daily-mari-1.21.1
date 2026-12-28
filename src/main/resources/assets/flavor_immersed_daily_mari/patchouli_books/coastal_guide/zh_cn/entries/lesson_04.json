@@ -1,0 +1,23 @@
+{
+  "name": "3.1 沙下的秘密",
+  "category": "flavor_immersed_daily_mari:chapter_3",
+  "sortnum": 3,
+  "icon": "flavor_immersed_daily_mari:seaweed_sand_with_air_hole",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_dcd6b3fd394e",
+      "copy0": "有些贝类喜欢将身体埋在$(br)沙地之下，只留下几个不$(br)起眼的气孔。",
+      "slot1": "flavor_immersed_daily_mari:seaweed_sand_with_air_hole",
+      "copy1": "含气孔的海藻沙$(br)留意表面小孔和偶尔$(br)冒出的气泡。",
+      "slot2": "minecraft:iron_shovel",
+      "copy2": "铲子$(br)挖开气孔处的沙子，$(br)贝类便会现身。",
+      "copy3": "换用其他工具也能使贝类$(br)现身，但它会很快重新钻$(br)沙。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "scale": 1.0,
+      "text": "用铲后约十秒内徒手右键拾取，否则它可能再次钻沙。"
+    }
+  ]
+}

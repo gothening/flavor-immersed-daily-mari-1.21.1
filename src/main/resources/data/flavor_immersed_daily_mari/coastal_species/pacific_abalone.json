@@ -3,6 +3,7 @@
   "ingredient": "flavor_immersed_daily_argo:raw_abalone",
   "reuse_upstream": false,
   "static": true,
+  "reef_role": "guest",
   "harvest": "hand",
   "food_category": "flavor_immersed_daily_mari:foods/raw_abalones",
   "spawn": {

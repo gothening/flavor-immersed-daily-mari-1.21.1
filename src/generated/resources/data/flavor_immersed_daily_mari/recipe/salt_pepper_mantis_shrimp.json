@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_mantis_shrimps"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:black_pepper_blend"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 150
+}

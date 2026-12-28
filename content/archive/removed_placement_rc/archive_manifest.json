@@ -1,0 +1,53 @@
+{
+  "reason": "User M1 RC: no placement; editable/art sources retained only as archive",
+  "moves": [
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\models\\sea_squirt_salad.json",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\sea_squirt_salad.json"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\model_textures\\sea_squirt_salad.png",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\sea_squirt_salad.png"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\models\\stir_fried_sea_anemone.json",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\stir_fried_sea_anemone.json"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\model_textures\\stir_fried_sea_anemone.png",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\stir_fried_sea_anemone.png"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\models\\sea_anemone_tempura.json",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\sea_anemone_tempura.json"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\model_textures\\sea_anemone_tempura.png",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\sea_anemone_tempura.png"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\models\\sea_squirt_sashimi.json",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\sea_squirt_sashimi.json"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\model_textures\\sea_squirt_sashimi.png",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\sea_squirt_sashimi.png"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\models\\steamed_barnacle.json",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\steamed_barnacle.json"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\model_textures\\steamed_barnacle.png",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\steamed_barnacle.png"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\models\\grilled_sea_urchin.json",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\grilled_sea_urchin.json"
+    },
+    {
+      "old_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\model_textures\\grilled_sea_urchin.png",
+      "new_path": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\archive\\removed_placement_rc\\grilled_sea_urchin.png"
+    }
+  ]
+}

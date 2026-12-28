@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "mod_id": "flavor_immersed_daily_mari",
-  "version": "0.9.0",
-  "status": "mixed_approved_item_icons_and_validation_assets",
+  "version": "1.0.0",
+  "status": "M1_RC_INTEGRATED_PENDING_FINAL_REVIEW",
   "handoff": {
     "replace_coastal_art_in_place": true,
     "stable_keys": [
@@ -4824,6 +4824,1246 @@
         "en_us": "Stir-Fried Clams"
       },
       "renderer": "upstream item model"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:acorn_barnacle_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/acorn_barnacle_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/acorn_barnacle_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "藤壶刷怪蛋",
+        "en_us": "Acorn Barnacle Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:arctic_surf_clam_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/arctic_surf_clam_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/arctic_surf_clam_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "北极贝（北极绵蛤）刷怪蛋",
+        "en_us": "Arctic Surf Clam Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:asiatic_hard_clam_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/asiatic_hard_clam_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/asiatic_hard_clam_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "文蛤刷怪蛋",
+        "en_us": "Asiatic Hard Clam Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:bamboo_razor_clam_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/bamboo_razor_clam_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/bamboo_razor_clam_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "竹蛏刷怪蛋",
+        "en_us": "Bamboo Razor Clam Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:barnacle_soup",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/barnacle_soup.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/barnacle_soup.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "藤壶汤",
+        "en_us": "Barnacle Soup"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:bay_scallop_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/bay_scallop_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/bay_scallop_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海湾扇贝刷怪蛋",
+        "en_us": "Bay Scallop Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:beadlet_anemone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/beadlet_anemone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/beadlet_anemone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "红海葵刷怪蛋",
+        "en_us": "Beadlet Anemone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:blood_cockle_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/blood_cockle_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/blood_cockle_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "血蚶刷怪蛋",
+        "en_us": "Blood Cockle Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:blue_mussel_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/blue_mussel_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/blue_mussel_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "紫贻贝刷怪蛋",
+        "en_us": "Blue Mussel Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:blue_swimming_crab_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/blue_swimming_crab_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/blue_swimming_crab_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "远海梭子蟹（花蟹）刷怪蛋",
+        "en_us": "Blue Swimming Crab Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:braised_sea_squirt",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/braised_sea_squirt.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/braised_sea_squirt.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "红烧海鞘",
+        "en_us": "Braised Sea Squirt"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:chinese_razor_clam_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/chinese_razor_clam_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/chinese_razor_clam_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "缢蛏刷怪蛋",
+        "en_us": "Chinese Razor Clam Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:coconut_crab_curry",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/coconut_crab_curry.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/coconut_crab_curry.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "椰子蟹咖喱",
+        "en_us": "Coconut Crab Curry"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:coconut_crab_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/coconut_crab_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/coconut_crab_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "椰子蟹刷怪蛋",
+        "en_us": "Coconut Crab Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:common_starfish_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/common_starfish_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/common_starfish_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海星刷怪蛋",
+        "en_us": "Common Starfish Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:crispy_fiddler_crab",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/crispy_fiddler_crab.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/crispy_fiddler_crab.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "香酥招潮蟹",
+        "en_us": "Crispy Fiddler Crab"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:fida_oyster_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/fida_oyster_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/fida_oyster_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "乳山生蚝刷怪蛋",
+        "en_us": "Rushan Oyster Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:fida_scallop_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/fida_scallop_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/fida_scallop_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "威海扇贝刷怪蛋",
+        "en_us": "Weihai Scallop Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:fiddler_crab_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/fiddler_crab_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/fiddler_crab_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "招潮蟹刷怪蛋",
+        "en_us": "Fiddler Crab Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:geoduck_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/geoduck_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/geoduck_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "象拔蚌刷怪蛋",
+        "en_us": "Geoduck Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:giant_green_anemone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/giant_green_anemone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/giant_green_anemone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "绿海葵刷怪蛋",
+        "en_us": "Giant Green Anemone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:giant_tiger_prawn_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/giant_tiger_prawn_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/giant_tiger_prawn_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "斑节对虾刷怪蛋",
+        "en_us": "Giant Tiger Prawn Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:glass_sea_squirt_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/glass_sea_squirt_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/glass_sea_squirt_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "玻璃海鞘刷怪蛋",
+        "en_us": "Glass Sea Squirt Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:grilled_sea_urchin",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/grilled_sea_urchin.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/grilled_sea_urchin.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "烤海胆",
+        "en_us": "Grilled Sea Urchin"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:hermit_crab_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/hermit_crab_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/hermit_crab_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "寄居蟹刷怪蛋",
+        "en_us": "Hermit Crab Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:horse_dung_urchin_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/horse_dung_urchin_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/horse_dung_urchin_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "马粪海胆刷怪蛋",
+        "en_us": "Horse-dung Sea Urchin Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:japanese_mantis_shrimp_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/japanese_mantis_shrimp_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/japanese_mantis_shrimp_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "口虾蛄刷怪蛋",
+        "en_us": "Japanese Mantis Shrimp Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:japanese_sea_cucumber_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/japanese_sea_cucumber_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/japanese_sea_cucumber_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "刺参刷怪蛋",
+        "en_us": "Japanese Sea Cucumber Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:japanese_spiny_lobster_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/japanese_spiny_lobster_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/japanese_spiny_lobster_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "日本龙虾刷怪蛋",
+        "en_us": "Japanese Spiny Lobster Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:kuruma_prawn_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/kuruma_prawn_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/kuruma_prawn_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "日本囊对虾刷怪蛋",
+        "en_us": "Kuruma Prawn Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:long_spined_urchin_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/long_spined_urchin_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/long_spined_urchin_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "长棘海胆刷怪蛋",
+        "en_us": "Long-spined Sea Urchin Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:manila_clam_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/manila_clam_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/manila_clam_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "菲律宾花蛤刷怪蛋",
+        "en_us": "Manila Clam Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/mantis_shrimp_tempura.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/mantis_shrimp_tempura.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "虾蛄天妇罗",
+        "en_us": "Mantis Shrimp Tempura"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:northern_shrimp_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/northern_shrimp_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/northern_shrimp_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "北极虾刷怪蛋",
+        "en_us": "Northern Shrimp Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:ornate_spiny_lobster_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/ornate_spiny_lobster_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/ornate_spiny_lobster_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "锦绣龙虾刷怪蛋",
+        "en_us": "Ornate Spiny Lobster Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:pacific_abalone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/pacific_abalone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/pacific_abalone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "皱纹盘鲍刷怪蛋",
+        "en_us": "Pacific Abalone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:pacific_oyster_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/pacific_oyster_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/pacific_oyster_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "太平洋牡蛎（生蚝）刷怪蛋",
+        "en_us": "Pacific Oyster Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:peacock_mantis_shrimp_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/peacock_mantis_shrimp_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/peacock_mantis_shrimp_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "雀尾螳螂虾刷怪蛋",
+        "en_us": "Peacock Mantis Shrimp Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:plumose_anemone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/plumose_anemone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/plumose_anemone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "羽毛海葵刷怪蛋",
+        "en_us": "Plumose Anemone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:purple_sea_urchin_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/purple_sea_urchin_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/purple_sea_urchin_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "紫海胆刷怪蛋",
+        "en_us": "Purple Sea Urchin Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:red_sea_squirt_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/red_sea_squirt_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/red_sea_squirt_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "红海鞘刷怪蛋",
+        "en_us": "Red Sea Squirt Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:red_sea_urchin_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/red_sea_urchin_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/red_sea_urchin_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "赤海胆刷怪蛋",
+        "en_us": "Red Sea Urchin Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/salt_pepper_mantis_shrimp.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/salt_pepper_mantis_shrimp.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "椒盐虾蛄",
+        "en_us": "Salt and Pepper Mantis Shrimp"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_anemone_soup",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_anemone_soup.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_anemone_soup.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海葵汤",
+        "en_us": "Sea Anemone Soup"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_anemone_tempura",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_anemone_tempura.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_anemone_tempura.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海葵天妇罗",
+        "en_us": "Sea Anemone Tempura"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_pineapple_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_pineapple_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_pineapple_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海菠萝（真海鞘）刷怪蛋",
+        "en_us": "Sea Pineapple Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_squirt_salad",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_squirt_salad.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_squirt_salad.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "凉拌海鞘",
+        "en_us": "Sea Squirt Salad"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_squirt_sashimi",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_squirt_sashimi.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_squirt_sashimi.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海鞘刺身",
+        "en_us": "Sea Squirt Sashimi"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_urchin_steamed_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_urchin_steamed_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海胆蒸蛋",
+        "en_us": "Sea Urchin Steamed Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_whelk_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/sea_whelk_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/sea_whelk_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "海螺刷怪蛋",
+        "en_us": "Sea Whelk Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:slate_pencil_urchin_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/slate_pencil_urchin_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/slate_pencil_urchin_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "石笔海胆刷怪蛋",
+        "en_us": "Slate Pencil Urchin Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:slipper_lobster_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/slipper_lobster_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/slipper_lobster_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "琵琶虾刷怪蛋",
+        "en_us": "Slipper Lobster Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:snakelocks_anemone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/snakelocks_anemone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/snakelocks_anemone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "蛇发海葵刷怪蛋",
+        "en_us": "Snakelocks Anemone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:snow_crab_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/snow_crab_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/snow_crab_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "雪蟹刷怪蛋",
+        "en_us": "Snow Crab Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:stalked_sea_squirt_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/stalked_sea_squirt_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/stalked_sea_squirt_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "柄海鞘刷怪蛋",
+        "en_us": "Stalked Sea Squirt Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:steamed_barnacle",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/steamed_barnacle.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/steamed_barnacle.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "清蒸藤壶",
+        "en_us": "Steamed Barnacles"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/stir_fried_sea_anemone.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/stir_fried_sea_anemone.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "炒海葵",
+        "en_us": "Stir-fried Sea Anemone"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/dish_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:strawberry_anemone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/strawberry_anemone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/strawberry_anemone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "草莓海葵刷怪蛋",
+        "en_us": "Strawberry Anemone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:variegated_abalone_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/variegated_abalone_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/variegated_abalone_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "杂色鲍刷怪蛋",
+        "en_us": "Variegated Abalone Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:whiteleg_shrimp_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/whiteleg_shrimp_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/whiteleg_shrimp_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "南美白对虾刷怪蛋",
+        "en_us": "Whiteleg Shrimp Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:white_hard_clam_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/white_hard_clam_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/white_hard_clam_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "白蛤（白色硬壳蛤）刷怪蛋",
+        "en_us": "White Hard Clam Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
+    },
+    {
+      "id": "flavor_immersed_daily_mari:yesso_scallop_spawn_egg",
+      "ownership": "mari",
+      "model": {
+        "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/models/item/yesso_scallop_spawn_egg.json"
+      },
+      "textures": [
+        {
+          "project_file": "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/yesso_scallop_spawn_egg.png",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "display_names": {
+        "zh_cn": "虾夷扇贝刷怪蛋",
+        "en_us": "Yesso Scallop Spawn Egg"
+      },
+      "review_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+      "source_record": "content/art/egg_art_manifest.json"
     }
   ],
   "dishes": [
@@ -4967,7 +6207,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:steamed_abalone",
@@ -4993,7 +6235,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:steamed_sea_pineapple",
@@ -5019,7 +6263,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:ginger_scallion_crab",
@@ -5045,7 +6291,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_argo:stir_fried_clams",
@@ -5125,7 +6373,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_argo:salt_pepper_mantis_shrimp",
@@ -5182,7 +6432,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_argo:braised_prawns",
@@ -5279,7 +6531,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:spicy_sea_cucumber",
@@ -5305,7 +6559,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_argo:roast_oyster",
@@ -5362,7 +6618,11 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/grilled_garlic_scallop.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/grilled_garlic_scallop.json"
+      ]
     },
     {
       "id": "flavor_immersed_daily_mari:cheese_baked_lobster",
@@ -5388,7 +6648,11 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/cheese_baked_lobster.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/cheese_baked_lobster.json"
+      ]
     },
     {
       "id": "flavor_immersed_daily_mari:butter_grilled_prawn",
@@ -5414,7 +6678,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:salt_grilled_prawn",
@@ -5440,7 +6706,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:cheese_baked_oyster",
@@ -5466,7 +6734,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_congee",
@@ -5492,7 +6762,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:clam_tofu_soup",
@@ -5518,7 +6790,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_mushroom_soup",
@@ -5544,7 +6818,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:lobster_bisque",
@@ -5570,7 +6846,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:abalone_chicken_stew",
@@ -5596,7 +6874,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_argo:scallion_sea_cucumber",
@@ -5653,7 +6933,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_miso_soup",
@@ -5679,7 +6961,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:sea_urchin_sushi",
@@ -5705,7 +6989,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:sea_urchin_rice",
@@ -5731,7 +7017,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:sweet_shrimp_sushi",
@@ -5757,7 +7045,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:abalone_sashimi",
@@ -5783,7 +7073,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:sea_squirt_rice",
@@ -5809,7 +7101,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_tempura",
@@ -5835,7 +7129,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_pancake",
@@ -5861,7 +7157,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_udon",
@@ -5887,7 +7185,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:spanish_seafood_rice",
@@ -5913,7 +7213,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:lobster_roll",
@@ -5939,7 +7241,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:creamy_seafood_pasta",
@@ -5965,7 +7269,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:clam_chowder",
@@ -5991,7 +7297,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:crab_cakes",
@@ -6017,7 +7325,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:lemon_butter_shrimp",
@@ -6043,7 +7353,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:mussels_in_white_sauce",
@@ -6069,7 +7381,9 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
     },
     {
       "id": "flavor_immersed_daily_mari:seafood_pizza",
@@ -6095,7 +7409,193 @@
         "NeoForge 21.1.259",
         "FIDA 2026.11.15"
       ],
-      "placeable": false
+      "placeable": false,
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_anemone_soup",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:sea_anemone_soup",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "海葵汤",
+        "en_us": "Sea Anemone Soup"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/sea_anemone_soup.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/sea_anemone_soup.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "炒海葵",
+        "en_us": "Stir-fried Sea Anemone"
+      },
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_anemone_tempura",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:sea_anemone_tempura",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "海葵天妇罗",
+        "en_us": "Sea Anemone Tempura"
+      },
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_squirt_sashimi",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:sea_squirt_sashimi",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "海鞘刺身",
+        "en_us": "Sea Squirt Sashimi"
+      },
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_squirt_salad",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:sea_squirt_salad",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "凉拌海鞘",
+        "en_us": "Sea Squirt Salad"
+      },
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:braised_sea_squirt",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:braised_sea_squirt",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "红烧海鞘",
+        "en_us": "Braised Sea Squirt"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/braised_sea_squirt.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/braised_sea_squirt.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:barnacle_soup",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:barnacle_soup",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "藤壶汤",
+        "en_us": "Barnacle Soup"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/barnacle_soup.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/barnacle_soup.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:steamed_barnacle",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:steamed_barnacle",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "清蒸藤壶",
+        "en_us": "Steamed Barnacles"
+      },
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:grilled_sea_urchin",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:grilled_sea_urchin",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "烤海胆",
+        "en_us": "Grilled Sea Urchin"
+      },
+      "blockstate": null,
+      "placement_models": []
+    },
+    {
+      "id": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:sea_urchin_steamed_egg",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "海胆蒸蛋",
+        "en_us": "Sea Urchin Steamed Egg"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/sea_urchin_steamed_egg.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/sea_urchin_steamed_egg.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:coconut_crab_curry",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:coconut_crab_curry",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "椰子蟹咖喱",
+        "en_us": "Coconut Crab Curry"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/coconut_crab_curry.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/coconut_crab_curry.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:crispy_fiddler_crab",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:crispy_fiddler_crab",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "香酥招潮蟹",
+        "en_us": "Crispy Fiddler Crab"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/crispy_fiddler_crab.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/crispy_fiddler_crab.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "虾蛄天妇罗",
+        "en_us": "Mantis Shrimp Tempura"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/mantis_shrimp_tempura.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/mantis_shrimp_tempura.json"
+      ]
+    },
+    {
+      "id": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
+      "ownership": "mari",
+      "recipe": "flavor_immersed_daily_mari:salt_pepper_mantis_shrimp",
+      "source": "content/mari_content.json",
+      "display_names": {
+        "zh_cn": "椒盐虾蛄",
+        "en_us": "Salt and Pepper Mantis Shrimp"
+      },
+      "blockstate": "src/generated/resources/assets/flavor_immersed_daily_mari/blockstates/salt_pepper_mantis_shrimp.json",
+      "placement_models": [
+        "src/generated/resources/assets/flavor_immersed_daily_mari/models/block/food/salt_pepper_mantis_shrimp.json"
+      ]
     }
   ],
   "approved_item_art": {
@@ -6203,47 +7703,28 @@
     "models_and_UV_unchanged": true
   },
   "food_placement": {
-    "enabled": false,
-    "local_items": [
-      "steamed_garlic_oyster",
-      "steamed_abalone",
-      "steamed_sea_pineapple",
-      "ginger_scallion_crab",
-      "flash_fried_razor_clam",
-      "typhoon_shelter_crab",
-      "black_pepper_shrimp",
-      "spicy_sea_cucumber",
-      "grilled_garlic_scallop",
+    "status": "10 enabled dishes; six RC removals archived",
+    "enabled": [
+      "barnacle_soup",
+      "braised_sea_squirt",
       "cheese_baked_lobster",
-      "butter_grilled_prawn",
-      "salt_grilled_prawn",
-      "cheese_baked_oyster",
-      "seafood_congee",
-      "clam_tofu_soup",
-      "seafood_mushroom_soup",
-      "lobster_bisque",
-      "abalone_chicken_stew",
-      "buddha_jumps_over_wall",
-      "seafood_miso_soup",
-      "sea_urchin_sushi",
-      "sea_urchin_rice",
-      "sweet_shrimp_sushi",
-      "abalone_sashimi",
-      "sea_squirt_rice",
-      "seafood_tempura",
-      "seafood_pancake",
-      "seafood_udon",
-      "spanish_seafood_rice",
-      "lobster_roll",
-      "creamy_seafood_pasta",
-      "clam_chowder",
-      "crab_cakes",
-      "lemon_butter_shrimp",
-      "mussels_in_white_sauce",
-      "seafood_pizza"
+      "coconut_crab_curry",
+      "crispy_fiddler_crab",
+      "grilled_garlic_scallop",
+      "mantis_shrimp_tempura",
+      "salt_pepper_mantis_shrimp",
+      "sea_anemone_soup",
+      "sea_urchin_steamed_egg"
     ],
-    "retained": "2D icons, item IDs, recipes, nutrition, bowl returns",
-    "backup": "D:\\03_LLM\\FID_LoRA\\food_placement_removal\\backups"
+    "removed": [
+      "sea_squirt_salad",
+      "stir_fried_sea_anemone",
+      "sea_anemone_tempura",
+      "sea_squirt_sashimi",
+      "steamed_barnacle",
+      "grilled_sea_urchin"
+    ],
+    "risk": "Removed candidate block IDs cannot be safely mapped to ordinary Items; reclaim on a backed-up candidate world before upgrading"
   },
   "final_art_fix": {
     "modified_items": [
@@ -6254,5 +7735,37 @@
       "grilled_garlic_scallop",
       "cheese_baked_lobster"
     ]
+  },
+  "m1_content": {
+    "local_items": 143,
+    "local_entities": 48,
+    "reused_fida_entities": 7,
+    "local_dishes": 50,
+    "specimen_displays": 16,
+    "spawn_eggs": 48,
+    "placed_dishes": [
+      "barnacle_soup",
+      "braised_sea_squirt",
+      "cheese_baked_lobster",
+      "coconut_crab_curry",
+      "crispy_fiddler_crab",
+      "grilled_garlic_scallop",
+      "mantis_shrimp_tempura",
+      "salt_pepper_mantis_shrimp",
+      "sea_anemone_soup",
+      "sea_urchin_steamed_egg"
+    ],
+    "placement_removed": [
+      "sea_squirt_salad",
+      "stir_fried_sea_anemone",
+      "sea_anemone_tempura",
+      "sea_squirt_sashimi",
+      "steamed_barnacle",
+      "grilled_sea_urchin"
+    ],
+    "art_sources": "content/art/*_art_manifest.json",
+    "new_art_status": "INTEGRATED_PENDING_FINAL_REVIEW",
+    "existing_approved_2d_art": "unchanged",
+    "blockbench_archive": "D:/03_LLM/FID_LoRA/Phase_M1_1_0_0/models"
   }
 }

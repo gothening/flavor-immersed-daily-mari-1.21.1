@@ -1,0 +1,27 @@
+{
+  "kind": "multiblock",
+  "front": "south",
+  "members": [
+    {
+      "block": "reef_rock",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "boxes": [
+        [
+          1,
+          0,
+          1,
+          15,
+          9,
+          15
+        ]
+      ]
+    }
+  ],
+  "pending": [
+    "Review multiblock placement, resources and runtime behaviour"
+  ]
+}

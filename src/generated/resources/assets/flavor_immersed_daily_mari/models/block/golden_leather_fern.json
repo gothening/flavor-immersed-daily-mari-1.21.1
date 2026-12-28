@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "flavor_immersed_daily_mari:block/golden_leather_fern",
+    "particle": "flavor_immersed_daily_mari:block/golden_leather_fern"
+  },
+  "render_type": "minecraft:cutout"
+}

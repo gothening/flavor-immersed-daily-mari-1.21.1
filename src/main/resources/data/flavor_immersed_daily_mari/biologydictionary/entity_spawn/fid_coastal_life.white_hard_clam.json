@@ -1,8 +1,0 @@
-{
-  "biomes": {
-    "add": [
-      "#minecraft:is_beach",
-      "#minecraft:is_ocean"
-    ]
-  }
-}

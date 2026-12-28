@@ -18,6 +18,15 @@ final class CoastalCreativeTab {
             .title(Component.translatable("itemGroup.flavor_immersed_daily_mari.main"))
             .icon(() -> new ItemStack(BuiltInRegistries.ITEM.get(Mari.id("raw_giant_tiger_prawn"))))
             .displayItems((parameters, output) -> {
+                if (ForagingBook.enabled()) output.accept(ForagingBook.book.get());
+                output.accept(Mari.FROZEN_TILAPIA.get());
+                output.accept(ReefBlock.ROCK.get());
+                output.accept(ReefBlock.CAVE.get());
+                output.accept(SeaweedSand.SAND.get());
+                output.accept(SeaweedSand.DIRT.get());
+                output.accept(SeaweedSand.GRAVEL.get());
+                output.accept(SeaweedSand.STONE.get());
+                output.accept(SeaweedSand.HOLE.get());
                 var seen = new HashSet<ResourceLocation>();
                 for (var row : CoastalGuide.defaults()) {
                     if (!row.get("tab").getAsBoolean()) continue;

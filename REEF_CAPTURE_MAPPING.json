@@ -1,0 +1,228 @@
+[
+  {
+    "entity": "flavor_immersed_daily_mari:blue_swimming_crab",
+    "ingredient": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:brown_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_brown_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:coconut_crab",
+    "ingredient": "flavor_immersed_daily_mari:specimen_coconut_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:fiddler_crab",
+    "ingredient": "flavor_immersed_daily_mari:specimen_fiddler_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:hairy_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_hairy_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:hermit_crab",
+    "ingredient": "flavor_immersed_daily_mari:specimen_hermit_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:horse_dung_urchin",
+    "ingredient": "flavor_immersed_daily_argo:raw_sea_urchin",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
+    "ingredient": "flavor_immersed_daily_argo:raw_mantis_shrimp",
+    "harvest": "net",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+    "ingredient": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+    "harvest": "tongs",
+    "reef_role": "lobster",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:king_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_king_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:lobster",
+    "ingredient": "flavor_immersed_daily_argo:raw_lobster",
+    "harvest": "tongs",
+    "reef_role": "lobster",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:long_spined_urchin",
+    "ingredient": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:mud_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_mud_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+    "ingredient": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+    "harvest": "tongs",
+    "reef_role": "lobster",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:pacific_abalone",
+    "ingredient": "flavor_immersed_daily_argo:raw_abalone",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+    "ingredient": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+    "harvest": "net",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:purple_sea_urchin",
+    "ingredient": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:red_sea_urchin",
+    "ingredient": "flavor_immersed_daily_mari:raw_red_sea_urchin",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:slate_pencil_urchin",
+    "ingredient": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:slipper_lobster",
+    "ingredient": "flavor_immersed_daily_mari:raw_slipper_lobster",
+    "harvest": "tongs",
+    "reef_role": "lobster",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:snow_crab",
+    "ingredient": "flavor_immersed_daily_mari:raw_snow_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:swimming_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_swimming_crab",
+    "harvest": "tongs",
+    "reef_role": "crab",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:variegated_abalone",
+    "ingredient": "flavor_immersed_daily_mari:raw_variegated_abalone",
+    "harvest": "hand",
+    "reef_role": "guest",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  }
+]

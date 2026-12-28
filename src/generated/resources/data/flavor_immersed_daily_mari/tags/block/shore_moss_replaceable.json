@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:sand",
+    "minecraft:stone",
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:gravel",
+    "minecraft:mud",
+    "minecraft:clay"
+  ]
+}

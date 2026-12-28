@@ -1,0 +1,28 @@
+{
+  "parent": "flavor_immersed_daily_mari:argo_angler",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_argo:steamed_grouper"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.steamed_grouper.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.steamed_grouper.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_argo:steamed_grouper"
+        }
+      }
+    }
+  }
+}

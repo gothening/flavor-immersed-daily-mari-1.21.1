@@ -1,0 +1,29 @@
+{
+  "id": "example_tool",
+  "kind": "tool",
+  "zh_cn": "示例原料",
+  "en_us": "Example Ingredient",
+  "source": "Agent must resolve prototype and asset provenance",
+  "pending": [
+    "Review real gameplay and artwork"
+  ],
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "minecraft:kelp"
+      }
+    ],
+    "result": {
+      "id": "flavor_immersed_daily_mari:example_ingredient",
+      "count": 1
+    }
+  },
+  "art": {
+    "source": "content/art/example_ingredient.png"
+  },
+  "durability": 96,
+  "tool_role": "net",
+  "reference": "flavor_immersed_daily_mari:coastal_net",
+  "category": 1
+}

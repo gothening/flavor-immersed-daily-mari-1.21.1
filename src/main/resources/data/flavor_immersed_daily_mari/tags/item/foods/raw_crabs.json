@@ -7,6 +7,8 @@
     "flavor_immersed_daily_argo:raw_hairy_crab",
     "flavor_immersed_daily_argo:raw_king_crab",
     "flavor_immersed_daily_argo:raw_mud_crab",
-    "flavor_immersed_daily_argo:raw_swimming_crab"
+    "flavor_immersed_daily_argo:raw_swimming_crab",
+    "flavor_immersed_daily_mari:specimen_coconut_crab",
+    "flavor_immersed_daily_mari:specimen_fiddler_crab"
   ]
 }

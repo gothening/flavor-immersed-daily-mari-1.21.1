@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "flavor_immersed_daily_mari:raw_sea_pineapple"
+    "flavor_immersed_daily_mari:raw_sea_pineapple",
+    "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+    "flavor_immersed_daily_mari:specimen_red_sea_squirt"
   ]
 }

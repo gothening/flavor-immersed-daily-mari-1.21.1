@@ -30,11 +30,15 @@ final class CoastalSpecies extends SimpleJsonResourceReloadListener {
     private static final Gson GSON = new Gson();
 
     enum Harvest implements StringRepresentable {
-        HAND("hand"), NET("net"), SHOVEL("shovel");
+        HAND("hand"), NET("net"), SHOVEL("shovel"), TONGS("tongs");
 
         private final String name;
         Harvest(String name) { this.name = name; }
         @Override public String getSerializedName() { return name; }
+    }
+
+    private static boolean mobileHarvest(Harvest harvest) {
+        return harvest == Harvest.NET || harvest == Harvest.TONGS;
     }
 
     record Habitat(CoastalEcology.Region region, List<ResourceLocation> substrates,
@@ -52,8 +56,8 @@ final class CoastalSpecies extends SimpleJsonResourceReloadListener {
                 Codec.intRange(0, 10000).optionalFieldOf("order", 1000).forGetter(Spawn::order),
                 Codec.intRange(1, 10000).fieldOf("weight").forGetter(Spawn::weight),
                 Codec.intRange(1, 4).optionalFieldOf("group_size", 1).forGetter(Spawn::groupSize),
-                Codec.intRange(0, 32).optionalFieldOf("min_depth", 1).forGetter(Spawn::minDepth),
-                Codec.intRange(0, 32).fieldOf("max_depth").forGetter(Spawn::maxDepth),
+                Codec.intRange(0, CoastalEcology.MAX_WATER_DEPTH).optionalFieldOf("min_depth", 1).forGetter(Spawn::minDepth),
+                Codec.intRange(0, CoastalEcology.MAX_WATER_DEPTH).fieldOf("max_depth").forGetter(Spawn::maxDepth),
                 Codec.intRange(0, 64).fieldOf("local_cap").forGetter(Spawn::localCap),
                 Codec.BOOL.optionalFieldOf("renew", true).forGetter(Spawn::renew),
                 Habitat.CODEC.listOf(1, 12).fieldOf("habitats").forGetter(Spawn::habitats)
@@ -63,7 +67,8 @@ final class CoastalSpecies extends SimpleJsonResourceReloadListener {
 
     record Definition(ResourceLocation entity, ResourceLocation ingredient, boolean reused,
                       boolean stationary, Harvest harvest, Optional<ResourceLocation> foodCategory,
-                      Optional<Spawn> spawn) {
+                      Optional<Spawn> spawn, List<String> waters, String reefRole) {
+        boolean burrows() { return !waters.isEmpty(); }
         static final Codec<Definition> CODEC = RecordCodecBuilder.create(instance -> instance.group(
                 ResourceLocation.CODEC.fieldOf("entity").forGetter(Definition::entity),
                 ResourceLocation.CODEC.fieldOf("ingredient").forGetter(Definition::ingredient),
@@ -71,7 +76,11 @@ final class CoastalSpecies extends SimpleJsonResourceReloadListener {
                 Codec.BOOL.fieldOf("static").forGetter(Definition::stationary),
                 StringRepresentable.fromEnum(Harvest::values).fieldOf("harvest").forGetter(Definition::harvest),
                 ResourceLocation.CODEC.optionalFieldOf("food_category").forGetter(Definition::foodCategory),
-                Spawn.CODEC.optionalFieldOf("spawn").forGetter(Definition::spawn)
+                Spawn.CODEC.optionalFieldOf("spawn").forGetter(Definition::spawn),
+                Codec.STRING.validate(water -> List.of("cold", "temperate", "warm").contains(water)
+                        ? DataResult.success(water) : DataResult.error(() -> "Unknown burrow water: " + water))
+                        .listOf(1, 3).optionalFieldOf("burrow_waters", List.of()).forGetter(Definition::waters),
+                Codec.STRING.optionalFieldOf("reef_role", "").forGetter(Definition::reefRole)
         ).apply(instance, Definition::new));
     }
 
@@ -114,7 +123,8 @@ final class CoastalSpecies extends SimpleJsonResourceReloadListener {
             boolean builtInShell = Mari.SHELLFISH.stream().anyMatch(shell -> shell.type().get() == type);
             boolean builtInMobile = Mari.MOBILE.stream().anyMatch(mobile -> mobile.type().get() == type);
             if (type == null || type == EntityType.PLAYER || raw == Items.AIR
-                    || def.stationary() == (def.harvest() == Harvest.NET)
+                    || (def.burrows() && (def.spawn().isEmpty() || def.harvest() != Harvest.SHOVEL || !builtInShell))
+                    || def.stationary() == mobileHarvest(def.harvest())
                     || def.reused() == def.entity().getNamespace().equals(Mari.ID)
                     || (builtInShell && !def.stationary()) || (builtInMobile && def.stationary())) {
                 LOGGER.warn("Skipping coastal species {}: missing registry entry or inconsistent entity/harvest flags", id);

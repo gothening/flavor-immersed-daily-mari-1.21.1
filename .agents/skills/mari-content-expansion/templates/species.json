@@ -1,0 +1,49 @@
+{
+  "id": "example_species",
+  "kind": "species",
+  "ecology_modes": ["open"],
+  "zh_cn": "示例物种",
+  "en_us": "Example Species",
+  "source": "Independent entity art and ecological design required",
+  "pending": [
+    "Resolve actual species design, ecology, unique geometry and test"
+  ],
+  "ingredient_id": "raw_example_species",
+  "ingredient_zh_cn": "示例原料",
+  "ingredient_en_us": "Raw Example Species",
+  "static": true,
+  "buried": false,
+  "width": 0.4,
+  "height": 0.2,
+  "entity_texture": "content/entity/example_species.png",
+  "entity_model": "content/entity/example_species.json",
+  "art": {
+    "source": "content/art/raw_example_species.png"
+  },
+  "species_data": {
+    "entity": "flavor_immersed_daily_mari:example_species",
+    "ingredient": "flavor_immersed_daily_mari:raw_example_species",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "min_depth": 0,
+      "max_depth": 5,
+      "weight": 12,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    }
+  },
+  "reference": "flavor_immersed_daily_mari:pacific_abalone",
+  "blockbench_model": "content/entity/example_species.bbmodel",
+  "edible": true,
+  "nutrition": 2,
+  "saturation": 0.2,
+  "toxic": false
+}

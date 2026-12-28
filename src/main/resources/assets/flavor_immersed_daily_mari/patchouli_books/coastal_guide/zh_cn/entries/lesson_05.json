@@ -1,0 +1,48 @@
+{
+  "name": "3.2 礁石间的访客",
+  "category": "flavor_immersed_daily_mari:chapter_3",
+  "sortnum": 4,
+  "icon": "flavor_immersed_daily_mari:reef_cave",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "name": "礁石穴",
+      "multiblock": {
+        "pattern": [
+          [
+            "12"
+          ],
+          [
+            "0 "
+          ]
+        ],
+        "mapping": {
+          "0": "flavor_immersed_daily_mari:reef_cave[part=12]",
+          "1": "flavor_immersed_daily_mari:reef_rock[part=13]",
+          "2": "flavor_immersed_daily_mari:reef_rock[part=14]"
+        }
+      },
+      "enable_visualize": false,
+      "text": "天然礁石穴中常藏着龙虾、螃蟹等海产。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_0ffb31272b5e",
+      "slot0": "flavor_immersed_daily_mari:reef_rock",
+      "copy0": "礁石块$(br)天然礁石的组成部$(br)分。",
+      "slot1": "flavor_immersed_daily_mari:reef_cave",
+      "copy1": "礁石穴$(br)瞄准洞口露出的生$(br)物。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "scale": 1.0,
+      "text": "留意洞口露出的触须、眼睛或蟹钳。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_ad52b1776883",
+      "slot0": "flavor_immersed_daily_mari:coastal_tongs",
+      "copy0": "赶海钳$(br)对准露出的生物身体$(br)右键捕捉。只点击礁$(br)石无法获得海产。",
+      "copy1": "已经捕捉过生物的天然礁$(br)石穴，可能在次日清晨迎$(br)来新的访客。玩家自行摆$(br)放的装饰礁石穴则不会自$(br)然产生海产。"
+    }
+  ]
+}

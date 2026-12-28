@@ -1,0 +1,36 @@
+{
+  "parent": "flavor_immersed_daily_mari:tide_listener",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:coastal_guide"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.shoal_first.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.shoal_first.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "flavor_immersed_daily_mari:shoal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

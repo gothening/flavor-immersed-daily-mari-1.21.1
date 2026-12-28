@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily:stewedporkwithbrownsauce"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.home_three.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.home_three.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "consume_1": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:stewedporkwithbrownsauce"
+        }
+      }
+    },
+    "consume_2": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:spicytofu"
+        }
+      }
+    },
+    "consume_3": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:scrambledeggwithtomato"
+        }
+      }
+    }
+  }
+}

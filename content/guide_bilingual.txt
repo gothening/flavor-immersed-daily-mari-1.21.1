@@ -1,0 +1,131 @@
+碧海听潮生：赶海指南|Mari: A Guide to Coastal Foraging
+*海上明月共潮生。*|*Over the sea, the bright moon rises with the tide.*
+海浪轻抚岸边，礁石间藏着不为人知的生灵，沙地之下也有等待发现的珍宝。|Waves lap the shore. Curious creatures hide among the rocks, and treasures await beneath the sand.
+带上趁手的工具，沿着海岸走一走。从一只小小的贝壳，到餐桌上的一席海鲜，海边的生活正等待着你的探索。|Take your tools for a walk along the coast. From a tiny shell to a seafood feast, a whole seaside life awaits.
+#第一章 海畔初识|1 · By the Sea
+@1.1 海陆之间|1.1 Between Land and Sea
+在沙滩与海洋之间，有一片低平而湿润的土地，名为浅滩。|Between the beach and the ocean lies a low, damp stretch of land called the Shoal.
+这里生长着各色滨海植物，散布着天然礁石，也是寻找虾蟹、贝类和其他海洋生物的好地方。|Coastal plants grow among natural reefs here. Look for shrimp, crabs, shellfish and other marine life.
+与普通海岸相比，浅滩拥有更加丰富的海产资源。不妨沿着岸线走走，留意脚下的气孔与礁石间的动静。|Shoals are richer in seafood than ordinary shores. Walk the waterline, watching for air holes underfoot and movement among the rocks.
+浅滩不会自然生成敌对生物，但仍需留意从其他地方进入的怪物。|Hostile mobs do not spawn naturally on shoals, but monsters may wander in.
+@1.2 四时海岸|1.2 A Changing Coast
+不同气候的海岸孕育着不同的生灵。|Different coastal climates shelter different creatures.
+raw_arctic_surf_clam 北极贝|Arctic surf clam|冷水岸边的沙下。|Buried on cold shores.
+raw_snow_crab 雪蟹|Snow crab|在寒冷海岸寻找。|Look on cold shores.
+暖海岸、岩岸和红树林泥滩也各有独特的物种。|Warm shores, rocky coasts and mangrove mudflats each have their own species.
+清晨涨潮，傍晚退潮。退潮时，浪头偶尔会把浅水中的海星或小蟹送上岸。赶海不受潮时限制。|At dawn the tide rises. At dusk, breaking waves may carry a starfish or crab ashore. You can forage at any time.
+无论白天还是夜晚，都可以自在地探索海岸。|Explore freely by day or night.
+#第二章 工欲善其事|2 · Tools of the Trade
+@2.1 赶海工具|2.1 Foraging Tools
+不同海产生物需要使用不同的采集方式。|Different creatures call for different ways of gathering.
+**徒手**~对准能够直接拾取的海产生物，右键即可采集。|**Bare Hands**~Aim at a creature you can pick up directly and right-click.
+minecraft:iron_shovel 铲子|Shovel|找到气孔后挖开沙地，徒手拾取露出的贝类。|Dig at air holes, then pick up the exposed shellfish by hand.
+coastal_net 捕捞网|Coastal Net|手持网具，瞄准适合网捕的活动生物右键。|Hold the net and right-click a moving creature suited to netting.
+coastal_tongs 赶海钳|Coastal Tongs|对准虾蟹露出的身体右键，即使藏在礁石中也能捕捉。|Right-click an exposed crab or lobster, even inside a reef.
+若不确定某种生物需要使用什么工具，可以查阅生物辞典或对应物品的提示信息。|Unsure which tool to use? Consult the Biology Dictionary or the item's tooltip.
+#第三章 潮间寻珍|3 · Tidal Treasures
+@3.1 沙下的秘密|3.1 Beneath the Sand
+有些贝类喜欢将身体埋在沙地之下，只留下几个不起眼的气孔。|Some shellfish bury themselves in sand, leaving only tiny air holes.
+seaweed_sand_with_air_hole 含气孔的海藻沙|Seaweed Sand with Air Holes|留意表面小孔和偶尔冒出的气泡。|Look for tiny holes and occasional bubbles.
+minecraft:iron_shovel 铲子|Shovel|挖开气孔处的沙子，贝类便会现身。|Dig here to reveal the shellfish.
+换用其他工具也能使贝类现身，但它会很快重新钻沙。|Other tools expose shellfish but let them burrow again right away.
+!asiatic_hard_clam 用铲后约十秒内徒手右键拾取，否则它可能再次钻沙。|Right-click barehanded within about 10 seconds or it may burrow again.
+@3.2 礁石间的访客|3.2 Reef Visitors
+% 天然礁石穴中常藏着龙虾、螃蟹等海产。|Natural reef caves shelter lobsters, crabs and other sea life.
+reef_rock 礁石块|Reef Rock|天然礁石的组成部分。|Part of a natural reef.
+reef_cave 礁石穴|Reef Cave|瞄准洞口露出的生物。|Aim at the animal in the opening.
+!japanese_spiny_lobster 留意洞口露出的触须、眼睛或蟹钳。|Watch for antennae, eyes or claws at the entrance.
+coastal_tongs 赶海钳|Coastal Tongs|对准露出的生物身体右键捕捉。只点击礁石无法获得海产。|Right-click the exposed animal. Clicking the rock alone yields nothing.
+已经捕捉过生物的天然礁石穴，可能在次日清晨迎来新的访客。玩家自行摆放的装饰礁石穴则不会自然产生海产。|A natural cave you emptied may welcome a visitor next morning. Decorative caves placed by players never spawn seafood.
+@3.3 不要惊扰它们|3.3 A Gentle Approach
+!japanese_spiny_lobster 受击后可能完全缩藏，到次日清晨才探身。|A hit may make it hide until the next morning.
+!blue_swimming_crab 螃蟹受击会加速逃跑。直接用赶海钳更方便。|Hit crabs flee faster. Use tongs instead of chasing them.
+#第四章 百般海味|4 · Life Along the Shore
+@4.1 特殊的栖息习性|4.1 Hidden Habitats
+其他海产也可能出现在岩石表面、浅水、泥滩或礁石洞穴附近。不同的栖息环境值得反复探索。|Other creatures may appear on rocks, in shallows, on mudflats or near caves. Each habitat rewards another visit.
+埋沙贝类 · 留意海藻沙上的气孔。|Buried shellfish · Look for air holes in seaweed sand.
+flavor_immersed_daily_argo:raw_razor_clam 竹蛏|Bamboo razor clam|藏在沙面下。|Beneath the sand.
+raw_chinese_razor_clam 缢蛏|Chinese razor clam|埋身沙中。|Burrows in sand.
+raw_asiatic_hard_clam 文蛤|Asiatic hard clam|潜藏在气孔下。|Under air holes.
+flavor_immersed_daily_argo:raw_clam 菲律宾花蛤|Manila clam|栖身沙下。|In the sand.
+raw_white_hard_clam 白蛤|White hard clam|埋在沙里。|Buried in sand.
+raw_arctic_surf_clam 北极贝|Arctic surf clam|偏爱冷岸沙地。|Cold coastal sand.
+raw_blood_cockle 血蚶|Blood cockle|藏在沙层中。|Below the surface.
+raw_geoduck 象拔蚌|Geoduck|潜藏于沙下。|Burrows in sand.
+/
+龙虾只在天然礁石穴中自然栖息。|Lobsters live naturally only in reef caves.
+raw_japanese_spiny_lobster 日本龙虾|Japanese spiny lobster|留意洞口触须。|Check for antennae.
+raw_ornate_spiny_lobster 锦绣龙虾|Ornate spiny lobster|藏在礁穴内。|In reef caves.
+raw_slipper_lobster 琵琶虾|Slipper lobster|栖身礁穴。|Shelters in caves.
+flavor_immersed_daily_argo:raw_lobster 普通龙虾|Common lobster|在洞口寻找。|Check cave mouths.
+@4.2 收藏海边的记忆|4.2 Seaside Keepsakes
+海星、海葵、海胆以及部分甲壳类生物，不仅是海边独特的风景，也可以成为值得收藏的标本。|Starfish, anemones, sea urchins and some crustaceans are lovely sights and fine specimens to collect.
+specimen_common_starfish 海星标本|Starfish specimen|五臂向外舒展。|Five radiating arms.
+specimen_beadlet_anemone 红海葵标本|Beadlet anemone specimen|触手环绕口盘。|A ring of tentacles.
+specimen_long_spined_urchin 长棘海胆标本|Long-spined urchin specimen|长刺向外伸展。|Long slender spines.
+specimen_peacock_mantis_shrimp 雀尾螳螂虾标本|Peacock mantis shrimp specimen|色彩鲜艳的甲壳。|A colorful shell.
+部分标本能够直接摆放，用于装饰住宅、水族景观或海洋展览。|Place some specimens directly in homes, aquariums or marine exhibits.
+若想了解某种生物的名称、栖息环境与获取方式，可以查阅生物辞典。|For names, habitats and gathering methods, consult the Biology Dictionary.
+收集不同海岸的生物，建立属于自己的海洋收藏吧。|Gather creatures from different shores to build your own marine collection.
+#第五章 碧海芳草|5 · Coastal Flora
+@5.1 生机盎然的海藻沙|5.1 Living Sand
+seaweed_sand 海藻沙|Seaweed Sand|浅滩常见的沙子，表面覆盖绿色藻类。|Green algae cover this common shoal sand.
+seaweed_sand_with_air_hole 含气孔的海藻沙|Seaweed Sand with Air Holes|气孔提示沙下可能有贝类，可用铲子挖开。|Air holes hint at shellfish. Dig with a shovel.
+seaweed_dirt 海藻土|Seaweed Dirt|在湿润海岸和浅水底生长，精准采集可带回。|Grows on damp shores and shallow beds. Harvest with Silk Touch.
+一格深的沿海浅水里海产丰富。海藻沙和海藻土上会逐渐补充适生海产。|Look in knee-deep coastal water. Marine life returns to suitable seaweed sand and dirt over time.
+海藻沙只在上方有静止水源、旁边同高还有水源时向水源下的普通沙子蔓延。骨粉也需满足这些条件。|Sand spreads only under still water. A neighboring source at the same height and a source over the target are required, even with bone meal.
+当海藻沙的生长表面被其他方块遮盖时，它会逐渐退化为普通沙子。|Cover its growing surface with blocks and it slowly turns back to regular sand.
+在适合的水域中，海藻沙上还可以生长海草。|Seagrass can grow on it in suitable waters.
+海藻沙保留了普通沙子的大部分用途，也可以用于许多原本需要沙子的合成配方。|It retains most uses of sand, including many crafting recipes.
+@5.2 海风中的蕨与苔|5.2 Ferns and Mosses
+海岸与礁石旁常能见到这些蕨类。|Look for these ferns near shores and reefs.
+sea_spleenwort 海滨铁角蕨|Sea Spleenwort|叶片细密。|Fine leaflets.
+golden_leather_fern 卤蕨|Golden Leather Fern|羽状叶宽大。|Broad fronds.
+mangrove_fern 尖叶卤蕨|Mangrove Fern|新叶略带红褐色。|Reddish new leaves.
+/
+maritime_moss_block 海滨藓块|Maritime Moss Block|铺成海岸绿地。|Green ground cover.
+maritime_moss_carpet 海滨藓地毯|Maritime Moss Carpet|薄铺在地表。|A thin moss layer.
+dune_moss_block 沙丘扭口藓块|Dune Moss Block|点缀沙地。|For sandy gardens.
+dune_moss_carpet 沙丘扭口藓地毯|Dune Moss Carpet|薄铺沙地边缘。|Edge a sandy path.
+/
+salt_marsh_moss_block 宽叶细齿藓块|Salt Marsh Moss Block|装点水岸。|For waterside plots.
+salt_marsh_moss_carpet 宽叶细齿藓地毯|Salt Marsh Moss Carpet|薄铺水岸小径。|Line shore paths.
+这些植物可以使用骨粉繁殖。|Use bone meal to propagate these plants.
+滨海苔藓与普通苔藓相似，使用骨粉后能够向适合的周围地形扩展。水中的苔藓还可以长出海草。|Like ordinary moss, coastal moss spreads over suitable terrain with bone meal. Underwater moss can also grow seagrass.
+将它们带回家，为庭院、岩石景观或海滨小屋增添一抹绿意。|Bring some home to brighten a garden, rockery or seaside cottage.
+@5.3 多彩的海藻|5.3 Seaweed in Color
+浅滩与浅海中生长着形态各异的藻类。|Algae of many shapes grow on shoals and in shallow seas.
+sea_lettuce 石莼|Sea Lettuce|绿叶宽薄多褶。|Broad green folds.
+green_tide_algae 浒苔|Green Tide Algae|细长绿丝缠绕。|Tangled green threads.
+green_laver 礁膜|Green Laver|翠绿薄膜卷边。|Curled green film.
+laver 条斑紫菜|Laver|暗紫红色薄片。|Thin purple sheets.
+funori 海萝|Funori|红色细枝成束。|Fine red sprays.
+agar_seaweed 石花菜|Agar Seaweed|红褐细枝多次分叉。|Rust-red branchlets.
+thunberg_sargassum 鼠尾藻|Thunberg Sargassum|褐色主茎生侧枝。|Leafy brown stems.
+brown_bubble_algae 囊藻|Brown Bubble Algae|黄褐囊泡大小不一。|Round amber sacs.
+petalonia 鹅肠菜|Petalonia|黄褐长带微弯。|Curved tan ribbons.
+coralline_algae 珊瑚藻|Coralline Algae|粉红枝条分节。|Jointed pink branches.
+chondrus 角叉菜|Chondrus|扁平叶片分叉。|Forked flat blades.
+feather_algae 羽状羽藻|Feather Algae|两侧细枝如羽。|Feathery branches.
+使用剪刀可以完整采集藻类，徒手破坏则无法获得它们。|Use shears to harvest algae intact. Bare hands yield nothing.
+藻类可以附着在不同方向的方块表面，也能够使用骨粉繁殖。|Algae attach to different block faces and spread with bone meal.
+部分藻类可以进一步加工成独立的料理食材。植物与食材具有不同用途，具体加工方式可通过配方查看。|Some algae become separate cooking ingredients. Plants and ingredients have different uses. Check recipes for processing methods.
+#第六章 一席海鲜|6 · A Seafood Feast
+@6.1 从海岸到餐桌|6.1 Shore to Table
+赶海获得的虾蟹、贝类、龙虾及其他海产，可以用于制作各种海鲜料理。|Use shrimp, crabs, shellfish, lobsters and other finds in many seafood dishes.
+使用烟火凡人心及东篱南山居已有的烹饪器具，便可以体验蒸制、煮汤、炒制、烧烤等料理方式。|Steam, simmer soups, stir-fry and grill with the cooking equipment from Flavor Immersed Daily and its Argo expansion.
+不同海产拥有不同的料理用途。通过配方查看，可以了解需要准备的食材、调味品及烹饪器具。|Each catch has its uses. Check recipes for ingredients, seasonings and cookware.
+并非所有采集物都可以直接食用。部分生物或料理具有特殊的游戏内负面效果，食用前请留意物品提示。|Not everything can be eaten directly. Some creatures or dishes have negative effects in game. Check tooltips before eating.
+@6.2 海边的素味|6.2 Coastal Greens
+海岸带来的食材并不只有海鲜。|The coast offers more than seafood.
+紫菜可以加工成料理食材，与鸡蛋一同制作鲜美的紫菜蛋花汤。|Process laver into an ingredient and cook it with egg for a delicious egg drop soup.
+原版蕨、大型蕨和部分滨海蕨类也能入菜。|Ferns, large ferns and some coastal ferns can also be used in cooking.
+seaweed_egg_drop_soup 紫菜蛋花汤|Seaweed Egg Drop Soup|紫菜与蛋花同煮。|Laver in egg broth.
+cold_fern_salad 凉拌蕨菜|Cold Fern Salad|调味后凉拌。|Seasoned and chilled.
+garlic_fern 蒜蓉蕨菜|Garlic Stir-Fried Ferns|蒜末与蕨菜同炒。|Tossed with garlic.
+stir_fried_fern_with_pork 蕨菜炒肉丝|Stir-Fried Ferns with Pork|蕨菜搭配肉丝。|With strips of pork.
+seaweed_salad 凉拌海藻|Seaweed Salad|石莼、礁膜、海萝或鹅肠菜加醋和盐。|Dress sea lettuce, green laver, funori or petalonia with salt and vinegar.
+seaweed_soup 海藻汤|Seaweed Soup|用鼠尾藻等加净水与盐煮汤。|Simmer sargassum or other algae with clean water and salt.
+flavor_immersed_daily:omelette 煎蛋|Omelette|浒苔搭配鸡蛋和盐。|Add green tide algae, egg and salt.
+flavor_immersed_daily:jelly 果冻|Jelly|石花菜或角叉菜加糖和净水。|Use agar seaweed or chondrus with sugar and clean water.
+*愿每一次沿海漫步，都能带回新的发现。*|*May every walk along the shore bring a new discovery.*

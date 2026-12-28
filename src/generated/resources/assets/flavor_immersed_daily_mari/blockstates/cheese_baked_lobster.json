@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavor_immersed_daily_mari:block/food/cheese_baked_lobster",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "flavor_immersed_daily_mari:block/food/cheese_baked_lobster",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavor_immersed_daily_mari:block/food/cheese_baked_lobster",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavor_immersed_daily_mari:block/food/cheese_baked_lobster",
+      "y": 270
+    }
+  }
+}

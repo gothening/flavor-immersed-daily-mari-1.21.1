@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:fern",
+    "minecraft:large_fern",
+    "flavor_immersed_daily_mari:golden_leather_fern"
+  ]
+}

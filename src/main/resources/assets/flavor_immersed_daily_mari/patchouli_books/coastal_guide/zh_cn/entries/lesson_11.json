@@ -1,0 +1,48 @@
+{
+  "name": "5.3 多彩的海藻",
+  "category": "flavor_immersed_daily_mari:chapter_5",
+  "sortnum": 10,
+  "icon": "flavor_immersed_daily_mari:laver",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_d056edd4f26e",
+      "copy0": "浅滩与浅海中生长着形态$(br)各异的藻类。",
+      "slot1": "flavor_immersed_daily_mari:sea_lettuce",
+      "copy1": "石莼$(br)绿叶宽薄多褶。",
+      "slot2": "flavor_immersed_daily_mari:green_tide_algae",
+      "copy2": "浒苔$(br)细长绿丝缠绕。",
+      "slot3": "flavor_immersed_daily_mari:green_laver",
+      "copy3": "礁膜$(br)翠绿薄膜卷边。",
+      "slot4": "flavor_immersed_daily_mari:laver",
+      "copy4": "条斑紫菜$(br)暗紫红色薄片。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_6ecc199288d6",
+      "slot0": "flavor_immersed_daily_mari:funori",
+      "copy0": "海萝$(br)红色细枝成束。",
+      "slot1": "flavor_immersed_daily_mari:agar_seaweed",
+      "copy1": "石花菜$(br)红褐细枝多次分叉。",
+      "slot2": "flavor_immersed_daily_mari:thunberg_sargassum",
+      "copy2": "鼠尾藻$(br)褐色主茎生侧枝。",
+      "slot3": "flavor_immersed_daily_mari:brown_bubble_algae",
+      "copy3": "囊藻$(br)黄褐囊泡大小不一。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_6ecc199288d6",
+      "slot0": "flavor_immersed_daily_mari:petalonia",
+      "copy0": "鹅肠菜$(br)黄褐长带微弯。",
+      "slot1": "flavor_immersed_daily_mari:coralline_algae",
+      "copy1": "珊瑚藻$(br)粉红枝条分节。",
+      "slot2": "flavor_immersed_daily_mari:chondrus",
+      "copy2": "角叉菜$(br)扁平叶片分叉。",
+      "slot3": "flavor_immersed_daily_mari:feather_algae",
+      "copy3": "羽状羽藻$(br)两侧细枝如羽。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_ec4526057bbe",
+      "copy0": "使用剪刀可以完整采集藻$(br)类，徒手破坏则无法获得$(br)它们。",
+      "copy1": "藻类可以附着在不同方向$(br)的方块表面，也能够使用$(br)骨粉繁殖。",
+      "copy2": "部分藻类可以进一步加工$(br)成独立的料理食材。植物$(br)与食材具有不同用途，具$(br)体加工方式可通过配方查$(br)看。"
+    }
+  ]
+}

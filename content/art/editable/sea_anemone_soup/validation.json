@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "hard_failures": [],
+  "soft_warnings": [
+    {
+      "code": "small_clusters",
+      "message": "42 clusters are below minimum size"
+    }
+  ],
+  "metrics": {
+    "visible_colors": 28,
+    "counted_colors": 28,
+    "palette": [
+      "#330F00",
+      "#483E31",
+      "#513709",
+      "#571B2B",
+      "#6B5F50",
+      "#6C4B0F",
+      "#6F4D0F",
+      "#7A2936",
+      "#7A2937",
+      "#93743A",
+      "#973441",
+      "#993542",
+      "#9B3743",
+      "#A6874B",
+      "#A94149",
+      "#AC434B",
+      "#AC5A4A",
+      "#BC5052",
+      "#C58135",
+      "#CB5B59",
+      "#DA6660",
+      "#DB6861",
+      "#E19A4A",
+      "#E57C6D",
+      "#E77F70",
+      "#F8A185",
+      "#FBA789",
+      "#FFB08E"
+    ],
+    "alpha_values": [
+      0,
+      255
+    ],
+    "coverage": 0.453125,
+    "components": 68
+  }
+}

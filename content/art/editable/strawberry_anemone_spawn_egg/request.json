@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "asset_id": "strawberry_anemone_spawn_egg",
+  "description": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_strawberry_anemone.png; local anatomical family marking.",
+  "prompt": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_strawberry_anemone.png; local anatomical family marking.",
+  "asset_type": "static",
+  "style_profile": "coastal_item",
+  "project_root": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1",
+  "project_config": null,
+  "width": 16,
+  "height": 16,
+  "palette": {
+    "mode": "fixed",
+    "colors": [
+      "#1F070E",
+      "#531E25",
+      "#5E2229",
+      "#742B33",
+      "#9D3B45",
+      "#B34852",
+      "#D7675F",
+      "#D27172",
+      "#F5BFBB",
+      "#FCDAD6"
+    ],
+    "color_count": 10,
+    "max_colors": null,
+    "count_rule": "exact",
+    "source": "request",
+    "roles": {},
+    "role_masks": {}
+  },
+  "alpha": {
+    "mode": "binary",
+    "transparent_counts_as_color": false
+  },
+  "background": {
+    "mode": "transparent",
+    "color": "#000000"
+  },
+  "style": {
+    "profile": "clean_sprite",
+    "outline": "automatic",
+    "shading_levels": 2,
+    "dithering": "off"
+  },
+  "composition": {
+    "subject_scale": 0.8,
+    "alignment": "center",
+    "padding": 1
+  },
+  "downsample": {
+    "method": "area"
+  },
+  "references": {
+    "mode": "auto",
+    "paths": [],
+    "category": "any",
+    "minimum": 3,
+    "maximum": 6
+  },
+  "generation": {
+    "provider": "offline",
+    "variants": 3,
+    "candidates": null,
+    "seed": null,
+    "allow_image_generation": false,
+    "backend": null,
+    "model": "gpt-image-2",
+    "quality": "medium"
+  },
+  "cleanup": {
+    "remove_isolated_pixels": true,
+    "minimum_cluster_size": 2,
+    "binary_alpha": true,
+    "connectivity": 4,
+    "protected_mask": null
+  },
+  "animation": {
+    "frame_width": 32,
+    "frame_height": 32,
+    "frame_count": 1,
+    "columns": 1,
+    "rows": 1,
+    "actions": [],
+    "baseline_tolerance": 2,
+    "anchor_tolerance": 2
+  },
+  "patches": [],
+  "max_repair_rounds": 2,
+  "export": {
+    "preview_scale": 12,
+    "save_manifest": true,
+    "save_intermediate": true,
+    "output_dir": null,
+    "overwrite": false,
+    "promote": false,
+    "promote_to": null,
+    "aseprite": "auto"
+  }
+}

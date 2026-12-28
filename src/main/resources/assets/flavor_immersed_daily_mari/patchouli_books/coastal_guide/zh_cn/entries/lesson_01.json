@@ -1,0 +1,15 @@
+{
+  "name": "1.1 海陆之间",
+  "category": "flavor_immersed_daily_mari:chapter_1",
+  "sortnum": 0,
+  "icon": "flavor_immersed_daily_mari:seaweed_sand",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_9534d1eae017",
+      "copy0": "在沙滩与海洋之间，有一$(br)片低平而湿润的土地，名$(br)为浅滩。",
+      "copy1": "这里生长着各色滨海植$(br)物，散布着天然礁石，也$(br)是寻找虾蟹、贝类和其他$(br)海洋生物的好地方。",
+      "copy2": "与普通海岸相比，浅滩拥$(br)有更加丰富的海产资源。$(br)不妨沿着岸线走走，留意$(br)脚下的气孔与礁石间的动$(br)静。",
+      "copy3": "浅滩不会自然生成敌对生$(br)物，但仍需留意从其他地$(br)方进入的怪物。"
+    }
+  ]
+}

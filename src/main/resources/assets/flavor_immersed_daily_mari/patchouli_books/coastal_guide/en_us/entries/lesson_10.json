@@ -1,0 +1,42 @@
+{
+  "name": "5.2 Ferns and Mosses",
+  "category": "flavor_immersed_daily_mari:chapter_5",
+  "sortnum": 9,
+  "icon": "flavor_immersed_daily_mari:golden_leather_fern",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_518e20645e38",
+      "copy0": "Look for these ferns$(br)near shores and$(br)reefs.",
+      "slot1": "flavor_immersed_daily_mari:sea_spleenwort",
+      "copy1": "Sea Spleenwort$(br)Fine leaflets.",
+      "slot2": "flavor_immersed_daily_mari:golden_leather_fern",
+      "copy2": "Golden Leather$(br)Fern$(br)Broad fronds.",
+      "slot3": "flavor_immersed_daily_mari:mangrove_fern",
+      "copy3": "Mangrove Fern$(br)Reddish new$(br)leaves."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_19fb743b3a94",
+      "slot0": "flavor_immersed_daily_mari:maritime_moss_block",
+      "copy0": "Maritime Moss$(br)Block$(br)Green ground$(br)cover.",
+      "slot1": "flavor_immersed_daily_mari:maritime_moss_carpet",
+      "copy1": "Maritime Moss$(br)Carpet$(br)A thin moss layer.",
+      "slot2": "flavor_immersed_daily_mari:dune_moss_block",
+      "copy2": "Dune Moss Block$(br)For sandy$(br)gardens.",
+      "slot3": "flavor_immersed_daily_mari:dune_moss_carpet",
+      "copy3": "Dune Moss Carpet$(br)Edge a sandy$(br)path."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_3abd7fa48802",
+      "slot0": "flavor_immersed_daily_mari:salt_marsh_moss_block",
+      "copy0": "Salt Marsh Moss$(br)Block$(br)For waterside$(br)plots.",
+      "slot1": "flavor_immersed_daily_mari:salt_marsh_moss_carpet",
+      "copy1": "Salt Marsh Moss$(br)Carpet$(br)Line shore paths.",
+      "copy2": "Use bone meal to$(br)propagate these$(br)plants."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_afdf07fe1162",
+      "copy0": "Like ordinary moss,$(br)coastal moss spreads$(br)over suitable terrain$(br)with bone meal.$(br)Underwater moss can$(br)also grow seagrass.",
+      "copy1": "Bring some home to$(br)brighten a garden,$(br)rockery or seaside$(br)cottage."
+    }
+  ]
+}

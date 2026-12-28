@@ -3,7 +3,8 @@
     "add": [
       "#minecraft:is_beach",
       "#minecraft:is_ocean",
-      "minecraft:mangrove_swamp"
+      "minecraft:mangrove_swamp",
+      "flavor_immersed_daily_mari:shoal"
     ]
   }
 }

@@ -2,7 +2,8 @@
   "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
   "ingredient": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
   "static": false,
-  "harvest": "net",
+  "reef_role": "lobster",
+  "harvest": "tongs",
   "spawn": {
     "order": 1035,
     "weight": 25,

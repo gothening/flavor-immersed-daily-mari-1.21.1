@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:five_grains",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily:rice_porridge"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.porridge_five.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.porridge_five.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "consume_1": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:rice_porridge"
+        }
+      }
+    },
+    "consume_2": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:millietporridge"
+        }
+      }
+    },
+    "consume_3": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:kaoliangporridge"
+        }
+      }
+    },
+    "consume_4": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:greenbeanporridge"
+        }
+      }
+    },
+    "consume_5": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:eighttreasurecongee"
+        }
+      }
+    }
+  }
+}

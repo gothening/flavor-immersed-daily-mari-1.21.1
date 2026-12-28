@@ -9,6 +9,10 @@ import net.minecraft.client.model.geom.builders.CubeListBuilder;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.renderer.entity.MobRenderer;
+import net.minecraft.client.renderer.item.ItemProperties;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.world.entity.player.Player;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.neoforged.api.distmarker.Dist;
@@ -23,6 +27,19 @@ import java.util.Objects;
 
 @EventBusSubscriber(modid = Mari.ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 final class CoastalClient {
+    @SubscribeEvent
+    static void itemProperties(FMLClientSetupEvent event) {
+        event.enqueueWork(() -> {
+            for (var entry : GeneratedContent.OTHER) {
+                if (!entry.role().equals("tongs")) continue;
+                var item = BuiltInRegistries.ITEM.get(Mari.id(entry.id()));
+                ItemProperties.register(item, Mari.id("tongs_open"),
+                        (stack, level, user, seed) -> user instanceof Player player
+                                && player.getCooldowns().getCooldownPercent(item, 0F) > 0.3F ? 1F : 0F);
+            }
+        });
+    }
+
     @SubscribeEvent
     static void layers(EntityRenderersEvent.RegisterLayerDefinitions event) {
         for (var shell : Mari.SHELLFISH) {

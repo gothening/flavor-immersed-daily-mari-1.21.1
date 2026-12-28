@@ -1,0 +1,48 @@
+{
+  "name": "3.2 Reef Visitors",
+  "category": "flavor_immersed_daily_mari:chapter_3",
+  "sortnum": 4,
+  "icon": "flavor_immersed_daily_mari:reef_cave",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "name": "Reef Cave",
+      "multiblock": {
+        "pattern": [
+          [
+            "12"
+          ],
+          [
+            "0 "
+          ]
+        ],
+        "mapping": {
+          "0": "flavor_immersed_daily_mari:reef_cave[part=12]",
+          "1": "flavor_immersed_daily_mari:reef_rock[part=13]",
+          "2": "flavor_immersed_daily_mari:reef_rock[part=14]"
+        }
+      },
+      "enable_visualize": false,
+      "text": "Natural reef caves shelter lobsters, crabs and other sea life."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_0ffb31272b5e",
+      "slot0": "flavor_immersed_daily_mari:reef_rock",
+      "copy0": "Reef Rock$(br)Part of a natural$(br)reef.",
+      "slot1": "flavor_immersed_daily_mari:reef_cave",
+      "copy1": "Reef Cave$(br)Aim at the animal in$(br)the opening."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+      "scale": 1.0,
+      "text": "Watch for antennae, eyes or claws at the entrance."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_1218f6361279",
+      "slot0": "flavor_immersed_daily_mari:coastal_tongs",
+      "copy0": "Coastal Tongs$(br)Right-click the$(br)exposed animal.$(br)Clicking the rock$(br)alone yields$(br)nothing.",
+      "copy1": "A natural cave you$(br)emptied may welcome a$(br)visitor next morning.$(br)Decorative caves$(br)placed by players$(br)never spawn seafood."
+    }
+  ]
+}

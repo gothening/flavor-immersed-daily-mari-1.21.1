@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavor_immersed_daily_mari:block/food/coconut_crab_curry",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "flavor_immersed_daily_mari:block/food/coconut_crab_curry",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavor_immersed_daily_mari:block/food/coconut_crab_curry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavor_immersed_daily_mari:block/food/coconut_crab_curry",
+      "y": 270
+    }
+  }
+}

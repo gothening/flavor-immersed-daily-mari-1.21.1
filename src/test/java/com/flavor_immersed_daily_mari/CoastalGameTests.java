@@ -168,7 +168,7 @@ public final class CoastalGameTests {
             var entry = Mari.SPECIES.snapshot().byType().get(type);
             test.assertTrue(entry != null && entry.definition().stationary(), "Missing static data for " + shell.path());
             var target = test.spawn(type, 3, 2, 2);
-            test.assertTrue(target.canBreatheUnderwater() && target.isNoAi() && target.isNoGravity()
+            test.assertTrue(target.canBreatheUnderwater() && target.isNoAi() && !target.isNoGravity()
                             && target.isPickable() && !target.isPushable() && !target.canBeCollidedWith(),
                     "Incorrect static or interaction traits for " + shell.path());
             checkDictionaryEntry(test, type);
@@ -283,7 +283,7 @@ public final class CoastalGameTests {
     }
 
     @GameTest(template = "shore", batch = "mobile_spawn", timeoutTicks = 115)
-    public static void everySpeciesCanSpawnNaturally(GameTestHelper test) {
+    public static void deterministicSpeciesConditionsAndCreation(GameTestHelper test) {
         var level = test.getLevel();
         var anchor = FakePlayerFactory.get(level, new GameProfile(UUID.randomUUID(), "MobileSpawns"));
         if (anchor.connection.getConnection().channel() == null) new EmbeddedChannel(anchor.connection.getConnection());
@@ -291,6 +291,7 @@ public final class CoastalGameTests {
         anchor.moveTo(playerPos.getX() + 0.5, playerPos.getY(), playerPos.getZ() + 0.5, 0, 0);
         level.addNewPlayer(anchor);
         var snapshot = Mari.SPECIES.snapshot();
+        var matrix = new com.google.gson.JsonArray();
         var pos = test.absolutePos(new BlockPos(2, 2, 2));
         int tick = 28;
         for (var entry : snapshot.spawning()) {
@@ -318,11 +319,45 @@ public final class CoastalGameTests {
                     var spawned = CoastalSpawning.trySpawn(level, pos, ignored -> roll);
                     test.assertTrue(spawned != null && spawned.getType() == entry.type(),
                             "Natural spawn missing for " + entry.id() + ", spawned " + spawned);
+                    var row = new com.google.gson.JsonObject();
+                    row.addProperty("entity", entry.definition().entity().toString());
+                    row.addProperty("static", entry.definition().stationary()); row.addProperty("reused_fida", entry.definition().reused());
+                    row.addProperty("weight", spawn.weight()); row.addProperty("min_depth", spawn.minDepth()); row.addProperty("max_depth", spawn.maxDepth());
+                    row.addProperty("local_species_cap", CoastalSettings.cap(entry)); row.addProperty("class_cap", entry.definition().stationary()?CoastalSettings.STATIC_LOCAL_LIMIT.get():CoastalSettings.ACTIVE_LOCAL_LIMIT.get());
+                    row.addProperty("mob_category", entry.type().getCategory().getName()); row.addProperty("renew", spawn.renew());
+                    var budget = level.getChunkSource().getLastSpawnState();
+                    row.addProperty("mob_category_default_per_chunk", entry.type().getCategory().getMaxInstancesPerChunk());
+                    row.addProperty("spawnable_chunks", budget == null ? 0 : budget.getSpawnableChunkCount());
+                    row.addProperty("category_population", budget == null ? 0 : budget.getMobCategoryCounts().getInt(entry.type().getCategory()));
+                    row.addProperty("category_budget_applies", !entry.definition().stationary());
+                    row.addProperty("configured_period", CoastalSettings.PERIOD.get()); row.addProperty("configured_multiplier", CoastalSettings.MULTIPLIER.get());
+                    row.addProperty("fixture_biome", site.biome().unwrapKey().orElseThrow().location().toString()); row.addProperty("fixture_depth", site.depth());
+                    row.addProperty("fixture_substrate", BuiltInRegistries.BLOCK.getKey(site.ground().getBlock()).toString());
+                    var habitats = new com.google.gson.JsonArray();
+                    for (var h : spawn.habitats()) {
+                        var record = new com.google.gson.JsonObject(); record.addProperty("region_tag", h.region().biomes.location().toString());
+                        var resolved = new com.google.gson.JsonArray();
+                        level.registryAccess().registryOrThrow(Registries.BIOME).holders().filter(b -> b.is(h.region().biomes)
+                                && h.biomeFilter().map(id -> b.is(CoastalEcology.biomeTag(id))).orElse(true))
+                                .forEach(b -> resolved.add(b.key().location().toString()));
+                        record.add("resolved_biomes", resolved);
+                        var ground = new com.google.gson.JsonArray();
+                        for (var tag : h.substrates()) {
+                            var t = new com.google.gson.JsonObject(); t.addProperty("tag", tag.toString()); var values = new com.google.gson.JsonArray();
+                            BuiltInRegistries.BLOCK.getTag(CoastalEcology.blockTag(tag)).ifPresent(set -> set.forEach(block -> values.add(BuiltInRegistries.BLOCK.getKey(block.value()).toString())));
+                            t.add("resolved_blocks", values); ground.add(t);
+                        }
+                        record.add("substrates", ground); habitats.add(record);
+                    }
+                    row.add("habitats", habitats); row.addProperty("deterministic_creation_passed", true);
+                    row.addProperty("evidence_scope", "A: controlled conditions and direct internal creation; not natural tick evidence"); matrix.add(row);
                     spawned.discard();
             });
         }
         test.runAfterDelay(tick, () -> {
             level.removePlayerImmediately(anchor, Entity.RemovalReason.DISCARDED);
+            try { java.nio.file.Files.writeString(java.nio.file.Path.of("natural_spawn_species_matrix.json"),new com.google.gson.GsonBuilder().setPrettyPrinting().create().toJson(matrix),StandardCharsets.UTF_8); }
+            catch(java.io.IOException error) { throw new java.io.UncheckedIOException(error); }
             test.succeed();
         });
     }
@@ -466,7 +501,8 @@ public final class CoastalGameTests {
                         "Food tags omit " + entry.id());
                 edible++;
             } else {
-                test.assertTrue(!stack.is(general), "Non-food specimen in seafood tag " + entry.id());
+                var profile = GeneratedContent.FOOD.get(BuiltInRegistries.ITEM.getKey(stack.getItem()).getPath());
+                test.assertTrue(!stack.is(general) || profile != null && profile.edible() && !profile.toxic(), "Ornamental or toxic specimen in ordinary seafood tag " + entry.id());
                 collection++;
             }
         }

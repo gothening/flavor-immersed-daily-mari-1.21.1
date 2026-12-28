@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "flavor_immersed_daily_mari:raw_sea_lettuce",
+    "flavor_immersed_daily_mari:raw_green_tide_algae",
+    "flavor_immersed_daily_mari:raw_green_laver",
+    "flavor_immersed_daily_mari:raw_laver",
+    "flavor_immersed_daily_mari:raw_funori",
+    "flavor_immersed_daily_mari:raw_agar_seaweed",
+    "flavor_immersed_daily_mari:raw_thunberg_sargassum",
+    "flavor_immersed_daily_mari:raw_chondrus",
+    "flavor_immersed_daily_mari:raw_petalonia"
+  ]
+}

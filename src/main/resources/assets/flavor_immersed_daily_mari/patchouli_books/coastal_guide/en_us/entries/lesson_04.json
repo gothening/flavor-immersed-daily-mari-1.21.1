@@ -1,0 +1,26 @@
+{
+  "name": "3.1 Beneath the Sand",
+  "category": "flavor_immersed_daily_mari:chapter_3",
+  "sortnum": 3,
+  "icon": "flavor_immersed_daily_mari:seaweed_sand_with_air_hole",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_3fec608bf5df",
+      "copy0": "Some shellfish bury$(br)themselves in sand,$(br)leaving only tiny air$(br)holes.",
+      "slot1": "flavor_immersed_daily_mari:seaweed_sand_with_air_hole",
+      "copy1": "Seaweed Sand with$(br)Air Holes$(br)Look for tiny$(br)holes and$(br)occasional$(br)bubbles."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_b96ab35c0a4e",
+      "slot0": "minecraft:iron_shovel",
+      "copy0": "Shovel$(br)Dig here to reveal$(br)the shellfish.",
+      "copy1": "Other tools expose$(br)shellfish but let them$(br)burrow again right$(br)away."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+      "scale": 1.0,
+      "text": "Right-click barehanded within about 10 seconds or it may burrow again."
+    }
+  ]
+}

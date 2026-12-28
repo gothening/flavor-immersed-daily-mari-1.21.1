@@ -1,0 +1,72 @@
+{
+  "components": [
+    {
+      "type": "patchouli:text",
+      "text": "#copy0",
+      "x": 0,
+      "y": 0,
+      "max_width": 116,
+      "line_height": 9
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#slot1",
+      "x": 0,
+      "y": 31,
+      "link_recipe": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#copy1",
+      "x": 21,
+      "y": 31,
+      "max_width": 95,
+      "line_height": 9
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#slot2",
+      "x": 0,
+      "y": 63,
+      "link_recipe": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#copy2",
+      "x": 21,
+      "y": 63,
+      "max_width": 95,
+      "line_height": 9
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#slot3",
+      "x": 0,
+      "y": 95,
+      "link_recipe": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#copy3",
+      "x": 21,
+      "y": 95,
+      "max_width": 95,
+      "line_height": 9
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#slot4",
+      "x": 0,
+      "y": 118,
+      "link_recipe": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#copy4",
+      "x": 21,
+      "y": 118,
+      "max_width": 95,
+      "line_height": 9
+    }
+  ]
+}

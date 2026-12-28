@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:petalonia"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:raw_petalonia",
+    "count": 1
+  }
+}

@@ -1,3 +1,6 @@
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.148'
@@ -12,11 +15,11 @@ def upstreamMods = providers.gradleProperty('upstreamMods').orElse('libs')
 def runtimeMods = fileTree(dir: upstreamMods.get(), include: [
     '*flavor_immersed_daily*.jar', '*biology-dictionary*.jar',
     '*Patchouli*.jar', 'architectury-*.jar', 'cloth-config-*.jar'
-])
+], exclude: '*flavor_immersed_daily_mari*.jar')
 configurations.testRuntimeOnly.extendsFrom configurations.runtimeOnly
 dependencies {
     runtimeOnly runtimeMods
-    compileOnly fileTree(dir: upstreamMods.get(), include: ['*flavor_immersed_daily_argo*.jar'])
+    compileOnly fileTree(dir: upstreamMods.get(), include: ['*Patchouli*.jar', '*flavor_immersed_daily_argo*.jar'])
 }
 
 def includeGameTests = gradle.startParameter.taskNames.any { it.endsWith('runGameTestServer') }
@@ -41,6 +44,7 @@ neoForge {
             type = 'gameTestServer'
             if (includeGameTests) sourceSet = sourceSets.test
             systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+            systemProperty 'mari.spawnDiagnostics', 'true'
         }
         data {
             data()
@@ -52,7 +56,12 @@ neoForge {
 }
 
 sourceSets.main.resources.srcDir 'src/generated/resources'
+sourceSets.main.java.srcDir 'src/generated/java'
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
 tasks.named('processResources', ProcessResources) {
     exclude '.cache/**'
     inputs.property 'mod_version', mod_version
@@ -71,3 +80,64 @@ tasks.named('test', Test) {
     // src/test contains in-game tests, which are run by runGameTestServer.
     failOnNoDiscoveredTests = false
 }
+
+// Runs only the NBT and transition checks. No game bootstrap or game test classes.
+def burrowTestClasses = tasks.register('compileBurrowTest', JavaCompile) {
+    source 'tools/shoreline/BurrowTest.java'
+    classpath = sourceSets.main.output.classesDirs + sourceSets.main.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('classes/burrowTest')
+    options.compilerArgs.add('-proc:none')
+}
+tasks.register('burrowTest', JavaExec) {
+    dependsOn burrowTestClasses
+    classpath = files(burrowTestClasses.flatMap { it.destinationDirectory }) + sourceSets.main.output.classesDirs + sourceSets.main.compileClasspath
+    mainClass = 'com.flavor_immersed_daily_mari.BurrowTest'
+    enableAssertions = true
+    workingDir = layout.buildDirectory.get().asFile
+}
+
+
+tasks.named('build') {
+    doLast {
+        def configured = providers.gradleProperty('trailblazeModsDir').getOrElse(
+                'D:/06_Games_of_all_kinds/Games_Minecraft/.minecraft/versions/[开拓者日志]As We Trailblaze 0.0.7/mods')
+        if (!providers.gradleProperty('trailblazeModsDir').isPresent() && !new File(configured).isDirectory()) return
+        def mods = file(configured)
+        if (!mods.isDirectory()) throw new GradleException('Trailblaze mods directory missing: ' + mods)
+        def source = tasks.named('jar', Jar).get().archiveFile.get().asFile.toPath()
+        def installed = mods.listFiles().findAll {
+            it.isFile() && it.name ==~ /(?:\[[^\]]+\]\s*)?flavor_immersed_daily_mari(?:-1\.21\.1-[0-9]{8}v[0-9]+(?:-hotfix[0-9]+)?|_(?:1\.21\.1_)?[0-9]{8}_v[0-9]+)\.jar/
+        }
+        if (installed.size() > 1) throw new GradleException('Multiple Mari JARs in ' + mods)
+        def target = mods.toPath().resolve(source.fileName)
+        def old = installed ? installed[0].toPath() : null
+        def files = Files
+        if (old == target && files.mismatch(source, target) == -1) {
+            logger.lifecycle('Trailblaze Mari already current: ' + target.fileName)
+            return
+        }
+        def staged = files.createTempFile(mods.toPath(), 'mari-install-', '.tmp')
+        try {
+            files.copy(source, staged, StandardCopyOption.REPLACE_EXISTING)
+            if (files.mismatch(source, staged) != -1) throw new GradleException('Mari copy verification failed')
+            files.move(staged, target)
+            if (old != null && old != target) {
+                try {
+                    files.delete(old)
+                } catch (IOException error) {
+                    files.delete(target)
+                    throw error
+                }
+            }
+            logger.lifecycle('Installed Trailblaze Mari: ' + target.fileName)
+        } finally {
+            files.deleteIfExists(staged)
+        }
+    }
+}
+
+
+ext.fidMinecraft = '1.21.1'
+ext.fidChinese = '碧海听潮生'
+ext.fidEnglish = 'mari'
+apply from: 'fid-release.gradle'

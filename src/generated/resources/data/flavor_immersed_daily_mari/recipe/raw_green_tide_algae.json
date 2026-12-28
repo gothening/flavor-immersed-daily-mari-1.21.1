@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:green_tide_algae"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:raw_green_tide_algae",
+    "count": 1
+  }
+}

@@ -23,10 +23,12 @@ final class CoastalData {
         generator.addProvider(event.includeServer(), new BlockTagsProvider(
                 output, event.getLookupProvider(), Mari.ID, event.getExistingFileHelper()) {
             @Override protected void addTags(net.minecraft.core.HolderLookup.Provider lookup) {
-                tag(CoastalEcology.SAND).add(Blocks.SAND, Blocks.RED_SAND)
+                tag(CoastalEcology.SAND).add(Blocks.SAND, Blocks.RED_SAND, SeaweedSand.SAND.get(), SeaweedSand.HOLE.get())
+                        .addOptional(ResourceLocation.fromNamespaceAndPath("spawn", "algal_sand"))
                         .addOptionalTag(TagKey.create(Registries.BLOCK, ResourceLocation.parse("c:sands")));
                 tag(CoastalEcology.MUD).add(Blocks.MUD);
-                tag(CoastalEcology.ROCK).add(Blocks.STONE, Blocks.ANDESITE, Blocks.GRAVEL, Blocks.COBBLESTONE)
+                tag(CoastalEcology.ROCK).add(Blocks.STONE, Blocks.ANDESITE, Blocks.GRAVEL, Blocks.COBBLESTONE,
+                                SeaweedSand.GRAVEL.get(), SeaweedSand.STONE.get())
                         .addOptionalTag(TagKey.create(Registries.BLOCK, ResourceLocation.parse("c:stones")));
                 tag(CoastalEcology.blockTag(Mari.id("substrate/reef")))
                         .add(Blocks.TUBE_CORAL_BLOCK, Blocks.BRAIN_CORAL_BLOCK, Blocks.BUBBLE_CORAL_BLOCK,

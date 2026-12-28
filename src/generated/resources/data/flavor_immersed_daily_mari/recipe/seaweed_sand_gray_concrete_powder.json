@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "concrete_powder",
+  "ingredients": [
+    {
+      "item": "minecraft:gray_dye"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:plain_sand"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:plain_sand"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:plain_sand"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:plain_sand"
+    },
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "item": "minecraft:gravel"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "minecraft:gray_concrete_powder"
+  }
+}

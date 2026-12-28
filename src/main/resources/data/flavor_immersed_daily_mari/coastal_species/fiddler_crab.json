@@ -2,7 +2,8 @@
   "entity": "flavor_immersed_daily_mari:fiddler_crab",
   "ingredient": "flavor_immersed_daily_mari:specimen_fiddler_crab",
   "static": false,
-  "harvest": "net",
+  "reef_role": "crab",
+  "harvest": "tongs",
   "spawn": {
     "order": 1030,
     "weight": 80,

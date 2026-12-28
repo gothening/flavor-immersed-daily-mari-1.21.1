@@ -1,0 +1,9 @@
+{
+  "schema": 2,
+  "changes": {
+    "BURROW_SPECIES_MAPPING.json": {
+      "before": null,
+      "after": "a9807ba5a333aabbde14674d052d87d7e859771ee5b8ff78900f87a6a3382189"
+    }
+  }
+}

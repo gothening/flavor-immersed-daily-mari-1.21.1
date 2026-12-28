@@ -1,0 +1,43 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_algae",
+  "display": {
+    "icon": {
+      "id": "minecraft:bone_meal"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.bonemeal_sand.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.bonemeal_sand.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "flavor_immersed_daily_mari:seaweed_sand"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "minecraft:bone_meal"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1770 @@
+[
+  {
+    "entity": "flavor_immersed_daily_mari:acorn_barnacle",
+    "ingredient": "flavor_immersed_daily_mari:specimen_acorn_barnacle",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1045,
+      "weight": 80,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:arctic_surf_clam",
+    "ingredient": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "cold"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
+    "spawn": {
+      "order": 1053,
+      "weight": 25,
+      "max_depth": 5,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:asiatic_hard_clam",
+    "ingredient": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "temperate",
+      "warm"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
+    "spawn": {
+      "order": 1047,
+      "weight": 65,
+      "max_depth": 5,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:bamboo_razor_clam",
+    "ingredient": "flavor_immersed_daily_argo:raw_razor_clam",
+    "reuse_upstream": false,
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "temperate",
+      "warm"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_razor_clams",
+    "spawn": {
+      "order": 20,
+      "weight": 45,
+      "group_size": 1,
+      "max_depth": 5,
+      "local_cap": 4,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:bay_scallop",
+    "ingredient": "flavor_immersed_daily_mari:raw_bay_scallop",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_scallops",
+    "spawn": {
+      "order": 1041,
+      "weight": 55,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:beadlet_anemone",
+    "ingredient": "flavor_immersed_daily_mari:specimen_beadlet_anemone",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1001,
+      "weight": 60,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:blood_cockle",
+    "ingredient": "flavor_immersed_daily_mari:raw_blood_cockle",
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "warm"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_cockles",
+    "spawn": {
+      "order": 1050,
+      "weight": 40,
+      "max_depth": 5,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:blue_mussel",
+    "ingredient": "flavor_immersed_daily_mari:raw_blue_mussel",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_mussels",
+    "spawn": {
+      "order": 1043,
+      "weight": 65,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:blue_swimming_crab",
+    "ingredient": "flavor_immersed_daily_mari:raw_blue_swimming_crab",
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1032,
+      "weight": 40,
+      "max_depth": 6,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:brown_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_brown_crab",
+    "reuse_upstream": true,
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "spawn": {
+      "order": 80,
+      "weight": 40,
+      "group_size": 1,
+      "max_depth": 10,
+      "local_cap": 3,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:chinese_razor_clam",
+    "ingredient": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "temperate",
+      "warm"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_razor_clams",
+    "spawn": {
+      "order": 1049,
+      "weight": 60,
+      "max_depth": 5,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:coconut_crab",
+    "ingredient": "flavor_immersed_daily_mari:specimen_coconut_crab",
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1029,
+      "weight": 8,
+      "max_depth": 0,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ],
+      "min_depth": 0
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:common_starfish",
+    "ingredient": "flavor_immersed_daily_mari:specimen_common_starfish",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1015,
+      "weight": 65,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:fida_oyster",
+    "ingredient": "flavor_immersed_daily_argo:raw_oyster",
+    "reuse_upstream": false,
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_oysters",
+    "spawn": {
+      "order": 40,
+      "weight": 70,
+      "group_size": 1,
+      "max_depth": 6,
+      "local_cap": 4,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/mud",
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:fida_scallop",
+    "ingredient": "flavor_immersed_daily_argo:raw_scallop",
+    "reuse_upstream": false,
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_scallops",
+    "spawn": {
+      "order": 30,
+      "weight": 40,
+      "group_size": 1,
+      "max_depth": 8,
+      "local_cap": 4,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ],
+          "biome_filter": "minecraft:is_beach"
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:fiddler_crab",
+    "ingredient": "flavor_immersed_daily_mari:specimen_fiddler_crab",
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1030,
+      "weight": 80,
+      "max_depth": 1,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ],
+      "min_depth": 0
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:geoduck",
+    "ingredient": "flavor_immersed_daily_mari:raw_geoduck",
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "cold",
+      "temperate"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
+    "spawn": {
+      "order": 1051,
+      "weight": 10,
+      "max_depth": 5,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:giant_green_anemone",
+    "ingredient": "flavor_immersed_daily_mari:specimen_giant_green_anemone",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1002,
+      "weight": 45,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:giant_tiger_prawn",
+    "ingredient": "flavor_immersed_daily_mari:raw_giant_tiger_prawn",
+    "static": false,
+    "harvest": "net",
+    "spawn": {
+      "order": 1018,
+      "weight": 40,
+      "max_depth": 6,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:glass_sea_squirt",
+    "ingredient": "flavor_immersed_daily_mari:specimen_glass_sea_squirt",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1008,
+      "weight": 20,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:hairy_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_hairy_crab",
+    "reuse_upstream": true,
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "spawn": {
+      "order": 120,
+      "weight": 30,
+      "group_size": 1,
+      "max_depth": 6,
+      "local_cap": 3,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "estuary",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:hermit_crab",
+    "ingredient": "flavor_immersed_daily_mari:specimen_hermit_crab",
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1031,
+      "weight": 75,
+      "max_depth": 1,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ],
+      "min_depth": 0
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:horse_dung_urchin",
+    "ingredient": "flavor_immersed_daily_argo:raw_sea_urchin",
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
+    "spawn": {
+      "order": 1011,
+      "weight": 45,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:japanese_mantis_shrimp",
+    "ingredient": "flavor_immersed_daily_argo:raw_mantis_shrimp",
+    "static": false,
+    "reef_role": "guest",
+    "harvest": "net",
+    "spawn": {
+      "order": 1022,
+      "weight": 30,
+      "max_depth": 6,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_mantis_shrimps",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:japanese_sea_cucumber",
+    "ingredient": "flavor_immersed_daily_argo:raw_sea_cucumber",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_sea_cucumbers",
+    "spawn": {
+      "order": 1016,
+      "weight": 25,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:japanese_spiny_lobster",
+    "ingredient": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+    "static": false,
+    "reef_role": "lobster",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1035,
+      "weight": 25,
+      "max_depth": 6,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:king_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_king_crab",
+    "reuse_upstream": true,
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "spawn": {
+      "order": 90,
+      "weight": 15,
+      "group_size": 1,
+      "max_depth": 64,
+      "local_cap": 2,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:kuruma_prawn",
+    "ingredient": "flavor_immersed_daily_mari:raw_kuruma_prawn",
+    "static": false,
+    "harvest": "net",
+    "spawn": {
+      "order": 1019,
+      "weight": 35,
+      "max_depth": 6,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:lobster",
+    "ingredient": "flavor_immersed_daily_argo:raw_lobster",
+    "reuse_upstream": true,
+    "static": false,
+    "reef_role": "lobster",
+    "harvest": "tongs",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
+    "spawn": {
+      "order": 100,
+      "weight": 25,
+      "group_size": 1,
+      "max_depth": 12,
+      "local_cap": 2,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:long_spined_urchin",
+    "ingredient": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "spawn": {
+      "order": 1014,
+      "weight": 12,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:manila_clam",
+    "ingredient": "flavor_immersed_daily_argo:raw_clam",
+    "reuse_upstream": false,
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "temperate",
+      "warm"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
+    "spawn": {
+      "order": 10,
+      "weight": 100,
+      "group_size": 1,
+      "max_depth": 5,
+      "local_cap": 5,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:mud_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_mud_crab",
+    "reuse_upstream": true,
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "spawn": {
+      "order": 70,
+      "weight": 45,
+      "group_size": 1,
+      "max_depth": 6,
+      "local_cap": 3,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/mud",
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:northern_shrimp",
+    "ingredient": "flavor_immersed_daily_mari:raw_northern_shrimp",
+    "static": false,
+    "harvest": "net",
+    "spawn": {
+      "order": 1021,
+      "weight": 35,
+      "max_depth": 9,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:ornate_spiny_lobster",
+    "ingredient": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+    "static": false,
+    "reef_role": "lobster",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1036,
+      "weight": 10,
+      "max_depth": 6,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:pacific_abalone",
+    "ingredient": "flavor_immersed_daily_argo:raw_abalone",
+    "reuse_upstream": false,
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_abalones",
+    "spawn": {
+      "order": 110,
+      "weight": 20,
+      "group_size": 1,
+      "max_depth": 8,
+      "local_cap": 3,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:pacific_oyster",
+    "ingredient": "flavor_immersed_daily_mari:raw_pacific_oyster",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_oysters",
+    "spawn": {
+      "order": 1042,
+      "weight": 70,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:peacock_mantis_shrimp",
+    "ingredient": "flavor_immersed_daily_mari:specimen_peacock_mantis_shrimp",
+    "static": false,
+    "reef_role": "guest",
+    "harvest": "net",
+    "spawn": {
+      "order": 1023,
+      "weight": 10,
+      "max_depth": 6,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        },
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:plumose_anemone",
+    "ingredient": "flavor_immersed_daily_mari:specimen_plumose_anemone",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1005,
+      "weight": 12,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:prawn",
+    "ingredient": "flavor_immersed_daily_argo:raw_prawn",
+    "reuse_upstream": true,
+    "static": false,
+    "harvest": "net",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
+    "spawn": {
+      "order": 50,
+      "weight": 65,
+      "group_size": 1,
+      "max_depth": 8,
+      "local_cap": 3,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:purple_sea_urchin",
+    "ingredient": "flavor_immersed_daily_mari:raw_purple_sea_urchin",
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
+    "spawn": {
+      "order": 1010,
+      "weight": 55,
+      "max_depth": 8,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:red_sea_squirt",
+    "ingredient": "flavor_immersed_daily_mari:specimen_red_sea_squirt",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1009,
+      "weight": 30,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:red_sea_urchin",
+    "ingredient": "flavor_immersed_daily_mari:raw_red_sea_urchin",
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_sea_urchins",
+    "spawn": {
+      "order": 1012,
+      "weight": 25,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:sea_pineapple",
+    "ingredient": "flavor_immersed_daily_mari:raw_sea_pineapple",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_sea_squirts",
+    "spawn": {
+      "order": 1006,
+      "weight": 45,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:sea_whelk",
+    "ingredient": "flavor_immersed_daily_mari:raw_sea_whelk",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_whelks",
+    "spawn": {
+      "order": 1044,
+      "weight": 40,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:slate_pencil_urchin",
+    "ingredient": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "spawn": {
+      "order": 1013,
+      "weight": 20,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:slipper_lobster",
+    "ingredient": "flavor_immersed_daily_mari:raw_slipper_lobster",
+    "static": false,
+    "reef_role": "lobster",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1037,
+      "weight": 25,
+      "max_depth": 6,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_lobsters",
+    "modes": [
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:snakelocks_anemone",
+    "ingredient": "flavor_immersed_daily_mari:specimen_snakelocks_anemone",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1004,
+      "weight": 25,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:snow_crab",
+    "ingredient": "flavor_immersed_daily_mari:raw_snow_crab",
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "spawn": {
+      "order": 1028,
+      "weight": 20,
+      "max_depth": 9,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:stalked_sea_squirt",
+    "ingredient": "flavor_immersed_daily_mari:specimen_stalked_sea_squirt",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1007,
+      "weight": 25,
+      "max_depth": 8,
+      "local_cap": 2,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:strawberry_anemone",
+    "ingredient": "flavor_immersed_daily_mari:specimen_strawberry_anemone",
+    "static": true,
+    "harvest": "hand",
+    "spawn": {
+      "order": 1003,
+      "weight": 35,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_argo:swimming_crab",
+    "ingredient": "flavor_immersed_daily_argo:raw_swimming_crab",
+    "reuse_upstream": true,
+    "static": false,
+    "reef_role": "crab",
+    "harvest": "tongs",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_crabs",
+    "spawn": {
+      "order": 60,
+      "weight": 65,
+      "group_size": 1,
+      "max_depth": 8,
+      "local_cap": 3,
+      "renew": true,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:variegated_abalone",
+    "ingredient": "flavor_immersed_daily_mari:raw_variegated_abalone",
+    "static": true,
+    "reef_role": "guest",
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_abalones",
+    "spawn": {
+      "order": 1038,
+      "weight": 35,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "rocky_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        },
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:crab_substrate",
+            "flavor_immersed_daily_mari:substrate/reef"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "reef"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:white_hard_clam",
+    "ingredient": "flavor_immersed_daily_mari:raw_white_hard_clam",
+    "static": true,
+    "harvest": "shovel",
+    "burrow_waters": [
+      "temperate",
+      "warm"
+    ],
+    "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
+    "spawn": {
+      "order": 1052,
+      "weight": 70,
+      "max_depth": 5,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open",
+      "burrow"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:whiteleg_shrimp",
+    "ingredient": "flavor_immersed_daily_mari:raw_whiteleg_shrimp",
+    "static": false,
+    "harvest": "net",
+    "spawn": {
+      "order": 1020,
+      "weight": 60,
+      "max_depth": 6,
+      "local_cap": 4,
+      "habitats": [
+        {
+          "region": "warm_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "mangrove_mudflat",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:substrate/mud"
+          ]
+        }
+      ]
+    },
+    "food_category": "flavor_immersed_daily_mari:foods/raw_shrimps",
+    "modes": [
+      "open"
+    ]
+  },
+  {
+    "entity": "flavor_immersed_daily_mari:yesso_scallop",
+    "ingredient": "flavor_immersed_daily_mari:raw_yesso_scallop",
+    "static": true,
+    "harvest": "hand",
+    "food_category": "flavor_immersed_daily_mari:foods/raw_scallops",
+    "spawn": {
+      "order": 1040,
+      "weight": 40,
+      "max_depth": 8,
+      "local_cap": 3,
+      "habitats": [
+        {
+          "region": "sandy_shore",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand"
+          ]
+        },
+        {
+          "region": "cold_ocean",
+          "substrates": [
+            "flavor_immersed_daily_mari:substrate/sand",
+            "flavor_immersed_daily_mari:crab_substrate"
+          ]
+        }
+      ]
+    },
+    "modes": [
+      "open"
+    ]
+  }
+]

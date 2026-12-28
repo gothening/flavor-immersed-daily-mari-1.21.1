@@ -1,16 +1,16 @@
 # 运行时物种定义
 
-服务端在首次载入世界及资源重载时读取 `data/<namespace>/coastal_species/<path>.json`。数据包路径就是物种唯一 ID。运行时仅加载已完成的 12 项。开发 Registry v1.1 保留 54 项物种及审核状态。
+服务端在首次载入世界及资源重载时读取 `data/<namespace>/coastal_species/<path>.json`。数据包路径就是物种唯一 ID。当前发布数据为 55 项，关联 48 种本地实体与 7 种 FIDA 实体；历史开发 Registry 不代替实际运行数据。
 
 | 字段 | 含义 |
 |---|---|
 | `entity`、`ingredient` | 分别解析为已注册 EntityType 和非空气物品 |
 | `reuse_upstream` | 上游实体填 true，附属自己的实体填 false |
-| `static`、`harvest` | 静态实体使用 hand 或 shovel，活动实体使用 net |
-| `food_category` | 食材分类 ID，供后续配方使用，当前不自动注册物品标签 |
+| `static`、`harvest` | 静态实体使用 hand 或 shovel，活动虾类或虾蛄使用 net，蟹类及龙虾使用 tongs |
+| `food_category` | 食材分类 ID。扩展生成器按参考物品和适用标签扩展新原料 |
 | `spawn.order` / `weight` | 同栏抽签的稳定顺序与权重，默认顺序 1000，权重 1–10000 |
-| `spawn.group_size` / `max_depth` | 每次最多生成 1–4 只，允许水深上限 1–32 格 |
-| `spawn.min_depth` | 最浅连续水深，默认 1 格。0 允许在有可支撑基底的干岸尝试。需与 `max_depth` 同在 0–32 范围内，且不超过其值。 |
+| `spawn.group_size` / `max_depth` | 每次最多生成 1–4 只；水深上限 0–64 格，按物种设定，不将全部物种扩大到深海 |
+| `spawn.min_depth` | 最浅连续水深，默认 1 格。0 允许在有可支撑基底的干岸尝试。需与 `max_depth` 同在 0–64 范围内，且不超过其值。 |
 | `spawn.local_cap` / `renew` | 局部同种上限 0–64，renew 决定是否参加附属周期补充，默认 true |
 | `spawn.habitats` | 1–12 个备选栖息地。每项需要 region、至少一个 substrates 方块标签，可另设 biome_filter 群系标签 |
 

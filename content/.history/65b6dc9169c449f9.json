@@ -1,0 +1,109 @@
+{
+  "schema": 2,
+  "changes": {
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/golden_leather_fern.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABKUlEQVR4nGNgwAHm7Az4f/lXzn8GAoAJl2YQvWzqJRQ+0QakuG9gfPf6O4rmriXuYBrdVYzoNps7yjBsX3UbzH//+jtDe+EhRphmmJigKCdDWcxORhQXzEFyNkhSWVMILA7TDOLDNGP1Qor7BrCJIAVrz0bCbUQ2DBufCdk0mL/PHHrK8P4NhA0zDCRmYicN58PCggkkAOPATFfWQtgAMghmGIwPMkyXbQojyNuM6DYgK7x77R3cMGQ21jBQ1hICGwIDa+dehYcNjA0yBOZNEA2SYwo2Xs4IcyK6ISDgGab638BSkuHC8ecYYYWSDuYgpTaQTTANIM0wAEsTsDSANRpT3DcwItuGDpA1oxiAbAg2ALIdmzjWvLB91W2cBpEEQAFY2W+HN0sDAJ5mty6eK+D4AAAAAElFTkSuQmCC",
+      "after": "2279e1e0effe4fa73ed922a330eb89fb96efb3aaae00a03ded8707148d97c828"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/mangrove_fern.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABdklEQVR4nGNgwAE8OsL/J+0s+89AADDiklBy0PwvpiXNICAnzLCjYiVOdUy4JOQsVcA0TPNsb1Wwa94WWfzHaYAHkrMfHb8DFnOo9AXzU7feZgQZMvv8C9xeUEJyNocAF8OLS48ZTkzbA1ZzOE7v/9HHnxgq9j9gxOmCeweuM3LwczJ8ePSW4dKKE2CxgBmJYBf0n3zKADMIbxg8gjpdzUMPTG/ImM+4PkTzv5kUL4O1LB9Dq5YmWBzmVSaQDcjRpRdhwQByxa0dl+DhsvjyKzD7zbff4EC1yHL5/+z8Q4gLLq04wfDu/msGkCDMRgF5EbiLkKNwoqoKWB0ojGAWMIH8DWKABEGSoIBkwAF+fPwOdt2Pj9/A4YURCx4d4f9BAfjqGiTAQDEitfc8A8j/s/5zgvkgAw60b4brY0G3BaQZpBBEgw1yNmRguH4HLAaLUmTAgsxB8i/BPAADOJMyOsBmO04DYAEEAxs0IfmCZACKEVj04gIAjWaiFu5UJ+cAAAAASUVORK5CYII=",
+      "after": "03a8fa573936be07f64b2b668cbabcfbbca6ea8ac399e49db34c1e40bf84f3ce"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/sea_lettuce.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA9ElEQVR4nGNgoBAwkqPJIVn+v7gyD4N9ojwDEzYFuSvM/k977vUfpBCbPEizmBI3mM1Eis0wg1/e/QIXY4E5SddVnEHTXoTh+sE3DK/ufQWz0QE2cRZsNoH8tqrmKtipIFthBsMAsmVMMEF0RSAAc+rB+Q/hakAGIwMmmPNhipA1gMRBzoYFGDKAqWGERQm6osu7X6KENi7ABCJwKcImDnIRigEH5j5kBNkGkwCxcWlA987kiFOM8JQICwtcAFkziA0LYCaYApBLcLkC2TvImkF6MPICcvJFdhGyoSCN8DBANwBZEpuLkOVBAGduRM9I6BphAABH9YloLG8UxgAAAABJRU5ErkJggg==",
+      "after": "250b770754a8d6f40d886e96b823cf658be6a1798253496799e7423b21eda477"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/green_tide_algae.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABE0lEQVR4nJWSTQ4BQRCFezpiS9yAhMTPxs4ZbFgLG24gkTjCJBI3YEOscQorNn4SEm4gbG1G3sSblDL+ajFd6er6Xr3uMUbF7lbzzL/RbGc9d1DyZPNfIFc1S8h8Wf4Isji031zNYX15Kfa6K5MuxEMnBhi9NhudOB23+NYOwMj1hACj14YpVRopv5jJx56UqUqwb8E8gkqyCGtUooie2DLZrs7+iiJywmajY3CYYMB43uKDUTk2itJCrph4skEw9y1Hla+gLeiLkzArLfDNp+NTkNNCtZ70c+wjJyyC4rC/c/iE+s0xKvYhgBxwWMOKcHSDhkCNweZuaxH0vQA0CACqyWm/AhD4I3GRYY0/R9i9yLgDEYPCNHnQ2WAAAAAASUVORK5CYII=",
+      "after": "2c6e4daac84442fd0ba33f79f73048437e98edaf01f270d790886257ba9d1735"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/green_laver.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA8UlEQVR4nGNgoAVQn5Lx3/RM/3/xcNv/hNQykWOwfFkw3GAWEAGyScBWm+HHo9cMHHKiBA368fAVdheIhdlAFDx6jWEriEYWR3EBOgAZ9Kh7HQOHvBhWcRAAGchnoQ5xAcj5IM6nEzcxnAoSf7XqCAMuwAILaZAimP9hGkAGI4vDACy8QIARZADIqeiKPhy+CvYCoUBlAhG4FGETRw9IppcrDzOCbINJgNi4NKBH882cGYyMMA4sLeACyJpBbFhaYIIpALkElyuQvYOsGaQH7gJkl8DYyC5CNhSkER4G6AYgS2JzEbI8CGC4AJtLsGmEAQBtrYm1/gUeGwAAAABJRU5ErkJggg==",
+      "after": "9c555dd5cd79a6a1bd6febd72fba4e77aa769527de8478b13e865a0b8be2d6b7"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/laver.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA80lEQVR4nLWTLQ7CQBSEtxscEoKCNEEg0FRwA3AEyyE4ASdAEe6BrkMiQFcgSAgoQmV1yRBmM92WH8Oo5b2d781bwJh/axnN8u14kU/DKK/q134FdeqNEnjQ7JYBmDRs9Qyah/vJ1S9Zan5OcM3SJ8DXvD/KJ2FUAFt/V5zbr7gErZPYaB1i3fpTND4N3N9fCwo4HdOwJwA4awrWFcC65QeNp2acYYZ0Ou/YTy+sUH1glfUbu9vRNXFWgyblvYBN/aUxsj8ZZhjxqEi9Oe8DB4DwPXOdKgjNqyR2vgJAkyhA18JUvV8CKIRRq4xfRci7fyH1AI9hjn+7j/6ZAAAAAElFTkSuQmCC",
+      "after": "3aa2f65b3bf412ebf4e17de84290491352f91186f76bca680c84a49cc8d50c1d"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/funori.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABCklEQVR4nI1SwQ2CQBA87g0UAB8SH3wowA5MaMEabMGHLViDLZDYgQXw4UHCBwsA/pg5nct6dxInMazZ2dmZBfU4HFa1AfT5C/U1Sb8E9vd7xPpcVWtQoBnHTRFyyjT1eBob6jxX/Tx7G45FYa33y6J2SWJjfTm4dp1pQohNPE9l6bmQt7ECLtiUAxDDAgKOgSiUHU3apRCHERnR6iwzHC1JaCJON03BYQlydIjEmpd3bcs4Wr4FNu2AuDycEawxG6FApl0cm23N82lEeAe6w3/YpiPwbsPwFiAgZGNkmRUzr1ksQA13noByRChkD/oZvrStnfMEXCE6IbBV8n4KAPi0YTU0+DfcSC5ekGmwPzdWdE8AAAAASUVORK5CYII=",
+      "after": "26ea906cbb04856bc3f88b57b70a5b0aee6c18515680a84da3af2a0f4f6299df"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/agar_seaweed.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABHElEQVR4nKVSoVLDQBS8u0ES004FNaBIRAS2tQxfUMMXILA4PqAOW9F/yAd0OrXViAhSBYYIBkzwYfaGffPyQpnOdE1ubvft2/cuzh2B1/ubNvxH/nUG7q7O26frPN55kBeLtScJYpae9QyLqnYPmzLqcabG0x0mtpjGNoHmg47JYnTQqXQKi0Bh9fUtlzRCInafb3cuHyWioT6Q1ABpEwHp4NRpfecVyo9GSJ5ZDKPH6WWnCTUn0XmYSGw9gt62XpxeaoiRPxshdScU690QHKHzCkVVu9XtpCWJQo7DRVMzy8Zi4u0fJt2zsSte3uWLMfEKPCP18vnN995am9BIUv4W44/kXc/AGjEBga5at9cAwI/EBdvCg2FHsvgB/v2vwYsltKsAAAAASUVORK5CYII=",
+      "after": "2dcc0355e6560299131e42f6f09a10807c0a29e24b7fbb576bfe3db3bc5efe87"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/thunberg_sargassum.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABS0lEQVR4nI1SPUhCYRS97/EgeEpg5KAoCTkIDtHgIBQ4O7g7ODu0BU7O4ebm4Ozg7tAcFDQ0Bw0FRaJD0hAoOD05n52Pq72enuFx+O6959yfJ6LQrOcD8kG3bHkUnPZV0STOvpdyUUr+SWhcPzqRAoNuOXh4+pLjowMpnB7aAt3By9uPMegPXzfEkOOB0DnMDcVGuLeOsWO8AZ5O1uMAw9GH1Gsn1g0GLKSwwyAfGIzai96PA1KtpAM6hY1AIW3CmIu2z4sJwSIJzbk8jBP3vY2cm97zugPcn1fQ8yGJznpxELssJSWT8sXFw+d0YU9IJ3AWwwlxcIiiYxQDrm6p0zozV7j/5RDjRcbTheG5TMyYsSsPn9u7iV3m9hJRgPf38dxwiGdTvhnNXkEUtkUwK8Fi/Uf++59TCAIoJNjtTgEA18GCwwr3RtheNFYXTMNUXAhJxgAAAABJRU5ErkJggg==",
+      "after": "4548e1c1d103ebda491b44f18809e26110b5cda5b477700f4c179f6f1e371b40"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/brown_bubble_algae.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA+UlEQVR4nGNgoDaoiVL4//+W739i1TOha1YQ42C4e/Q1w535FiiGzCnQwGowE7KtIM0PXv0ASyzY/QLFYAd9AawGM4EkE1wlwJIgRSBw4OIHhpZlDxiRvQMyECSObDDcBQuggjA6OUsVxTsgC0AA5Dp0gxlhToSZCFMMMwzEB9kM0tzcoMtQ23AZrgbFAAUk/2NjoxsME2eCaQb5H92pIHGQd9ADFVkNE4wDUwQShPkTFvLItoPkQGyQd8CB2AIVICbkQS5CDi9QlDLBohFkG3KUwgIQFrUwb8LYMDVM6AGD7FdkNrYABsnDvQDipEy4AWcjixNSM7AAAGP33r5OaIVlAAAAAElFTkSuQmCC",
+      "after": "3cc69e6a28662a22acde479697641ac0fae1f92a89265e7cf6d4d133e58f3f12"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/coralline_algae.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABT0lEQVR4nI2SMS9EQRSF72xeR2e7R0gkovJoFC+rluhQbyPCP9BICIlI9h8Q0SgUgk6iJltoWJVIJMS+bv/Dk2927xjXij3VZO45595zZ0QGQHl2Uur5anMtnIGzRFdf93et7S1PnJmeCvXr+6Ys1/KusMdLbBc6rBydOhU+v7x6ExWUtbzECD41F0+AWDv8GLMnjhshzg4a7lcEO6qSwVun4+93zy9kYyGXdDQVZ7PGRYwmq9VQU6OYn9ji6lzmxeDps/AddaJ4obqbRC90PI1AZ8xsnJif1RvOkbsficWxVBvBTlGBiDjOB9gNEfQJ2c3I8FB4EX2Fii6OkYp2EZwhaxzAYh/eP6R9uFfCu3xsdZcoIrJ/c+tdd5YWwzdFAOYnxv09Ys7Hd02ZHUu/o4pBbBIbARXzU/80sEYYIFTotP8aAF6BRfYTDgwbyeIL/ezE3TLemMwAAAAASUVORK5CYII=",
+      "after": "c3c0a3f68035719959db1b0b242b2203fcb516959dff7d9342e9db32b68ca9a3"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/chondrus.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABCklEQVR4nGNgoBAwEqvQR1XrvwwvP4O3ihbD+ZdPGeoO7gDrZYEpaLL3+G8oLs2w9c41hhnnjmMYDNIsxcsPZj/7/BEuzoSsCKT5CZIkzODNYcn/kcVhBmEY4K2ihdcbyDbDDGaBCYCcP/P8cQzvwICZlBxYDcz/IDVwFzRBOegA5FR0g9AtZEH2P8wmZKfCwgXZ3yALYeqZYH5DVoAc2iA2yFAQADkfXQ0TiEAPeXRFuAISbgCyxKlnj8A0jI2sAdmlMHWMyCkNxoY5GRnANIM0ghIVyNVbbl9jRElxGUaW8ASDzRCYZuSUipFkYS5BNgDZWyBbkdVjzUwwQ2BOxaaRIIAZghw22AAAzb2TaIZ43lEAAAAASUVORK5CYII=",
+      "after": "cf0df9194aea17d589157d780e7c12d52ad24a7b73e8d1c313b6d7900c15b41c"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/feather_algae.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABM0lEQVR4nGNgoBAw4pO0nhz9/2juUhQ1uvmu/0H0j7dfGMTMlVA1gCRVYyz/G1Z6/wdpRjYIWR1IDcwgRnRbpJ01/wvpyDBcnrgbRQ7E/vbsA8Ofb7/A6li42Bi4pAQYsErCnIes+cGGcwxckgIMt5ccZ0S2hBEmCROAScIM4pEVAtsEAkS7gAUqCTMYZNC35x8wLEFxAReS80BsDmEeFO+guwAmzggLVZBT0V3w6uQ9sEF8KmJw12C4gAEt5JHDANkwmAu+PH4HNhQmzgRTCHISKP5B7HdXnoAVgGiQBlBswDSDXAqSA7kWJM4C0vB073W4S9BTI0gDSBym+dWpe+DwAgUq1qQsjWaImBkiucI0gwIbJoYzL8AMAhkA0ggDMNcSNAAEQLEDcyq6RqIBtnBBBgBKm9yXYAXuCQAAAABJRU5ErkJggg==",
+      "after": "5a47939cd387eccd1a7923459298d4c547189865b6185b478ef5d3c9520da5e4"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/block/petalonia.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA60lEQVR4nGNgoBaoiVL6f3W29X9S9THBGPdffMeqINpJEq/BTMic5fufE20zzGAmZMFIR0mSvcMEY1RFKjFopx5lRPcOSPzYtQ84vcMEk0AWhGmCiaf2XwUbjK4GZCETuv9BmkBsmCbkcIFpgqmBu0BRgpNBXpwTrhDGRhYHaYJ5BVkNE8zPBy6+Y5hdqI3iFeSwcNAXAqsBBTCMDQKMMAUgCWwaYK6AsZHVLN33HBEGLcvuYQQUyBCYBmTNIDZIM4oLGKAAOUZABsAAzMkwjTCAkpCwKQBpxKUZqwuQXQJzNjaNRAH0BIYNAADANox505wjwwAAAABJRU5ErkJggg==",
+      "after": "2a1d9257d3acae2dfc4ffcbbd90818a30dffbeca590536d594e328091ae5a5dc"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_sea_lettuce.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAyUlEQVR4nGNgGLTA2E/yPzHqWLAJxk/W/28ZIcPAkHwObMjZTc8ZcRnAiEvz8RVPwHwQe3byOQZcBrGga0bmwwzScRVjwOUiJnTNyLajA5BBqXONwOEDU8+IrhnkXJiNyGyQodgMZwIRV3a/AnNgGpBtBAFcLlqYe5ER7gWQITAN2GxCDkxkSxmRFYH8BjIE2TB0ryHbjhKIMICsGZfXYJpBgBEuigSQXYIMQGLImkEAwwXILoFpQhdDBjiTKMwlyHx8SZpoQ9ABAMftcOqpWVd9AAAAAElFTkSuQmCC",
+      "after": "2e81627609187ea1e1f555a804030535f58d1f70bf34f93fc819cb3c51268cb4"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_green_tide_algae.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAuElEQVR4nGNgGLTAP0bxP9map661+//2f/J/kCGEDGLEpjkiSJVhxbrbYD6InRS7D8zeuOQ+hnomdM3YbHELlGWYt9gJ7C10NUzoipFthLkERoMMQreICZvtMIUwb6CD7OBDjCgGTIVqRvY7NheBwK71jzHDYBdUEFkhsmaYi7AFJBOyyTCFyAYia0Z2OgwwInNAoQzSgO5MkBg2zSguYEDzI7LN6AbidAGyS5D52BIQQUBRXiAFAAB8Ul7OVdXuygAAAABJRU5ErkJggg==",
+      "after": "50214cdf0b355c9cedc7f870b28f421c83273f8a21031f11d1fd8e12c402578e"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_green_laver.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAuklEQVR4nGNgGLRAyNXgP9malZqi/5udn/gfZAghg5iwaYaxBWy1GVS6EhnwGcSETVDE14zhzeZTcBqfQUzYbAdpwmYgskEwORZsTkfWhA2ADBKw1f6P1wt3yubjZYPAvbqljEzItn84fBUsAVIEsgXZRlyACVkjjA3TgOwNmO0wOZDtKF74ADUEpADZJYQAIzIHPYqQXYLNdhQXgMC73RfAEiAahIlxCYoL0AGyi7DZTtAAbAbBXAkDACBAbK1icl6VAAAAAElFTkSuQmCC",
+      "after": "b50df832e625550fd5493f7b00b9506ebd7abc617e6711ca2d45c6a76bb3ef3a"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_laver.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAtklEQVR4nGNgGLTAUULrPzHqWLAJVukF/PeQ0WdgOLcabMj+F9cYiTagCqp5x5OLDJZiagyEDGJC14zMRzao0SgUq7dY0DXDNGEDIIMsxdTA6toubWCEu6AKSXP9udUM+NjImuEGHH91C8wBKQLZgmwjIcAEY4AMgWlA9gbMdpgcsu3wMNiPCN3/IIXoLiHKBbhcgs92jHSwH4tLCAEMFyC7BATw2Q4COJMoCCAnHHzJGS8glKkAOtlf7JYHS3gAAAAASUVORK5CYII=",
+      "after": "597f3358fecfc6bb44192efdbc0ba844cb4b9d73cf838a93a42fe08d75717b71"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_funori.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAwklEQVR4nM1SuwnDMBA9Ce9gMHgIgxdImzJ7pMwUKbNHyrReQOAhDAZP4XCCFx6XO3C6vOZOst5H1on8Lc5dtx8513ib92HYL30vUkoVea1rigRSRH4uS11rfy1FIqHGkj2XU9tKlCjbw+yIJKgq9BjH+n9glqw7x2dRFmLko2Rg2rZPf5vnlHkT0aPraK/X+EoAEXxkQSZwr+5akx0ePQQBEKw7yO4rTESOkjDcCYvGWEXY3U2gwKBo5aHhF/gZUao348l2VZ3clvcAAAAASUVORK5CYII=",
+      "after": "edd080d3e244f5e2820f213217c4aff28e4243d755136e8c06284c2b2cbc74c2"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_agar_seaweed.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAuElEQVR4nGNgGLQgWF3yPzHqWLAJzvY0+B+jI8vAsOkM2JC1N58zEm3AbE8DuM0eSuIMhAxiwmYqSNOSK4/hNMigJX4mYG8hW4BhwGyoJEgTNgNBBqG7kgmb05E1wcCOey/h7NTtFxgJeiFm0xkUNsx2rGEwG2o7zBZ0DchsZNvhBuxAch6IDdOA7BJsmlG8sANqCEgzLpdgA4zIHFypD2QINttRXAACsIQCopETDbIXSQbE5gmyAQCCXmA6UI/XggAAAABJRU5ErkJggg==",
+      "after": "0a037e86c21f23135877160ecb2beb325e57040b9575353c6c5caa7ea251323a"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_thunberg_sargassum.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAyElEQVR4nGNgGLTAxkT0P9maC5PU/2+ZY/cfZAghgxixaXa2EmfYe+wlmA9id8y4DmYfOfMaQz0LumZkPswgUz0hqEEM/9ENYkLXjGw7OgAZVJGhCQ4fmHpGdM0g5yJsRLBBhmIznAlEnL70DsyBaUC2EQRwuah/3k1GuBdAhsA0YLMJOTCRLWVEVgTyG8gQZMPQvYZsO1YDGJCcDjMI3UCYZgwDGLC4BBmAxJA1gwA8DNABTDOyzegG4nQBupdgAFtKJAgI5QUAiedws58mXkEAAAAASUVORK5CYII=",
+      "after": "c0a5735546f4ab9ee1e609c97739013c130bcaa0d760f70d1f0c4175ed0576bf"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_chondrus.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAtklEQVR4nGNgGLTAVlbxPzHqWLAJFpnb/3dRVGVgOLoXbMjhx/cZiTagCKp5z/3bDKZScgyEDGJC14zMRzao0toZq7dY0DXDNGEDIINMpeTA6vpOHmSEu6AISXP70b0M+NjImuEGnH72CMwBKQLZgmwjIcAEY4AMgWlA9gbMdpgcsu3wMDiMCN3/IIXoLiHKBbhcgs92jHRwGItLCAEMFyC7BATw2Q4COJMoCCAnHHzJGS8glKkAvHhf7q8sBasAAAAASUVORK5CYII=",
+      "after": "984f46893ecf48b335c153abb33caad1df2b4cfe999a3fe3c3f0b54aa490da82"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/raw_petalonia.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAt0lEQVR4nGNgGLTAw1TkPzHqWLAJdiSr/g+0FmfIZ7gBNmTH6TeMRBvQkawKt9lBT5CBkEFM2EwFaVp/9CWcBhk0MVMD7C1kCzAM6IBKgjRhMxBkELormbA5HVkTDBy49B7Orph7m5GgF/Kn30Bhw2zHGgYdUNthtqBrQGYj2w434ACS80BsmAZkl2DTjOKFA1BDQJpxuQQbYETm4Ep9IEOw2Y7iAhCAJRQQjZxokL1IMiA2T5ANAPqnX8TG4SiSAAAAAElFTkSuQmCC",
+      "after": "d912cb6022820134f79d10ae7c717ae49a83a3cf7eff632543754fccd5799a86"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/seaweed_egg_drop_soup.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABFElEQVR4nGNgGAWM6EFQYBrwH0RzfXkG5re2RzBEZM9lkJRSBfMnnN6AoocRXXP/JmcGL7f1YL46Bx9cDll8++V9cH1MMIanrtP/mz8+gRVt2xWIohlZHASM+Rn+o7gg0Jzzf2iAE8PiZd9x2goTt1H9xXD481GGI4c+Mpz9yMAIdwFMEUgTyEZ018DE517+gRJmTDAGyHZ0p84L0gPz0cWxBmKgOef/H98sGbzcfzAY8f6GK2je+4eB8b0gw4xcDoa+zUfBYjDnYxjAwMDAICfGxvDo1S8GJ1tDsPidm1fBNEgMTN/4DqYxDGCAGgIy4O8/Boanb34xSIuwgWlkADIAphnDAHSX4LMZpwHoBuHSSDUAAEzakCCLtDaQAAAAAElFTkSuQmCC",
+      "after": "08328a7da98b231b085639b2df4c4768075ea18b592155dca42441633dceb5e2"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/garlic_fern.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABnUlEQVR4nGNgGGjAiE+yL8jiP7pY0boTKHoY8WlIrpAF0z/fMDK8ffyU4eGdnwzX7rKgGMSIrJkvVJzhA/NLqCYehv17njHMaQxiOHb7FsOzP4/A4nE8cgzn9t8DGwQyhAWmOb7EgGH+kwsMq1a8hxr5niEsQpBhzfU9YB5MfBXDe4YmZV6EF/qCLP6DnOracQnFryDNMIAwFAIWuovAvcMCE9yRq8rgMfk2To0wcZAXQODhnXsM3zk5GZhAnD9/hOGKiq3KwBrRNcPEfeZcZGDh/AaXY4IxQLaDFJjnVTKcnNQOFksL1YC7BFn8z3cu1Gjsg0bfCob3DLUKEgwq6n8YxHR1wQr+fngHthUkruFtyHBj63kGa19ehulzvjJUL90PiQUJCTaw4mIBRQYNZw2wIgaGy+CAkldhh2sGgW8cnAx97QjvMcIYy7Ls/gsKsjB8+g8xjOvHd7gikOZze2+A2fevfWH48u0/Q8uuo6gJCQRq3KzBXgkKFGC4/fgvg5EzJAxAmmEaQQCmGcMAdIM4RSGu+f76F4ZGqgEAbem1qA2vOJoAAAAASUVORK5CYII=",
+      "after": "64976c82d7c72b38e56be14c24c7dc8c8812d094acfd836194d076d57e93a5d5"
+    },
+    "src/generated/resources/assets/flavor_immersed_daily_mari/textures/item/stir_fried_fern_with_pork.png": {
+      "before": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABhklEQVR4nGNgGPKAEZugkZHRf3Sxw0VuYJo7pgNFDyO6JpjCoMXnGTT934HZrXzOYL7n10dgfsGR63B9jCc7rf9fOHOcYd0nV4Z1sYYM1Z/2Migs+wIxxNeBIeTkPoaoV0wYrrT0FWLYvf0oAwtMQE9Pj2H2jI0MCkiKhKX5GfYHBYLFH0TxgF0CArZ9uxik794As1keQRkH725iiGJggtsK0ojsGpBmx3Xrwa6J40IKgxYHBrDfNwmpwwXXmDsxrNt8gIEQ+MJynYHpMLs7A5tXF4O9sh9YMJ2HHewCEFgm9g+MYWAmlymDiCormL3oGyfDjDsyDCihAzLkx18GhnhOdrDGPH52Bs4vmgzrudQZWOVZGXJELzCIGQuDNaNEo7u7+39RUVEG5ACFgUuXLoHp169fgzEIvHr1Ckw/efKEER6fIENAGp8/fw5XCKNBAGYBSAxkAEgzOBaQvQDSjAyQXYVsGDJASZZOTk7/WVkhgYRLA7LtGAaAgIyMDEY+QAbImkF8AOwjlrUd3Ck2AAAAAElFTkSuQmCC",
+      "after": "018e521774a97988ec9362c9104b5cc677429f0721ff3dc37572846ee16242f2"
+    }
+  }
+}

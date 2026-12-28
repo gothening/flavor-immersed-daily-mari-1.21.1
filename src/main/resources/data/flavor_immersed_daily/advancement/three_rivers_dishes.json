@@ -1,0 +1,58 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "flavor_immersed_daily"
+    }
+  ],
+  "parent": "flavor_immersed_daily:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily:kungpaochicken"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily.three_rivers_dishes.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily.three_rivers_dishes.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "consume_1": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:kungpaochicken"
+        }
+      }
+    },
+    "consume_2": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:boiled_fishwith_pickled_cabbageand_chili"
+        }
+      }
+    },
+    "consume_3": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:steamedfish"
+        }
+      }
+    },
+    "consume_4": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily:linyifriedchicken"
+        }
+      }
+    }
+  }
+}

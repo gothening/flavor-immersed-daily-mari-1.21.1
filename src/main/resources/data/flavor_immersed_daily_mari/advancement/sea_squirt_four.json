@@ -1,0 +1,52 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_dish",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:sea_squirt_sashimi"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.sea_squirt_four.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.sea_squirt_four.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "s1": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:sea_squirt_sashimi"
+        }
+      }
+    },
+    "s2": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:sea_squirt_salad"
+        }
+      }
+    },
+    "s3": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:braised_sea_squirt"
+        }
+      }
+    },
+    "s4": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "flavor_immersed_daily_mari:sea_squirt_rice"
+        }
+      }
+    }
+  }
+}

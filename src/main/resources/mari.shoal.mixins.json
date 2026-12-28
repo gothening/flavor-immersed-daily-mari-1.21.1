@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.flavor_immersed_daily_mari.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BiomeTemperature", "BiomesMixin", "SourceMixin", "SurfaceMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:specimen_snakelocks_anemone"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:stir_fried_sea_anemone",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 150
+}

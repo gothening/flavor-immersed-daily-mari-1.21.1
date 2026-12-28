@@ -2,7 +2,8 @@
   "biomes": {
     "add": [
       "#minecraft:is_river",
-      "minecraft:mangrove_swamp"
+      "minecraft:mangrove_swamp",
+      "flavor_immersed_daily_mari:shoal"
     ]
   }
 }

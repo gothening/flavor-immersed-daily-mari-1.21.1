@@ -1,0 +1,39 @@
+{
+  "name": "5.2 海风中的蕨与苔",
+  "category": "flavor_immersed_daily_mari:chapter_5",
+  "sortnum": 9,
+  "icon": "flavor_immersed_daily_mari:golden_leather_fern",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_6b55cd9c7b3f",
+      "copy0": "海岸与礁石旁常能见到这$(br)些蕨类。",
+      "slot1": "flavor_immersed_daily_mari:sea_spleenwort",
+      "copy1": "海滨铁角蕨$(br)叶片细密。",
+      "slot2": "flavor_immersed_daily_mari:golden_leather_fern",
+      "copy2": "卤蕨$(br)羽状叶宽大。",
+      "slot3": "flavor_immersed_daily_mari:mangrove_fern",
+      "copy3": "尖叶卤蕨$(br)新叶略带红褐色。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_6ecc199288d6",
+      "slot0": "flavor_immersed_daily_mari:maritime_moss_block",
+      "copy0": "海滨藓块$(br)铺成海岸绿地。",
+      "slot1": "flavor_immersed_daily_mari:maritime_moss_carpet",
+      "copy1": "海滨藓地毯$(br)薄铺在地表。",
+      "slot2": "flavor_immersed_daily_mari:dune_moss_block",
+      "copy2": "沙丘扭口藓块$(br)点缀沙地。",
+      "slot3": "flavor_immersed_daily_mari:dune_moss_carpet",
+      "copy3": "沙丘扭口藓地毯$(br)薄铺沙地边缘。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_b5d6c590f1d8",
+      "slot0": "flavor_immersed_daily_mari:salt_marsh_moss_block",
+      "copy0": "宽叶细齿藓块$(br)装点水岸。",
+      "slot1": "flavor_immersed_daily_mari:salt_marsh_moss_carpet",
+      "copy1": "宽叶细齿藓地毯$(br)薄铺水岸小径。",
+      "copy2": "这些植物可以使用骨粉繁$(br)殖。",
+      "copy3": "滨海苔藓与普通苔藓相$(br)似，使用骨粉后能够向适$(br)合的周围地形扩展。水中$(br)的苔藓还可以长出海草。",
+      "copy4": "将它们带回家，为庭院、$(br)岩石景观或海滨小屋增添$(br)一抹绿意。"
+    }
+  ]
+}

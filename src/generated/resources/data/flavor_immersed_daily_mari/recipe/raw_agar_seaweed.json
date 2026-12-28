@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:agar_seaweed"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:raw_agar_seaweed",
+    "count": 1
+  }
+}

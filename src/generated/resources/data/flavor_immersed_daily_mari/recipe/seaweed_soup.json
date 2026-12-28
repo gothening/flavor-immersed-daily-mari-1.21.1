@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/soup_algae"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:seaweed_soup",
+    "count": 1
+  },
+  "appliance": "pot",
+  "cookingTime": 150,
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

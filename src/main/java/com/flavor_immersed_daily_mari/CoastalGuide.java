@@ -22,6 +22,7 @@ final class CoastalGuide extends SimpleJsonResourceReloadListener {
     static volatile Map<ResourceLocation, JsonObject> clientRows = Map.of();
     private List<JsonObject> metadata = defaults();
     private Map<ResourceLocation, JsonElement> species = Map.of(), recipes = Map.of(), loot = Map.of(), fishing = Map.of();
+    private final Set<ResourceLocation> failedRecipes = new HashSet<>();
     private static final String PREFIX = "guide.flavor_immersed_daily_mari.";
 
     private CoastalGuide() { super(new Gson(), "item_guide"); }
@@ -67,6 +68,7 @@ final class CoastalGuide extends SimpleJsonResourceReloadListener {
         metadata = List.copyOf(rows);
         species = resources(manager, "coastal_species");
         recipes = resources(manager, "recipe");
+        failedRecipes.clear();
         loot = resources(manager, "loot_table");
         fishing = resources(manager, "fishing_handbook");
     }
@@ -94,13 +96,17 @@ final class CoastalGuide extends SimpleJsonResourceReloadListener {
     }
 
     private static JsonElement ingredient(JsonElement ingredient) {
-        if (ingredient.isJsonArray()) return ingredient(ingredient.getAsJsonArray().get(0));
+        while (ingredient.isJsonArray() && !ingredient.getAsJsonArray().isEmpty()) {
+            ingredient = ingredient.getAsJsonArray().get(0);
+        }
+        if (!ingredient.isJsonObject()) return tr("ingredient.recipe");
         var value = ingredient.getAsJsonObject();
         if (value.has("item")) {
-            var id = ResourceLocation.tryParse(value.get("item").getAsString());
+            var id = ResourceLocation.tryParse(string(value, "item", ""));
             return id == null ? tr("ingredient.recipe") : translation(BuiltInRegistries.ITEM.get(id).getDescriptionId());
         }
-        String tag = value.has("tag") ? value.get("tag").getAsString() : "";
+        String tag = string(value, "tag", "");
+        if (tag.equals("c:eggs")) return tr("ingredient.eggs");
         return tr(tag.startsWith("flavor_immersed_daily_mari:foods/") ? "ingredient." + tag.substring(tag.lastIndexOf('/') + 1) : "ingredient.recipe");
     }
 
@@ -108,31 +114,40 @@ final class CoastalGuide extends SimpleJsonResourceReloadListener {
         var hints = new ArrayList<JsonElement>();
         var seenDevices = new HashSet<String>();
         for (var entry : recipes.entrySet().stream().sorted(Map.Entry.comparingByKey()).toList()) {
-            var value = entry.getValue().getAsJsonObject();
-            if (!value.has("result") || server.getRecipeManager().byKey(entry.getKey()).isEmpty()) continue;
-            var result = value.get("result");
-            String id = result.isJsonObject() ? string(result.getAsJsonObject(), "id", "") : result.getAsString();
-            if (!item.toString().equals(id)) continue;
-            String type = string(value, "type", "");
-            if (type.equals("flavor_immersed_daily_argo:river_silt_farming")) {
-                hints.add(tr("obtain.silt"));
-                continue;
+            if (!entry.getValue().isJsonObject() || failedRecipes.contains(entry.getKey())) continue;
+            try {
+                var value = entry.getValue().getAsJsonObject();
+                var result = value.get("result");
+                if (result == null) continue;
+                String id = result.isJsonObject() ? string(result.getAsJsonObject(), "id", "") : string(value, "result", "");
+                if (!item.toString().equals(id) || server.getRecipeManager().byKey(entry.getKey()).isEmpty()) continue;
+                String type = string(value, "type", "");
+                if (type.equals("flavor_immersed_daily_argo:river_silt_farming")) {
+                    hints.add(tr("obtain.silt"));
+                    continue;
+                }
+                String device = type.startsWith("minecraft:crafting_") ? "crafting" :
+                        type.startsWith("fidworkblock:") ? string(value, "appliance", "recipe") : type.substring(type.indexOf(':') + 1);
+                if (seenDevices.contains(device)) continue;
+                List<JsonElement> ingredients = new ArrayList<>();
+                if (value.has("ingredients") && value.get("ingredients").isJsonArray()) value.getAsJsonArray("ingredients").forEach(v -> { if (ingredients.size() < 2) ingredients.add(ingredient(v)); });
+                else if (value.has("ingredient")) ingredients.add(ingredient(value.get("ingredient")));
+                else if (value.has("key") && value.get("key").isJsonObject()) value.getAsJsonObject("key").entrySet().forEach(v -> { if (ingredients.size() < 2) ingredients.add(ingredient(v.getValue())); });
+                var deviceName = type.startsWith("fidworkblock:") ? translation("block.fidworkblock." + device) : tr("device." + device);
+                hints.add(tr("obtain.recipe", deviceName, join(ingredients)));
+                seenDevices.add(device);
+            } catch (RuntimeException error) {
+                failedRecipes.add(entry.getKey());
+                LogUtils.getLogger().warn("Skipping guide recipe {}", entry.getKey(), error);
             }
-            String device = type.startsWith("minecraft:crafting_") ? "crafting" :
-                    type.startsWith("fidworkblock:") ? string(value, "appliance", "recipe") : type.substring(type.indexOf(':') + 1);
-            if (!seenDevices.add(device)) continue;
-            List<JsonElement> ingredients = new ArrayList<>();
-            if (value.has("ingredients")) value.getAsJsonArray("ingredients").forEach(v -> { if (ingredients.size() < 2) ingredients.add(ingredient(v)); });
-            else if (value.has("ingredient")) ingredients.add(ingredient(value.get("ingredient")));
-            else if (value.has("key")) value.getAsJsonObject("key").entrySet().forEach(v -> { if (ingredients.size() < 2) ingredients.add(ingredient(v.getValue())); });
-            var deviceName = type.startsWith("fidworkblock:") ? translation("block.fidworkblock." + device) : tr("device." + device);
-            hints.add(tr("obtain.recipe", deviceName, join(ingredients)));
         }
         return hints;
     }
 
     static String string(JsonObject value, String key, String fallback) {
-        return value.has(key) && !value.get(key).isJsonNull() ? value.get(key).getAsString() : fallback;
+        var field = value.get(key);
+        return field != null && field.isJsonPrimitive() && field.getAsJsonPrimitive().isString()
+                ? field.getAsString() : fallback;
     }
 
     private boolean drops(ResourceLocation type, ResourceLocation item) {
@@ -182,12 +197,17 @@ final class CoastalGuide extends SimpleJsonResourceReloadListener {
             var obtain = new ArrayList<JsonElement>(); var habitats = new ArrayList<JsonElement>();
             String bucket = string(row, "bucket_entity", "");
             ResourceLocation bucketType = bucket.isEmpty() ? null : ResourceLocation.tryParse(bucket);
+            String spawn = string(row, "spawn_entity", "");
+            ResourceLocation spawnType = spawn.isEmpty() ? null : ResourceLocation.tryParse(spawn);
+            if (spawnType != null) obtain.add(tr("obtain.creative_egg", entity(spawnType)));
             for (var entry : snapshot.byType().values().stream().sorted(Comparator.comparing(CoastalSpecies.Entry::id)).toList()) {
                 var raw = entry.definition().harvest() == CoastalSpecies.Harvest.NET ? CollectionEvents.netIngredient(entry.type(), entry) : entry.raw();
-                if (!id.equals(BuiltInRegistries.ITEM.getKey(raw)) && !entry.definition().entity().equals(bucketType)) continue;
-                if (bucketType == null && raw != Items.AIR) obtain.add(tr("obtain." + entry.definition().harvest().getSerializedName(), entity(entry.definition().entity())));
-                var habitat = habitat(entry, server); if (habitat != null) habitats.add(habitat);
-                if (bucketType == null && drops(entry.definition().entity(), id)) obtain.add(tr("obtain.drop", entity(entry.definition().entity())));
+                if (!id.equals(BuiltInRegistries.ITEM.getKey(raw)) && !entry.definition().entity().equals(bucketType) && !entry.definition().entity().equals(spawnType)) continue;
+                if (spawnType == null && bucketType == null && raw != Items.AIR) obtain.add(tr("obtain." + entry.definition().harvest().getSerializedName(), entity(entry.definition().entity())));
+                var habitat = entry.definition().reefRole().equals("lobster") ? tr("habitat.reef") : entry.definition().burrows() ? tr("habitat.burrow") : habitat(entry, server);
+                if (habitat != null) habitats.add(habitat);
+                if (entry.definition().reefRole().equals("crab")) habitats.add(tr("habitat.crab_escape"));
+                if (spawnType == null && bucketType == null && drops(entry.definition().entity(), id)) obtain.add(tr("obtain.drop", entity(entry.definition().entity())));
             }
             boolean liveFishing = false;
             for (var value : fishing.values()) {
@@ -201,13 +221,25 @@ final class CoastalGuide extends SimpleJsonResourceReloadListener {
                         tr(live ? drops(type, id) ? "obtain.fish_live" : "obtain.fish_unconfirmed" : "obtain.fish_item"));
                 habitats.add(tr("habitat.fishing." + string(fish, "habitat", "both")));
             }
-            if (bucketType != null && liveFishing) obtain.add(tr("obtain.bucket", entity(bucketType)));
+            if (bucketType != null && liveFishing) {
+                var bucketSpecies = snapshot.byType().get(BuiltInRegistries.ENTITY_TYPE.get(bucketType));
+                if (bucketSpecies == null || bucketSpecies.definition().harvest() != CoastalSpecies.Harvest.TONGS) {
+                    obtain.add(tr("obtain.bucket", entity(bucketType)));
+                }
+            }
+            if (row.has("plant_hint")) obtain.add(tr(row.get("plant_hint").getAsString()));
             obtain.addAll(recipeHints(id, server));
             var presentation = new JsonObject(); presentation.addProperty("item", id.toString());
             presentation.add("obtaining", obtain.isEmpty() ? tr("obtain.unavailable") : join(obtain));
             if (!habitats.isEmpty()) presentation.add("habitat", join(habitats));
             if (row.has("usage_key") && !row.get("usage_key").isJsonNull()) presentation.add("usage", tr(row.get("usage_key").getAsString()));
             result.put(id, presentation);
+        }
+        for (String name : java.util.List.of("seaweed_sand", "seaweed_sand_with_air_hole")) {
+            var row = new JsonObject();
+            row.addProperty("item", Mari.id(name).toString());
+            row.add("obtaining", tr("obtain." + name));
+            result.put(Mari.id(name), row);
         }
         return Map.copyOf(result);
     }

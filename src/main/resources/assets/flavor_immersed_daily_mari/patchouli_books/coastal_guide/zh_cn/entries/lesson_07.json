@@ -1,0 +1,44 @@
+{
+  "name": "4.1 特殊的栖息习性",
+  "category": "flavor_immersed_daily_mari:chapter_4",
+  "sortnum": 6,
+  "icon": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_1614796f579f",
+      "copy0": "其他海产也可能出现在岩$(br)石表面、浅水、泥滩或礁$(br)石洞穴附近。不同的栖息$(br)环境值得反复探索。",
+      "copy1": "埋沙贝类 · 留意海藻沙$(br)上的气孔。",
+      "slot2": "flavor_immersed_daily_argo:raw_razor_clam",
+      "copy2": "竹蛏$(br)藏在沙面下。",
+      "slot3": "flavor_immersed_daily_mari:raw_chinese_razor_clam",
+      "copy3": "缢蛏$(br)埋身沙中。",
+      "slot4": "flavor_immersed_daily_mari:raw_asiatic_hard_clam",
+      "copy4": "文蛤$(br)潜藏在气孔下。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_c22d7d1a61a5",
+      "slot0": "flavor_immersed_daily_argo:raw_clam",
+      "copy0": "菲律宾花蛤$(br)栖身沙下。",
+      "slot1": "flavor_immersed_daily_mari:raw_white_hard_clam",
+      "copy1": "白蛤$(br)埋在沙里。",
+      "slot2": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "copy2": "北极贝$(br)偏爱冷岸沙地。",
+      "slot3": "flavor_immersed_daily_mari:raw_blood_cockle",
+      "copy3": "血蚶$(br)藏在沙层中。",
+      "slot4": "flavor_immersed_daily_mari:raw_geoduck",
+      "copy4": "象拔蚌$(br)潜藏于沙下。"
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_d056edd4f26e",
+      "copy0": "龙虾只在天然礁石穴中自$(br)然栖息。",
+      "slot1": "flavor_immersed_daily_mari:raw_japanese_spiny_lobster",
+      "copy1": "日本龙虾$(br)留意洞口触须。",
+      "slot2": "flavor_immersed_daily_mari:raw_ornate_spiny_lobster",
+      "copy2": "锦绣龙虾$(br)藏在礁穴内。",
+      "slot3": "flavor_immersed_daily_mari:raw_slipper_lobster",
+      "copy3": "琵琶虾$(br)栖身礁穴。",
+      "slot4": "flavor_immersed_daily_argo:raw_lobster",
+      "copy4": "普通龙虾$(br)在洞口寻找。"
+    }
+  ]
+}

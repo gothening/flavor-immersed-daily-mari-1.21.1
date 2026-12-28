@@ -1,0 +1,9 @@
+{
+  "biomes": {
+    "add": [
+      "flavor_immersed_daily_mari:shoal",
+      "#minecraft:is_beach",
+      "#minecraft:is_ocean"
+    ]
+  }
+}

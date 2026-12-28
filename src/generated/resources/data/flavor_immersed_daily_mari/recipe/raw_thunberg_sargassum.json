@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:thunberg_sargassum"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:raw_thunberg_sargassum",
+    "count": 1
+  }
+}

@@ -102,7 +102,7 @@ public final class CoastalCuisineGameTests {
         test.succeed();
     }
 
-    private static CraftingInput craftingInput(List<ItemStack> stacks) {
+    static CraftingInput craftingInput(List<ItemStack> stacks) {
         var grid = new ArrayList<>(stacks);
         while (grid.size() < 9) grid.add(ItemStack.EMPTY);
         return CraftingInput.of(3, 3, grid);
@@ -114,24 +114,27 @@ public final class CoastalCuisineGameTests {
         var food = cooked.get(DataComponents.FOOD);
         int nutrition = record.get("nutrition").getAsInt();
         boolean bowl = record.get("bowl").getAsBoolean();
-        test.assertTrue(!(cooked.getItem() instanceof BlockItem) && food != null && food.nutrition() == nutrition,
-                "Expected an edible ordinary item for " + id);
+        boolean placeable = GeneratedContent.PLACED_FOODS.contains(id.getPath());
+        test.assertTrue((cooked.getItem() instanceof BlockItem) == placeable && food != null && food.nutrition() == nutrition,
+                "Food component or placement classification failed for " + id);
 
         player.getFoodData().setFoodLevel(0);
         var remainder = cooked.copy().finishUsingItem(level, player);
         test.assertTrue(player.getFoodData().getFoodLevel() == nutrition && (bowl ? remainder.is(Items.BOWL) : remainder.isEmpty()),
                 "Wrong eaten portion or container for " + id);
 
-        test.assertTrue(!BuiltInRegistries.BLOCK.containsKey(id), "Dish block remains registered: " + id);
+        test.assertTrue(BuiltInRegistries.BLOCK.containsKey(id) == placeable, "Dish block classification: " + id);
         player.setItemInHand(InteractionHand.MAIN_HAND, cooked.copy());
         var support = pos.below();
         var hit = new BlockHitResult(Vec3.atCenterOf(support).add(0, 0.5, 0), Direction.UP, support, false);
         var context = new UseOnContext(player, InteractionHand.MAIN_HAND, hit);
-        test.assertTrue(!cooked.getItem().useOn(context).consumesAction() && level.getBlockState(pos).isAir(),
-                "Ordinary food unexpectedly placed a block: " + id);
+        boolean placed = cooked.getItem().useOn(context).consumesAction();
+        test.assertTrue(placed == placeable && (placeable ? level.getBlockState(pos).is(BuiltInRegistries.BLOCK.get(id)) : level.getBlockState(pos).isAir()),
+                "Food placement behavior failed: " + id);
+        level.removeBlock(pos, false);
     }
 
-    private static void verifyAppliance(GameTestHelper test, BlockPos pos, String station,
+    static void verifyAppliance(GameTestHelper test, BlockPos pos, String station,
                                         List<ItemStack> stacks, ItemStack expected, int duration) throws Exception {
         var level = test.getLevel();
         var block = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath("fidworkblock", station));
@@ -195,7 +198,7 @@ public final class CoastalCuisineGameTests {
                 for (int i = 0; i <= duration; i++) step.invoke(null, level, pos, level.getBlockState(pos), appliance);
                 cooked = container.removeItemNoUpdate(container.getSlotsForFace(Direction.DOWN)[0]).copy();
                 for (int i = 0; i < stacks.size(); i++) {
-                    test.assertTrue(container.getItem(i).isEmpty(), "Unused input or bowl for " + expected);
+                    test.assertTrue(container.getItem(i).isEmpty(), "Unused input or bowl for " + expected + " slot=" + i + " left=" + container.getItem(i) + " actual=" + cooked);
                 }
                 if (needsBowl) test.assertTrue(container.getItem(6).isEmpty(), "Pot did not consume the serving bowl");
             }

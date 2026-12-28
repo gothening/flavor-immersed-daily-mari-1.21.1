@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavor_immersed_daily_mari:block/food/crispy_fiddler_crab",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "flavor_immersed_daily_mari:block/food/crispy_fiddler_crab",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavor_immersed_daily_mari:block/food/crispy_fiddler_crab",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavor_immersed_daily_mari:block/food/crispy_fiddler_crab",
+      "y": 270
+    }
+  }
+}

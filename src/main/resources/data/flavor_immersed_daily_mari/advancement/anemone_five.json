@@ -1,0 +1,70 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_specimen",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:specimen_beadlet_anemone"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.anemone_five.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.anemone_five.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "a1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:specimen_beadlet_anemone"
+          }
+        ]
+      }
+    },
+    "a2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:specimen_giant_green_anemone"
+          }
+        ]
+      }
+    },
+    "a3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:specimen_strawberry_anemone"
+          }
+        ]
+      }
+    },
+    "a4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:specimen_snakelocks_anemone"
+          }
+        ]
+      }
+    },
+    "a5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:specimen_plumose_anemone"
+          }
+        ]
+      }
+    }
+  }
+}

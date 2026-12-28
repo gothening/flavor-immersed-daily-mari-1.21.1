@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_mantis_shrimps"
+    },
+    {
+      "item": "flavor_immersed_daily:wheatflour"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "id": "flavor_immersed_daily_mari:mantis_shrimp_tempura",
+    "count": 1
+  },
+  "appliance": "wok",
+  "cookingTime": 150
+}

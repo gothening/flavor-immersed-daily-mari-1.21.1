@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "asset_id": "cold_fern_salad",
+  "description": "Preserved Mari vessel, native garnish clusters",
+  "prompt": "Preserved Mari vessel, native garnish clusters",
+  "asset_type": "static",
+  "style_profile": "coastal_item",
+  "project_root": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1",
+  "project_config": null,
+  "width": 16,
+  "height": 16,
+  "palette": {
+    "mode": "fixed",
+    "colors": [
+      "#7C271D",
+      "#81291E",
+      "#365227",
+      "#B03F25",
+      "#736751",
+      "#716B56",
+      "#4D7D2D",
+      "#58813E",
+      "#D95D33",
+      "#6D7D77",
+      "#72817C",
+      "#798884",
+      "#47A50E",
+      "#89AC4C",
+      "#94A19F",
+      "#ABA27E",
+      "#87B16D",
+      "#F79855",
+      "#F89A57",
+      "#A6C953",
+      "#B8C3C1",
+      "#FDBF75",
+      "#D4CDA7",
+      "#B0DB97",
+      "#CBD8D5",
+      "#CEE380",
+      "#D9DFDF",
+      "#E5E5E5"
+    ],
+    "color_count": 28,
+    "max_colors": null,
+    "count_rule": "exact",
+    "source": "request",
+    "roles": {},
+    "role_masks": {}
+  },
+  "alpha": {
+    "mode": "binary",
+    "transparent_counts_as_color": false
+  },
+  "background": {
+    "mode": "transparent",
+    "color": "#000000"
+  },
+  "style": {
+    "profile": "clean_sprite",
+    "outline": "automatic",
+    "shading_levels": 2,
+    "dithering": "off"
+  },
+  "composition": {
+    "subject_scale": 0.8,
+    "alignment": "center",
+    "padding": 1
+  },
+  "downsample": {
+    "method": "area"
+  },
+  "references": {
+    "mode": "auto",
+    "paths": [],
+    "category": "any",
+    "minimum": 3,
+    "maximum": 6
+  },
+  "generation": {
+    "provider": "offline",
+    "variants": 3,
+    "candidates": null,
+    "seed": null,
+    "allow_image_generation": false,
+    "backend": null,
+    "model": "gpt-image-2",
+    "quality": "medium"
+  },
+  "cleanup": {
+    "remove_isolated_pixels": true,
+    "minimum_cluster_size": 2,
+    "binary_alpha": true,
+    "connectivity": 4,
+    "protected_mask": null
+  },
+  "animation": {
+    "frame_width": 32,
+    "frame_height": 32,
+    "frame_count": 1,
+    "columns": 1,
+    "rows": 1,
+    "actions": [],
+    "baseline_tolerance": 2,
+    "anchor_tolerance": 2
+  },
+  "patches": [],
+  "max_repair_rounds": 2,
+  "export": {
+    "preview_scale": 12,
+    "save_manifest": true,
+    "save_intermediate": true,
+    "output_dir": null,
+    "overwrite": false,
+    "promote": false,
+    "promote_to": null,
+    "aseprite": "auto"
+  }
+}

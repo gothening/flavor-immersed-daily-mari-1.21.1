@@ -8,7 +8,8 @@
       "minecraft:deep_frozen_ocean",
       "minecraft:warm_ocean",
       "minecraft:lukewarm_ocean",
-      "minecraft:deep_lukewarm_ocean"
+      "minecraft:deep_lukewarm_ocean",
+      "flavor_immersed_daily_mari:shoal"
     ]
   }
 }

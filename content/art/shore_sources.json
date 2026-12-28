@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "sea_spleenwort",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_spleenwort.png",
+    "sha256": "af682864f3ebbad2e8d68244036e2bb15c7bd4ee48a9373308b76b99952a5f9e",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/fern; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "60 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#597431",
+          "#668539",
+          "#70933E",
+          "#799E43",
+          "#7EA546",
+          "#89B34C"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.34765625,
+        "components": 73
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "golden_leather_fern",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\golden_leather_fern.png",
+    "source_sha256": "793d1a35a569a53ea80f25b4de97a47a4e776982a9ac1b0bc2a88b8d85b29455",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\golden_leather_fern.png",
+    "sha256": "2279e1e0effe4fa73ed922a330eb89fb96efb3aaae00a03ded8707148d97c828",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / golden_leather_fern",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "30 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#374723",
+          "#617727",
+          "#8DA635",
+          "#C1D85A"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.54296875,
+        "components": 55
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "mangrove_fern",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\mangrove_fern.png",
+    "source_sha256": "4273e24b115a8aa4006590477caf1a678cbb4a2977222d30e296c7a4b838a35f",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\mangrove_fern.png",
+    "sha256": "03a8fa573936be07f64b2b668cbabcfbbca6ea8ac399e49db34c1e40bf84f3ce",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "M4A-1 native grid / mangrove_fern",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "56 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#17392A",
+          "#286543",
+          "#438859",
+          "#81AD65",
+          "#955132",
+          "#B16638"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.453125,
+        "components": 77
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "maritime_moss_block",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\maritime_moss_block.png",
+    "sha256": "c3a8ecf6277e844b03b7a18a9db5976a1caeda7622844c8393c1f1e6a68652b2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/moss_block; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "unusual_coverage",
+          "message": "visible coverage is 1.000"
+        },
+        {
+          "code": "small_clusters",
+          "message": "143 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#3F4823",
+          "#444D25",
+          "#495228",
+          "#4D572A",
+          "#545F2E",
+          "#5C6833"
+        ],
+        "alpha_values": [
+          255
+        ],
+        "coverage": 1.0,
+        "components": 179
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "dune_moss_block",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\dune_moss_block.png",
+    "sha256": "509b49f6f37bd0103a105859599eb362d10e6817323a08d5fccf4ae46a39c6c7",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/moss_block; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "unusual_coverage",
+          "message": "visible coverage is 1.000"
+        },
+        {
+          "code": "small_clusters",
+          "message": "143 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#61702D",
+          "#677830",
+          "#6F8134",
+          "#758937",
+          "#7F943C",
+          "#8CA342"
+        ],
+        "alpha_values": [
+          255
+        ],
+        "coverage": 1.0,
+        "components": 179
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "salt_marsh_moss_block",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\build\\moddev\\artifacts\\neoforge-21.1.259-client-extra-aka-minecraft-resources.jar",
+    "source_sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\salt_marsh_moss_block.png",
+    "sha256": "2129606b9d73e9cb7f1f6623c4aa8354f280dc77117b776d4df3e8a3ddb06993",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 6,
+    "notes": "minecraft:block/moss_block; coastal palette and silhouette",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "unusual_coverage",
+          "message": "visible coverage is 1.000"
+        },
+        {
+          "code": "small_clusters",
+          "message": "143 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 6,
+        "counted_colors": 6,
+        "palette": [
+          "#36583F",
+          "#3A5E44",
+          "#3F6549",
+          "#426B4D",
+          "#487454",
+          "#4F805C"
+        ],
+        "alpha_values": [
+          255
+        ],
+        "coverage": 1.0,
+        "components": 179
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "sea_lettuce",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\sea_lettuce.png",
+    "source_sha256": "0ece28062ea782a98b41ce48591f4cd8ee27dad23cd5e8031c933e9668c1c303",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_lettuce.png",
+    "sha256": "250b770754a8d6f40d886e96b823cf658be6a1798253496799e7423b21eda477",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / sea_lettuce",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "29 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#21552A",
+          "#39802B",
+          "#6DB633",
+          "#B5DB50"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.65625,
+        "components": 60
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_sea_lettuce",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_sea_lettuce.png",
+    "source_sha256": "e30dcfdbcdecafa5e3f675f26086814d964b931d63557f3dbf7758d85515927b",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_sea_lettuce.png",
+    "sha256": "2e81627609187ea1e1f555a804030535f58d1f70bf34f93fc819cb3c51268cb4",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / raw_sea_lettuce",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "13 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#21552A",
+          "#39802B",
+          "#6DB633",
+          "#B5DB50"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.55078125,
+        "components": 43
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "green_tide_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\green_tide_algae.png",
+    "source_sha256": "957eeecedfe3d22566bd0c7a5f5ce96f8121a9b61cf3b276be1a5dbd5ffc3f2b",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\green_tide_algae.png",
+    "sha256": "2c6e4daac84442fd0ba33f79f73048437e98edaf01f270d790886257ba9d1735",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / green_tide_algae",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "41 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#26492A",
+          "#689945",
+          "#9DBD5D"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.6171875,
+        "components": 71
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_green_tide_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_green_tide_algae.png",
+    "source_sha256": "e73dc742cc489d1dac14f4f52b9380f0c7f29beea17dce080202882495328921",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_green_tide_algae.png",
+    "sha256": "50214cdf0b355c9cedc7f870b28f421c83273f8a21031f11d1fd8e12c402578e",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / raw_green_tide_algae",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "30 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#26492A",
+          "#689945",
+          "#9DBD5D"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.37890625,
+        "components": 47
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "green_laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\green_laver.png",
+    "source_sha256": "ece64c9e790708f00de9f7ae3b691c3560761cff0cad326081246292f4038636",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\green_laver.png",
+    "sha256": "9c555dd5cd79a6a1bd6febd72fba4e77aa769527de8478b13e865a0b8be2d6b7",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / green_laver",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "33 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#0A4935",
+          "#147857",
+          "#24AF71",
+          "#76DB99"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.5859375,
+        "components": 57
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_green_laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_green_laver.png",
+    "source_sha256": "eed711ff638c0ab89bdf51890377c6cf2c1fd4f91135e23f2bba577d8e4f7674",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_green_laver.png",
+    "sha256": "b50df832e625550fd5493f7b00b9506ebd7abc617e6711ca2d45c6a76bb3ef3a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / raw_green_laver",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "25 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#0A4935",
+          "#147857",
+          "#24AF71",
+          "#76DB99"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.421875,
+        "components": 46
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\laver.png",
+    "source_sha256": "85cdfdf41015f96ee52e60549a7bb3f03f138988e340823cb5831525e7bf17cb",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\laver.png",
+    "sha256": "3aa2f65b3bf412ebf4e17de84290491352f91186f76bca680c84a49cc8d50c1d",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / laver",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "25 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#30152D",
+          "#54203D",
+          "#863051",
+          "#C06078"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.62109375,
+        "components": 52
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_laver",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_laver.png",
+    "source_sha256": "672526a158cd0167bf98296ad3213942d678f1a45dda0c815d51d59c3f9e14c4",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_laver.png",
+    "sha256": "597f3358fecfc6bb44192efdbc0ba844cb4b9d73cf838a93a42fe08d75717b71",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / raw_laver",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "19 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#30152D",
+          "#54203D",
+          "#863051",
+          "#C06078"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.49609375,
+        "components": 47
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "funori",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\funori.png",
+    "source_sha256": "30f0c8256d09d35d6a7879218f6cce76844b3ece55ab701b9c3675d56bd22ce5",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\funori.png",
+    "sha256": "26ea906cbb04856bc3f88b57b70a5b0aee6c18515680a84da3af2a0f4f6299df",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / funori",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "38 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#5D1B2A",
+          "#C34043",
+          "#EF7660"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.44140625,
+        "components": 62
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_funori",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_funori.png",
+    "source_sha256": "6701be9995a0045fd0f4de5d66dae6061b5750139dfd965d34e71784f2b3b4cf",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_funori.png",
+    "sha256": "edd080d3e244f5e2820f213217c4aff28e4243d755136e8c06284c2b2cbc74c2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / raw_funori",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "24 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#5D1B2A",
+          "#C34043",
+          "#EF7660"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.3359375,
+        "components": 38
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "agar_seaweed",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\agar_seaweed.png",
+    "source_sha256": "4ef4c7e8f6325b4dc2b4da456ff0b81001e210f50aca2c5e4b9701bcedf6a55a",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\agar_seaweed.png",
+    "sha256": "2dcc0355e6560299131e42f6f09a10807c0a29e24b7fbb576bfe3db3bc5efe87",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / agar_seaweed",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "46 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#62252A",
+          "#A13E2B",
+          "#D56338",
+          "#F69954"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.50390625,
+        "components": 69
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_agar_seaweed",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_agar_seaweed.png",
+    "source_sha256": "55b7ca7b11c81fcf1d34e832bcc0c0c1b516362fadd99411a843a0583aea7042",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_agar_seaweed.png",
+    "sha256": "0a037e86c21f23135877160ecb2beb325e57040b9575353c6c5caa7ea251323a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / raw_agar_seaweed",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "30 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#62252A",
+          "#A13E2B",
+          "#D56338",
+          "#F69954"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.37109375,
+        "components": 44
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "thunberg_sargassum",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\thunberg_sargassum.png",
+    "source_sha256": "f6af5a0c07e86f83a33041f342b49400f7872ccafdec1db3acd5d7c330651449",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\thunberg_sargassum.png",
+    "sha256": "4548e1c1d103ebda491b44f18809e26110b5cda5b477700f4c179f6f1e371b40",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / thunberg_sargassum",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "27 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#42311A",
+          "#796025",
+          "#99832E",
+          "#D2AD46"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.41796875,
+        "components": 44
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_thunberg_sargassum",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_thunberg_sargassum.png",
+    "source_sha256": "42ecbdef6c059d29dcfd4a9b1d0b6b8d41a0cbb1bb853e0622acf36091a231c1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_thunberg_sargassum.png",
+    "sha256": "c0a5735546f4ab9ee1e609c97739013c130bcaa0d760f70d1f0c4175ed0576bf",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / raw_thunberg_sargassum",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#42311A",
+          "#796025",
+          "#99832E",
+          "#D2AD46"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.38671875,
+        "components": 37
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "brown_bubble_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\brown_bubble_algae.png",
+    "source_sha256": "55bf217c3b549b2a3214b2e91d806fc6fd580c44fdd0f03b5de6a9161398d5cf",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\brown_bubble_algae.png",
+    "sha256": "3cc69e6a28662a22acde479697641ac0fae1f92a89265e7cf6d4d133e58f3f12",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / brown_bubble_algae",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "30 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#523A24",
+          "#81572C",
+          "#B28037",
+          "#D7A851"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.67578125,
+        "components": 55
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "coralline_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\coralline_algae.png",
+    "source_sha256": "2d7dab857b3dc622861136489666534dd05dd2c376f2783a6dcdba3fc57b6b04",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\coralline_algae.png",
+    "sha256": "c3c0a3f68035719959db1b0b242b2203fcb516959dff7d9342e9db32b68ca9a3",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / coralline_algae",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "48 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#C56C79",
+          "#EF9395",
+          "#FFD0B7"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.421875,
+        "components": 69
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "chondrus",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\chondrus.png",
+    "source_sha256": "870edfcd3d8ab5c44f9e9cbe92af32e332906c58b5da270eb184eca4fbcf3479",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\chondrus.png",
+    "sha256": "cf0df9194aea17d589157d780e7c12d52ad24a7b73e8d1c313b6d7900c15b41c",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / chondrus",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "25 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#45202F",
+          "#9F4958",
+          "#D3827A"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.70703125,
+        "components": 61
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_chondrus",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_chondrus.png",
+    "source_sha256": "2dfb8cc846cb70870ab80209643cd38e79e4462c74fc684cac9da2d7e1fb1b0e",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_chondrus.png",
+    "sha256": "984f46893ecf48b335c153abb33caad1df2b4cfe999a3fe3c3f0b54aa490da82",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / raw_chondrus",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "13 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#45202F",
+          "#9F4958",
+          "#D3827A"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4765625,
+        "components": 37
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "feather_algae",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\feather_algae.png",
+    "source_sha256": "9a9ef3f9a67e2efd47ede0d2f12ad1de202b4c05e965b0b27f8ffcdfad95daf6",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\feather_algae.png",
+    "sha256": "5a47939cd387eccd1a7923459298d4c547189865b6185b478ef5d3c9520da5e4",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 4,
+    "notes": "M4A-1 native grid / feather_algae",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "62 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 4,
+        "counted_colors": 4,
+        "palette": [
+          "#103F32",
+          "#1E6549",
+          "#36895A",
+          "#69B681"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.47265625,
+        "components": 88
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "petalonia",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\petalonia.png",
+    "source_sha256": "221e5cbdf2aa6d25a0c1f78cb16b60ceb97cdcaa624dbf7781f0e2b2ee07fa15",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\petalonia.png",
+    "sha256": "2a1d9257d3acae2dfc4ffcbbd90818a30dffbeca590536d594e328091ae5a5dc",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / petalonia",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "4 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#563921",
+          "#B78838",
+          "#E3B954"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.640625,
+        "components": 61
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "raw_petalonia",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\art\\shore_v2\\v1\\raw_petalonia.png",
+    "source_sha256": "65be6fff5bf210654c65fc2bcd03f50fda4d3e4d772c4126ea895f2b145380f0",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\raw_petalonia.png",
+    "sha256": "d912cb6022820134f79d10ae7c717ae49a83a3cf7eff632543754fccd5799a86",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 3,
+    "notes": "M4A-1 native grid / raw_petalonia",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "42 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 3,
+        "counted_colors": 3,
+        "palette": [
+          "#563921",
+          "#B78838",
+          "#E3B954"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.546875,
+        "components": 69
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "seaweed_egg_drop_soup",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Argo-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\fish_maw_tofu_soup.png",
+    "source_sha256": "2bcae20c8092f2922476fb1e6703aa80d44710962bef11224aef8d831ac7fec5",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\seaweed_egg_drop_soup.png",
+    "sha256": "08328a7da98b231b085639b2df4c4768075ea18b592155dca42441633dceb5e2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 15,
+    "notes": "M4A-1 native grid / seaweed_egg_drop_soup",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "24 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 15,
+        "counted_colors": 15,
+        "palette": [
+          "#330F00",
+          "#462538",
+          "#513709",
+          "#582440",
+          "#59802C",
+          "#692947",
+          "#6C4B0F",
+          "#6F4D0F",
+          "#93743A",
+          "#A6874B",
+          "#C3AC3B",
+          "#CBD2B8",
+          "#EABC56",
+          "#FFDF77",
+          "#FFF5BD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4296875,
+        "components": 47
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "cold_fern_salad",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\sea_squirt_salad.png",
+    "source_sha256": "78a22867341f78af77407a1fec53339050792e3f8088c53e23568fcee64f1ff4",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\cold_fern_salad.png",
+    "sha256": "f6debbc416961a6b17f374f6b4b22940ec9a888cc3830f3a9b598d8c298a5fe2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 28,
+    "notes": "Preserved Mari vessel, native garnish clusters",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "49 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 28,
+        "counted_colors": 28,
+        "palette": [
+          "#365227",
+          "#47A50E",
+          "#4D7D2D",
+          "#58813E",
+          "#6D7D77",
+          "#716B56",
+          "#72817C",
+          "#736751",
+          "#798884",
+          "#7C271D",
+          "#81291E",
+          "#87B16D",
+          "#89AC4C",
+          "#94A19F",
+          "#A6C953",
+          "#ABA27E",
+          "#B03F25",
+          "#B0DB97",
+          "#B8C3C1",
+          "#CBD8D5",
+          "#CEE380",
+          "#D4CDA7",
+          "#D95D33",
+          "#D9DFDF",
+          "#E5E5E5",
+          "#F79855",
+          "#F89A57",
+          "#FDBF75"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.578125,
+        "components": 77
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "garlic_fern",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Argo-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\stir_fried_clams.png",
+    "source_sha256": "c682f164ebd5ab23a9ed5f16f5c302295d01ed2a5f21f33df1ecfbc7b9412845",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\garlic_fern.png",
+    "sha256": "64976c82d7c72b38e56be14c24c7dc8c8812d094acfd836194d076d57e93a5d5",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 21,
+    "notes": "M4A-1 native grid / garlic_fern",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "47 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 21,
+        "counted_colors": 21,
+        "palette": [
+          "#2A7E16",
+          "#344423",
+          "#385E25",
+          "#405978",
+          "#536A85",
+          "#5F872A",
+          "#709632",
+          "#75491F",
+          "#798B9F",
+          "#80A637",
+          "#8A6644",
+          "#99A8BB",
+          "#A6BA48",
+          "#A86E17",
+          "#A88565",
+          "#B4511D",
+          "#C0A082",
+          "#C3612E",
+          "#C9903B",
+          "#E1F4FF",
+          "#FFEA9E"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.546875,
+        "components": 75
+      }
+    },
+    "status": "REVISION_2"
+  },
+  {
+    "id": "stir_fried_fern_with_pork",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Argo-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_argo\\textures\\item\\stir_fried_clams.png",
+    "source_sha256": "c682f164ebd5ab23a9ed5f16f5c302295d01ed2a5f21f33df1ecfbc7b9412845",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火南山：碧海听潮生\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\stir_fried_fern_with_pork.png",
+    "sha256": "018e521774a97988ec9362c9104b5cc677429f0721ff3dc37572846ee16242f2",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 24,
+    "notes": "M4A-1 native grid / stir_fried_fern_with_pork",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "subject_touches_border",
+          "message": "visible subject touches the image border"
+        },
+        {
+          "code": "small_clusters",
+          "message": "54 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 24,
+        "counted_colors": 24,
+        "palette": [
+          "#344423",
+          "#385E25",
+          "#405978",
+          "#536A85",
+          "#5F872A",
+          "#709632",
+          "#75491F",
+          "#798B9F",
+          "#80A637",
+          "#833923",
+          "#8A6644",
+          "#8BAD36",
+          "#99A8BB",
+          "#A6BA48",
+          "#A7BC49",
+          "#A86E17",
+          "#A88565",
+          "#B4511D",
+          "#C0A082",
+          "#C3612E",
+          "#C9903B",
+          "#CA6C3D",
+          "#E1F4FF",
+          "#EFAD72"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.5703125,
+        "components": 78
+      }
+    },
+    "status": "REVISION_2"
+  }
+]

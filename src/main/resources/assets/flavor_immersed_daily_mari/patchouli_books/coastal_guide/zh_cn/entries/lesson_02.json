@@ -1,0 +1,19 @@
+{
+  "name": "1.2 四时海岸",
+  "category": "flavor_immersed_daily_mari:chapter_1",
+  "sortnum": 1,
+  "icon": "flavor_immersed_daily_mari:raw_snow_crab",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_83b872f647ce",
+      "copy0": "不同气候的海岸孕育着不$(br)同的生灵。",
+      "slot1": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "copy1": "北极贝$(br)冷水岸边的沙下。",
+      "slot2": "flavor_immersed_daily_mari:raw_snow_crab",
+      "copy2": "雪蟹$(br)在寒冷海岸寻找。",
+      "copy3": "暖海岸、岩岸和红树林泥$(br)滩也各有独特的物种。",
+      "copy4": "清晨涨潮，傍晚退潮。退$(br)潮时，浪头偶尔会把浅水$(br)中的海星或小蟹送上岸。$(br)赶海不受潮时限制。",
+      "copy5": "无论白天还是夜晚，都可$(br)以自在地探索海岸。"
+    }
+  ]
+}

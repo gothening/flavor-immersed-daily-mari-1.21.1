@@ -1,0 +1,127 @@
+{
+  "variants": {
+    "part=0": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=1": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=2": {
+      "model": "flavor_immersed_daily_mari:block/reef/flat_000"
+    },
+    "part=3": {
+      "model": "flavor_immersed_daily_mari:block/reef/flat_100"
+    },
+    "part=4": {
+      "model": "flavor_immersed_daily_mari:block/reef/twin_peak_000"
+    },
+    "part=5": {
+      "model": "flavor_immersed_daily_mari:block/reef/twin_peak_100"
+    },
+    "part=6": {
+      "model": "flavor_immersed_daily_mari:block/reef/layered_000"
+    },
+    "part=7": {
+      "model": "flavor_immersed_daily_mari:block/reef/layered_100"
+    },
+    "part=8": {
+      "model": "flavor_immersed_daily_mari:block/reef/layered_001"
+    },
+    "part=9": {
+      "model": "flavor_immersed_daily_mari:block/reef/sloped_000"
+    },
+    "part=10": {
+      "model": "flavor_immersed_daily_mari:block/reef/sloped_100"
+    },
+    "part=11": {
+      "model": "flavor_immersed_daily_mari:block/reef/sloped_101"
+    },
+    "part=12": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=13": {
+      "model": "flavor_immersed_daily_mari:block/reef/arch_001"
+    },
+    "part=14": {
+      "model": "flavor_immersed_daily_mari:block/reef/arch_101"
+    },
+    "part=15": {
+      "model": "flavor_immersed_daily_mari:block/reef/cavern_000"
+    },
+    "part=16": {
+      "model": "flavor_immersed_daily_mari:block/reef/cavern_100"
+    },
+    "part=17": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=18": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=19": {
+      "model": "flavor_immersed_daily_mari:block/reef/cavern_011"
+    },
+    "part=20": {
+      "model": "flavor_immersed_daily_mari:block/reef/cavern_111"
+    },
+    "part=21": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=22": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=23": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=24": {
+      "model": "flavor_immersed_daily_mari:block/reef/fissure_001"
+    },
+    "part=25": {
+      "model": "flavor_immersed_daily_mari:block/reef/fissure_101"
+    },
+    "part=26": {
+      "model": "flavor_immersed_daily_mari:block/reef/ring_000"
+    },
+    "part=27": {
+      "model": "flavor_immersed_daily_mari:block/reef/ring_100"
+    },
+    "part=28": {
+      "model": "flavor_immersed_daily_mari:block/reef/ring_010"
+    },
+    "part=29": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=30": {
+      "model": "flavor_immersed_daily_mari:block/reef/tidal_pool_000"
+    },
+    "part=31": {
+      "model": "flavor_immersed_daily_mari:block/reef/tidal_pool_100"
+    },
+    "part=32": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=33": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=34": {
+      "model": "flavor_immersed_daily_mari:block/reef/cluster_000"
+    },
+    "part=35": {
+      "model": "flavor_immersed_daily_mari:block/reef/cluster_100"
+    },
+    "part=36": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    },
+    "part=37": {
+      "model": "flavor_immersed_daily_mari:block/reef/cluster_110"
+    },
+    "part=38": {
+      "model": "flavor_immersed_daily_mari:block/reef/cluster_001"
+    },
+    "part=39": {
+      "model": "flavor_immersed_daily_mari:block/reef/cluster_111"
+    },
+    "part=40": {
+      "model": "flavor_immersed_daily_mari:block/reef/isolated_000"
+    }
+  }
+}

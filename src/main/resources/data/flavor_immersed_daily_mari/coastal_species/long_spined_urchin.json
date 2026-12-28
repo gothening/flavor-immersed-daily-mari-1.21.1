@@ -2,6 +2,7 @@
   "entity": "flavor_immersed_daily_mari:long_spined_urchin",
   "ingredient": "flavor_immersed_daily_mari:specimen_long_spined_urchin",
   "static": true,
+  "reef_role": "guest",
   "harvest": "hand",
   "spawn": {
     "order": 1014,

@@ -3,6 +3,7 @@
   "ingredient": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
   "static": true,
   "harvest": "shovel",
+  "burrow_waters": ["cold"],
   "food_category": "flavor_immersed_daily_mari:foods/raw_clams",
   "spawn": {
     "order": 1053,

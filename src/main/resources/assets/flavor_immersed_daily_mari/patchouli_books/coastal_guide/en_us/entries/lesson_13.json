@@ -1,0 +1,45 @@
+{
+  "name": "6.2 Coastal Greens",
+  "category": "flavor_immersed_daily_mari:chapter_6",
+  "sortnum": 12,
+  "icon": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_86672305d705",
+      "copy0": "The coast offers$(br)more than seafood.",
+      "copy1": "Process laver into an$(br)ingredient and cook it$(br)with egg for a$(br)delicious egg drop$(br)soup.",
+      "copy2": "Ferns, large ferns$(br)and some coastal$(br)ferns can also be$(br)used in cooking."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_19fb743b3a94",
+      "slot0": "flavor_immersed_daily_mari:seaweed_egg_drop_soup",
+      "copy0": "Seaweed Egg Drop$(br)Soup$(br)Laver in egg$(br)broth.",
+      "slot1": "flavor_immersed_daily_mari:cold_fern_salad",
+      "copy1": "Cold Fern Salad$(br)Seasoned and$(br)chilled.",
+      "slot2": "flavor_immersed_daily_mari:garlic_fern",
+      "copy2": "Garlic Stir-Fried$(br)Ferns$(br)Tossed with garlic.",
+      "slot3": "flavor_immersed_daily_mari:stir_fried_fern_with_pork",
+      "copy3": "Stir-Fried Ferns$(br)with Pork$(br)With strips of$(br)pork."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_e6c62c7af679",
+      "slot0": "flavor_immersed_daily_mari:seaweed_salad",
+      "copy0": "Seaweed Salad$(br)Dress sea lettuce,$(br)green laver,$(br)funori or$(br)petalonia with salt$(br)and vinegar.",
+      "slot1": "flavor_immersed_daily_mari:seaweed_soup",
+      "copy1": "Seaweed Soup$(br)Simmer sargassum$(br)or other algae$(br)with clean water$(br)and salt."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_3521a1936447",
+      "slot0": "flavor_immersed_daily:omelette",
+      "copy0": "Omelette$(br)Add green tide$(br)algae, egg and$(br)salt.",
+      "slot1": "flavor_immersed_daily:jelly",
+      "copy1": "Jelly$(br)Use agar seaweed$(br)or chondrus with$(br)sugar and clean$(br)water.",
+      "copy2": "May every walk along$(br)the shore bring a new$(br)discovery."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "flavor_immersed_daily_mari:coastal_guide",
+      "text": "Replace a lost guide with a book and laver ingredient."
+    }
+  ]
+}

@@ -1,0 +1,2213 @@
+[
+  {
+    "id": "acorn_barnacle_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\acorn_barnacle_spawn_egg.png",
+    "sha256": "43de08518b2a2cc3fbbeaab03003e505ddf7daa4b8fb695a7c147862142cb2c8",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_acorn_barnacle.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1513",
+          "#53463E",
+          "#5E5046",
+          "#746457",
+          "#9D8777",
+          "#B39C89",
+          "#B59F81",
+          "#D2BFAB",
+          "#F5ECDF",
+          "#FCF7EE"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "arctic_surf_clam_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\arctic_surf_clam_spawn_egg.png",
+    "sha256": "b469e6bc9389248cab9075c96e8418e41ce0a601cb5d7318b55be1ccf0024cfe",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_arctic_surf_clam.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0914",
+          "#532332",
+          "#5E2838",
+          "#743245",
+          "#943B4B",
+          "#9D435E",
+          "#B3516D",
+          "#D2778B",
+          "#F5C1C7",
+          "#FCDADD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "asiatic_hard_clam_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\asiatic_hard_clam_spawn_egg.png",
+    "sha256": "3f3afb96b4838faad0f2e8925ffadb18ccf9b214c5c60ae14327aac422522898",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_asiatic_hard_clam.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0D0A",
+          "#533527",
+          "#5E3D2D",
+          "#744C39",
+          "#98623E",
+          "#9D674C",
+          "#B37A5B",
+          "#D2A381",
+          "#F5DEC6",
+          "#FCEEDD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "bamboo_razor_clam_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\bamboo_razor_clam_spawn_egg.png",
+    "sha256": "80d909095c251ea7e25ba74b48b4a6e4b719f986257a7340649e2b8e1dcc97a0",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\bamboo_razor_clam.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0D0A",
+          "#533625",
+          "#5E3E2B",
+          "#744E35",
+          "#8F6744",
+          "#9D6A49",
+          "#B37D57",
+          "#D2A67D",
+          "#F5E0C4",
+          "#FCF0DC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "bay_scallop_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\bay_scallop_spawn_egg.png",
+    "sha256": "232d8321d3590a4718b3c56183403dcf648e81decfa20c5ef5e32ead1eabe9a9",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_bay_scallop.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F111E",
+          "#53394C",
+          "#5E4156",
+          "#74516A",
+          "#9D6D90",
+          "#B37EA4",
+          "#D2A2C0",
+          "#D9A09E",
+          "#F5D9E8",
+          "#FCEAF3"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "beadlet_anemone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\beadlet_anemone_spawn_egg.png",
+    "sha256": "4d8b4425720b4f5c05a7d2906d7b7adf6aff8b3bf2f500f142ed9a2fda65733b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_beadlet_anemone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0712",
+          "#531F2C",
+          "#5E2432",
+          "#742D3E",
+          "#9D3E54",
+          "#B34B62",
+          "#D27280",
+          "#F5BEC0",
+          "#FA8191",
+          "#FCD8D8"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "blood_cockle_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\blood_cockle_spawn_egg.png",
+    "sha256": "be6771f69e99698b41665bcaa97a0a69aadc68bfd3cca312e0357996c6da9932",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_blood_cockle.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0914",
+          "#532332",
+          "#5E2838",
+          "#743245",
+          "#9D435E",
+          "#B3516D",
+          "#D2778B",
+          "#D5695E",
+          "#F5C1C7",
+          "#FCDADD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "blue_mussel_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\blue_mussel_spawn_egg.png",
+    "sha256": "7296cc9dfaabf6a31baf44dd1bde7f197d82a13a59a84d56346e824cc5154fa9",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_blue_mussel.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#07181F",
+          "#1D3B53",
+          "#22425E",
+          "#2A5274",
+          "#2C506F",
+          "#396F9D",
+          "#467FB3",
+          "#6D9AD2",
+          "#BBD0F5",
+          "#D6E2FC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "blue_swimming_crab_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\blue_swimming_crab_spawn_egg.png",
+    "sha256": "2846b562af226f4d0dea70acd8415cc3bd4804ef444ff358126ddc554197bf41",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_blue_swimming_crab.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#111F17",
+          "#395349",
+          "#415E53",
+          "#517467",
+          "#56A09A",
+          "#6E9D8D",
+          "#7FB3A2",
+          "#A2D2C6",
+          "#D9F5F1",
+          "#EAFCFA"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "chinese_razor_clam_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\chinese_razor_clam_spawn_egg.png",
+    "sha256": "c8567f1f9d04021d8b134d60d3416f6d4166f5f2183b0f84d3699e622acc0193",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_chinese_razor_clam.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0D09",
+          "#533523",
+          "#55372D",
+          "#5E3E28",
+          "#744D32",
+          "#9D6945",
+          "#B37C53",
+          "#D2A679",
+          "#F5E0C1",
+          "#FCF0DA"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "coconut_crab_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\coconut_crab_spawn_egg.png",
+    "sha256": "a8d192f5c06bd174451556088a61d43f9c0ad43f837c5ddc0dceb1dbf4c45b38",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_coconut_crab.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1211",
+          "#53403A",
+          "#5E4942",
+          "#745B53",
+          "#8A6272",
+          "#9D7B70",
+          "#B38F82",
+          "#D2B4A5",
+          "#F5E6DB",
+          "#FCF3EB"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "common_starfish_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\common_starfish_spawn_egg.png",
+    "sha256": "b646a586f1dc40211e24eb90cdb41ded248ea0e065dcb238bd629d99b5a95c24",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_common_starfish.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F150E",
+          "#53283D",
+          "#534630",
+          "#5E5037",
+          "#746444",
+          "#9D875D",
+          "#B39C6E",
+          "#D2C292",
+          "#F5EFD0",
+          "#FCF9E4"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "fida_oyster_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\fida_oyster_spawn_egg.png",
+    "sha256": "1dc3d70fd784fe134899b6a3556a68162df78c020240a2f108e1a4a1b8c13245",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\fida_oyster.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1A15",
+          "#534E45",
+          "#5E594E",
+          "#746E62",
+          "#9D9684",
+          "#A8A696",
+          "#B3AB98",
+          "#D2CDB9",
+          "#F5F4E7",
+          "#FCFCF3"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "fida_scallop_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\fida_scallop_spawn_egg.png",
+    "sha256": "80b811519f0c7d54fabddde38cd74744f31e0b27c031e53c44391f8b1407885a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\fida_scallop.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F080A",
+          "#532621",
+          "#5E2C25",
+          "#74382F",
+          "#9D4B3F",
+          "#B35B4D",
+          "#CA7C5E",
+          "#D28873",
+          "#F5CFBE",
+          "#FCE5D8"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "fiddler_crab_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\fiddler_crab_spawn_egg.png",
+    "sha256": "dd53a6d7989b964c32568e642ed715fa99dd195a980b739db687036d7520f72b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 13,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_fiddler_crab.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 13,
+        "counted_colors": 13,
+        "palette": [
+          "#1F0B07",
+          "#53311E",
+          "#5E3922",
+          "#663F26",
+          "#74482B",
+          "#9D623B",
+          "#AD6C41",
+          "#B37448",
+          "#B95C3E",
+          "#D29F6F",
+          "#E8BD8A",
+          "#F5DCBC",
+          "#FCEDD7"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 54
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "geoduck_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\geoduck_spawn_egg.png",
+    "sha256": "757200a3d0b0baaa7cc330bf98c34bb29d23feac0a2f9af581aa05d419e5198a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_geoduck.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1010",
+          "#533D38",
+          "#5E4640",
+          "#74574F",
+          "#927061",
+          "#9D766B",
+          "#B3897C",
+          "#D2AFA0",
+          "#F5E3D8",
+          "#FCF1E9"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "giant_green_anemone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\giant_green_anemone_spawn_egg.png",
+    "sha256": "644c79d81e389dd0e80c7c8da432f9440ac29aae49ca4043f88beaa27217cfa8",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_giant_green_anemone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#0C1F0F",
+          "#2C533A",
+          "#325E43",
+          "#3E7454",
+          "#549D71",
+          "#64B384",
+          "#79B97E",
+          "#88D2AD",
+          "#CAF5E4",
+          "#E0FCF2"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "giant_tiger_prawn_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\giant_tiger_prawn_spawn_egg.png",
+    "sha256": "83a53c630d0a6533a7905d4c11edc44df1f0b535d5cf642d9e95475215bfc129",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_giant_tiger_prawn.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0D0C",
+          "#53352D",
+          "#5E3D34",
+          "#744C41",
+          "#9D6757",
+          "#B37967",
+          "#BC8260",
+          "#D2A18B",
+          "#F5DDCC",
+          "#FCEDE1"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "glass_sea_squirt_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\glass_sea_squirt_spawn_egg.png",
+    "sha256": "3cc4313bf58ea24f3101b723a2a25e04678be2166155b80403e642be4981a9d3",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_glass_sea_squirt.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#081F1E",
+          "#214A53",
+          "#26535E",
+          "#306674",
+          "#418C9D",
+          "#4F9FB3",
+          "#507F7E",
+          "#75B8D2",
+          "#C0E1F5",
+          "#D9EEFC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "hermit_crab_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\hermit_crab_spawn_egg.png",
+    "sha256": "8cab88c6a59fee1712144e27170b41369319b1e9149c3624e6832b7ecf57a359",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_hermit_crab.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0200",
+          "#531500",
+          "#5E1900",
+          "#742000",
+          "#9D2B00",
+          "#B16311",
+          "#B33A08",
+          "#D26D33",
+          "#F5C399",
+          "#FCDDC0"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "horse_dung_urchin_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\horse_dung_urchin_spawn_egg.png",
+    "sha256": "5370d08e3f90a6af17dfe00f794986431af31f5adb7421088d4f1336cc426173",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\horse_dung_urchin.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1B0F",
+          "#535234",
+          "#5E5D3B",
+          "#74744A",
+          "#9D9D64",
+          "#B2A26C",
+          "#B2B375",
+          "#CDD298",
+          "#F0F5D4",
+          "#F8FCE6"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 52
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "japanese_mantis_shrimp_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\japanese_mantis_shrimp_spawn_egg.png",
+    "sha256": "ab5df0e5cd8585e08e3b46e05216fb56655520855da39af02ff6409ce994f91e",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\japanese_mantis_shrimp.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1910",
+          "#534E36",
+          "#5E593E",
+          "#746E4D",
+          "#9D9669",
+          "#B3AC7A",
+          "#D2CF9E",
+          "#D6B897",
+          "#F4F5D7",
+          "#FBFCE8"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "japanese_sea_cucumber_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\japanese_sea_cucumber_spawn_egg.png",
+    "sha256": "05bf4d1caa48ec9b9fc36e6f57bf3f50b99b03552f5e5c71a933c2b0e9d9dd98",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\japanese_sea_cucumber.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F100E",
+          "#533C32",
+          "#5E4539",
+          "#745648",
+          "#9D7562",
+          "#A18459",
+          "#B38873",
+          "#D2AF96",
+          "#F5E4D3",
+          "#FCF2E6"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "japanese_spiny_lobster_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\japanese_spiny_lobster_spawn_egg.png",
+    "sha256": "11536f31a1c8efedff9eb6fcf8603c31231be8371e96fbb07080926463dbba91",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_japanese_spiny_lobster.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0A12",
+          "#53252F",
+          "#5E2B34",
+          "#743541",
+          "#984337",
+          "#9D4958",
+          "#B35767",
+          "#D27D85",
+          "#F5C5C5",
+          "#FCDDDC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "kuruma_prawn_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\kuruma_prawn_spawn_egg.png",
+    "sha256": "b84cac2c9ad45a1b104cdc9b234c72b8b6657da0a8eba1f15bd6813a2f28198b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_kuruma_prawn.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0D08",
+          "#533520",
+          "#5E3E25",
+          "#744D2F",
+          "#8F5737",
+          "#9D693F",
+          "#B37C4D",
+          "#D2A673",
+          "#F5E1BE",
+          "#FCF0D8"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "long_spined_urchin_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\long_spined_urchin_spawn_egg.png",
+    "sha256": "d5f37b8e929972e6f8f96e79f7debd8f34439942d310f5b7dc312d6d0658e90b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_long_spined_urchin.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#0D191F",
+          "#2D4153",
+          "#344A5E",
+          "#415B74",
+          "#587B9D",
+          "#688CB3",
+          "#8CA9D2",
+          "#BFA5CF",
+          "#CDDAF5",
+          "#E2EAFC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 52
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "manila_clam_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\manila_clam_spawn_egg.png",
+    "sha256": "c6cd48d4e14dd4b4ac02ecdf07414a4c10b63b171f50cfa39bd2eec10bc16808",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\manila_clam.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F110E",
+          "#533D31",
+          "#5E4638",
+          "#745846",
+          "#896150",
+          "#9D785F",
+          "#B38B70",
+          "#D2B293",
+          "#F5E6D1",
+          "#FCF3E4"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "northern_shrimp_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\northern_shrimp_spawn_egg.png",
+    "sha256": "4573196e88cc00b87f2c259c3d707fbe410d5d242985e339188eaf9abd368af9",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_northern_shrimp.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0814",
+          "#532133",
+          "#5E2639",
+          "#743046",
+          "#9D405F",
+          "#9E3960",
+          "#B34E6E",
+          "#D2748B",
+          "#F5BFC7",
+          "#FCD9DD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "ornate_spiny_lobster_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\ornate_spiny_lobster_spawn_egg.png",
+    "sha256": "15a807942bf4370d9bcce554564cb02c2b9489e05ab601fcc797b2d3e34de5fe",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_ornate_spiny_lobster.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#0A1F1C",
+          "#275052",
+          "#2C5A5D",
+          "#37696B",
+          "#386F74",
+          "#4B979D",
+          "#5AABB3",
+          "#7FC4D2",
+          "#C5E9F5",
+          "#DDF3FC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "pacific_abalone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\pacific_abalone_spawn_egg.png",
+    "sha256": "5879ec027ba418630525e4da8ce3edca841bb309560d9428c171a029dfadbde0",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\entity\\pacific_abalone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0B08",
+          "#533021",
+          "#5E3826",
+          "#744730",
+          "#9D6041",
+          "#B3724F",
+          "#C1976C",
+          "#D29C75",
+          "#F5DBC0",
+          "#FCECD9"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "pacific_oyster_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\pacific_oyster_spawn_egg.png",
+    "sha256": "93f960c07c38447f478b1467a277af0f87fab5e76517f5adbee4aff5ee951979",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_pacific_oyster.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#0B1F1C",
+          "#285152",
+          "#2E5B5D",
+          "#3A7074",
+          "#4F989D",
+          "#5EADB3",
+          "#7CB0A5",
+          "#83C6D2",
+          "#C7EAF5",
+          "#DEF4FC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "peacock_mantis_shrimp_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\peacock_mantis_shrimp_spawn_egg.png",
+    "sha256": "efb959c090eaeb1d98a2b09e0ca2aad67d186e3fdd581dde13f1212796f3d123",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_peacock_mantis_shrimp.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#051F16",
+          "#1A534A",
+          "#1E5E55",
+          "#25746A",
+          "#309C79",
+          "#339D8F",
+          "#3FB3A5",
+          "#67D1CD",
+          "#B7F2F5",
+          "#D3F9FC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "plumose_anemone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\plumose_anemone_spawn_egg.png",
+    "sha256": "2d91a87666b12f51f615db403f356dce5851e96479dfb49e09706566737b71df",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_plumose_anemone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1512",
+          "#53463B",
+          "#5E4F43",
+          "#746354",
+          "#9D8672",
+          "#B39B84",
+          "#D2BFA7",
+          "#D8C3A6",
+          "#F5ECDC",
+          "#FCF7EC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "purple_sea_urchin_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\purple_sea_urchin_spawn_egg.png",
+    "sha256": "c72e03834354f838188ce2092818d3774b4f527c0710902495c31ae3be2c01b1",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_purple_sea_urchin.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#120A1F",
+          "#402753",
+          "#492C5E",
+          "#5B3874",
+          "#603478",
+          "#7B4C9D",
+          "#8F5BB3",
+          "#B780D2",
+          "#EAC6F5",
+          "#F6DDFC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 52
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "red_sea_squirt_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\red_sea_squirt_spawn_egg.png",
+    "sha256": "03e980977efbaba57c39d595e0a6cc39b549fca45e54fa0d017166348c603cd5",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_red_sea_squirt.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F070E",
+          "#531D25",
+          "#5E2229",
+          "#632B43",
+          "#742A33",
+          "#9D3945",
+          "#B34752",
+          "#D26F72",
+          "#F5BFBB",
+          "#FCDAD6"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "red_sea_urchin_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\red_sea_urchin_spawn_egg.png",
+    "sha256": "9086bbe674318ff591488de6e3a6c8b8d899d54a153d305cbfec2b5298b4f1aa",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_red_sea_urchin.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F091A",
+          "#532440",
+          "#5E2A48",
+          "#743459",
+          "#9D4879",
+          "#B3568A",
+          "#D27CA6",
+          "#F5C3D7",
+          "#FBA86D",
+          "#FCDBE7"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 52
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "sea_pineapple_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\sea_pineapple_spawn_egg.png",
+    "sha256": "fafad3aa1a6facfaaf627b950720f53d28410843a4ca79617266126605db7b3a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_sea_pineapple.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0203",
+          "#531B11",
+          "#5E2014",
+          "#742919",
+          "#84272A",
+          "#9D3722",
+          "#B3462C",
+          "#D27655",
+          "#F5C6AD",
+          "#FCDFCD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "sea_whelk_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\sea_whelk_spawn_egg.png",
+    "sha256": "d2b04308767b2fce37204cfbd6bde1870da6dac70b58a1f727c08021ddc2f98a",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_sea_whelk.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0B0A",
+          "#533026",
+          "#5E382C",
+          "#744737",
+          "#9D604A",
+          "#B37259",
+          "#B78247",
+          "#D29C7F",
+          "#F5DAC5",
+          "#FCECDD"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "slate_pencil_urchin_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\slate_pencil_urchin_spawn_egg.png",
+    "sha256": "60620b0838e21f64e9bb2858c65f1c4fe22893ea19aaa36b147ab2d411254617",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_slate_pencil_urchin.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "31 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0E15",
+          "#53313A",
+          "#5E3841",
+          "#733D4F",
+          "#744551",
+          "#9D5E6D",
+          "#B36F7E",
+          "#D2929C",
+          "#F5D0D3",
+          "#FCE4E5"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 52
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "slipper_lobster_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\slipper_lobster_spawn_egg.png",
+    "sha256": "8543a41fbb5059f370920f5e3aec4b604cc1c7e6a1e18a6a073cf00a0edd2334",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_slipper_lobster.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0C08",
+          "#533221",
+          "#58392E",
+          "#5E3A26",
+          "#744930",
+          "#9D6340",
+          "#B3754E",
+          "#D29F74",
+          "#F5DCBF",
+          "#FCEDD9"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "snakelocks_anemone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\snakelocks_anemone_spawn_egg.png",
+    "sha256": "d700ff850dde90c44102d58e52d91e095ceae8b3f00291f03daa9e99f6991269",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_snakelocks_anemone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#0F1F1C",
+          "#345252",
+          "#3C5D5D",
+          "#4B7374",
+          "#669C9D",
+          "#77B1B3",
+          "#81B4AA",
+          "#9ACCD2",
+          "#D5EFF5",
+          "#E7F8FC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "snow_crab_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\snow_crab_spawn_egg.png",
+    "sha256": "d120f7943b5a72c203bd1013f2448493230faf9962884b0181b19f64bd4fc567",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_snow_crab.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0B07",
+          "#53311E",
+          "#5E3922",
+          "#74482B",
+          "#9D623B",
+          "#B37448",
+          "#B95C3E",
+          "#D29F6F",
+          "#F5DCBC",
+          "#FCEDD7"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "stalked_sea_squirt_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\stalked_sea_squirt_spawn_egg.png",
+    "sha256": "0cb89ce22f99d0b8e891315eff2887823dc6439867abaebb57c63daee80bb48b",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_stalked_sea_squirt.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0C08",
+          "#533420",
+          "#5E3C25",
+          "#744B2F",
+          "#9D663F",
+          "#B3794D",
+          "#C48C4D",
+          "#D2A373",
+          "#F5DFBE",
+          "#FCEFD8"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "strawberry_anemone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\strawberry_anemone_spawn_egg.png",
+    "sha256": "98e7cbaf9d3cdede7541f6dfde95a4bee142839419aaff031d9a14b25cf88ba8",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\specimen_strawberry_anemone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F070E",
+          "#531E25",
+          "#5E2229",
+          "#742B33",
+          "#9D3B45",
+          "#B34852",
+          "#D27172",
+          "#D7675F",
+          "#F5BFBB",
+          "#FCDAD6"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "variegated_abalone_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\variegated_abalone_spawn_egg.png",
+    "sha256": "abc2ed047704429115ca75012973a6b979b3a9a738a03caa54010c157c071193",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_variegated_abalone.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "26 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1A11",
+          "#476259",
+          "#534E39",
+          "#5E5942",
+          "#746E52",
+          "#9D966F",
+          "#B3AC81",
+          "#D2D0A4",
+          "#F4F5DB",
+          "#FBFCEB"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 48
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "white_hard_clam_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\white_hard_clam_spawn_egg.png",
+    "sha256": "f01e2ac6128060bb93224447bf2c90d9b01334ad82873655c171e1ce9c2d1157",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_white_hard_clam.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F1613",
+          "#53473E",
+          "#5C4B44",
+          "#5E5147",
+          "#746559",
+          "#9D8A79",
+          "#B39F8B",
+          "#D2C2AD",
+          "#F5EEE0",
+          "#FCF8EE"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "whiteleg_shrimp_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\whiteleg_shrimp_spawn_egg.png",
+    "sha256": "f9612ab29ecdf82225a88f76c5c7826661de9656060546602f6f84887eb9dabd",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_whiteleg_shrimp.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "28 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#0D1F1B",
+          "#305352",
+          "#375E5D",
+          "#447474",
+          "#5D9D9D",
+          "#6DB2B3",
+          "#86B4AA",
+          "#91CCD2",
+          "#CFEFF5",
+          "#E3F7FC"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 51
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  },
+  {
+    "id": "yesso_scallop_spawn_egg",
+    "source": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\slime_ball_reference.png",
+    "source_sha256": "b6dc3e58310ed184499862f67ed6462cd469c9e3d4655b01758474bd77a478b1",
+    "output": "D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\content\\art\\eggs\\yesso_scallop_spawn_egg.png",
+    "sha256": "77f9e275d9c8c3811302cb22190782ce4c23e4d493af104be5e0994d69e50cb3",
+    "size": [
+      16,
+      16
+    ],
+    "colors": 10,
+    "notes": "Vanilla slime-ball clusters and outline; species-specific dark/mid/highlight ramp from D:\\03_LLM\\codex_project\\Mod开发：烟火凡人心：海岸拾趣\\Flavor-Immersed-Daily-Mari-1.21.1\\src\\main\\resources\\assets\\flavor_immersed_daily_mari\\textures\\item\\raw_yesso_scallop.png; local anatomical family marking.",
+    "validation": {
+      "success": true,
+      "hard_failures": [],
+      "soft_warnings": [
+        {
+          "code": "small_clusters",
+          "message": "32 clusters are below minimum size"
+        }
+      ],
+      "metrics": {
+        "visible_colors": 10,
+        "counted_colors": 10,
+        "palette": [
+          "#1F0B0C",
+          "#532F29",
+          "#5E362F",
+          "#74443B",
+          "#9D5C51",
+          "#B36D60",
+          "#D29784",
+          "#EDAE7C",
+          "#F5D7C8",
+          "#FCE9DF"
+        ],
+        "alpha_values": [
+          0,
+          255
+        ],
+        "coverage": 0.4375,
+        "components": 53
+      }
+    },
+    "status": "INTEGRATED_PENDING_FINAL_REVIEW"
+  }
+]

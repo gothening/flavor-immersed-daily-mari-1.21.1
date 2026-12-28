@@ -1,0 +1,80 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/sand",
+    "sand": "minecraft:block/sand",
+    "edge": "flavor_immersed_daily_mari:block/seaweed_sand_side",
+    "green": "flavor_immersed_daily_mari:block/seaweed_sand_top",
+    "hole": "minecraft:block/black_concrete"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sand",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#sand",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#sand",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#sand",
+          "cullface": "west"
+        },
+        "down": {
+          "texture": "#sand",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        12,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#edge",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#edge",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#edge",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#edge",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#green",
+          "cullface": "up"
+        }
+      }
+    }
+  ]
+}

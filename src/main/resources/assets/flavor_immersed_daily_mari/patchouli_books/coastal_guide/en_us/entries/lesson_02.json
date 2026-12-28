@@ -1,0 +1,22 @@
+{
+  "name": "1.2 A Changing Coast",
+  "category": "flavor_immersed_daily_mari:chapter_1",
+  "sortnum": 1,
+  "icon": "flavor_immersed_daily_mari:raw_snow_crab",
+  "pages": [
+    {
+      "type": "flavor_immersed_daily_mari:rows_1f6d94b89a56",
+      "copy0": "Different coastal$(br)climates shelter$(br)different creatures.",
+      "slot1": "flavor_immersed_daily_mari:raw_arctic_surf_clam",
+      "copy1": "Arctic surf clam$(br)Buried on cold$(br)shores.",
+      "slot2": "flavor_immersed_daily_mari:raw_snow_crab",
+      "copy2": "Snow crab$(br)Look on cold$(br)shores."
+    },
+    {
+      "type": "flavor_immersed_daily_mari:rows_2501dd3dc96d",
+      "copy0": "Warm shores, rocky$(br)coasts and mangrove$(br)mudflats each have$(br)their own species.",
+      "copy1": "At dawn the tide rises.$(br)At dusk, breaking$(br)waves may carry a$(br)starfish or crab$(br)ashore. You can$(br)forage at any time.",
+      "copy2": "Explore freely by day$(br)or night."
+    }
+  ]
+}
