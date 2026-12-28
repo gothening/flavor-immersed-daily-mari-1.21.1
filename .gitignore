@@ -5,9 +5,6 @@ runs/
 libs/
 src/generated/resources/.cache/
 
-!/.agents/skills/
-/.agents/skills/*
-!/.agents/skills/mari-content-expansion/
 .gradle/
 build/
 run/
@@ -17,6 +14,7 @@ crash-reports/
 .idea/
 .vscode/
 .settings/
+.agents/
 .codex/
 .classpath
 .project

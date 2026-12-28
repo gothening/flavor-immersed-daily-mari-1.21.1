@@ -1,4 +1,0 @@
-[mcp_servers.blockbench]
-command = "D:/03_LLM/codex_project/Mod开发：烟火凡人心：海岸拾趣/Flavor-Immersed-Daily-Mari-1.21.1/.agents/tools/.venv/Scripts/python.exe"
-args = ["D:/03_LLM/codex_project/Mod开发：烟火凡人心：海岸拾趣/Flavor-Immersed-Daily-Mari-1.21.1/.agents/tools/blockbench-mcp/main.py"]
-startup_timeout_sec = 30

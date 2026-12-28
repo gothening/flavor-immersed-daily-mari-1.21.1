@@ -1,8 +1,0 @@
-{
-  "kind": "terrain",
-  "waterlogged": true,
-  "replaceable_tag": "flavor_immersed_daily_mari:shore_moss_replaceable",
-  "pending": [
-    "Review terrain placement, resources and runtime behaviour"
-  ]
-}
